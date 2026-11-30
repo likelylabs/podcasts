@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "durationSec": 1047,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7zmc.mp3",
+   "guid": "urn:bbc:podcast:w3ct8ggv",
+   "title": "What do cyber-attacks and outages mean for critical infrastructure?"
+  },
+  {
    "date": "2026-11-27",
    "durationSec": 1229,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq38zb.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pjqwq8.mp3",
    "guid": "urn:bbc:podcast:w3ct8grq",
    "title": "Follow the Money: The end of cheap money in Japan"
-  },
-  {
-   "date": "2026-10-26",
-   "durationSec": 1048,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pjbgr8.mp3",
-   "guid": "urn:bbc:podcast:w3ct8ggp",
-   "title": "If China's exports are booming, why are consumers struggling?"
   }
  ]
 }

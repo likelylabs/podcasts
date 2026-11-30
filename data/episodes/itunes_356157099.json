@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "durationSec": 2512,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqk60v.mp3",
+   "guid": "urn:bbc:podcast:w1730bnd39z9998",
+   "title": "Spain election: right wing on course for majority"
+  },
+  {
+   "date": "2026-11-29",
+   "durationSec": 2498,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqj3wf.mp3",
+   "guid": "urn:bbc:podcast:w1730bnd39z8bb7",
+   "title": "Israeli leaders discuss forming a national unity government"
+  },
+  {
    "date": "2026-11-29",
    "durationSec": 2849,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqfygy.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn1n7p.mp3",
    "guid": "urn:bbc:podcast:w1730bnccsbm46g",
    "title": "US flight disruptions continue"
-  },
-  {
-   "date": "2026-11-14",
-   "durationSec": 2843,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmzb8d.mp3",
-   "guid": "urn:bbc:podcast:w1730bnccsbk68d",
-   "title": "Political fallout from AI chip spying scandal"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 2833,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmwhx0.mp3",
-   "guid": "urn:bbc:podcast:w1730bnccsbjc1h",
-   "title": "Microsoft outage causes global problems"
   }
  ]
 }
