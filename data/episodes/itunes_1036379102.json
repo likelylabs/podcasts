@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-11-30",
+   "durationSec": 380,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqm1z3.mp3",
+   "guid": "urn:bbc:podcast:p0pqm32p",
+   "title": "British and American English"
+  },
+  {
    "date": "2026-11-25",
    "durationSec": 61,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pplq5h.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nmsg4r.mp3",
    "guid": "urn:bbc:podcast:p0nn9xfj",
    "title": "Words with 'ough'"
-  },
-  {
-   "date": "2026-05-20",
-   "durationSec": 68,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nhkb33.mp3",
-   "guid": "urn:bbc:podcast:p0nhkddx",
-   "title": "English in a Minute: Phrases with 'life'"
   }
  ]
 }
