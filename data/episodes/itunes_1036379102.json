@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "durationSec": 61,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pplr5q.mp3",
+   "guid": "urn:bbc:podcast:p0pplrp8",
+   "title": "English in a Minute: Four meanings of 'tip'"
+  },
+  {
    "date": "2026-11-30",
    "durationSec": 380,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqm1z3.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0npf0gv.mp3",
    "guid": "urn:bbc:podcast:p0npf0xd",
    "title": "English in a Minute: Phrases with heart"
-  },
-  {
-   "date": "2026-05-26",
-   "durationSec": 399,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nmsg4r.mp3",
-   "guid": "urn:bbc:podcast:p0nn9xfj",
-   "title": "Words with 'ough'"
   }
  ]
 }

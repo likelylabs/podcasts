@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "durationSec": 1378,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqt2pk.mp3",
+   "guid": "urn:bbc:podcast:p0pqvbys",
+   "title": "The home inside a prison"
+  },
+  {
+   "date": "2026-12-01",
+   "durationSec": 1883,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqrlwk.mp3",
+   "guid": "urn:bbc:podcast:p0pqrm0p",
+   "title": "Ageing well in the Netherlands"
+  },
+  {
    "date": "2026-11-30",
    "durationSec": 1052,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8xjt.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl4cn2.mp3",
    "guid": "urn:bbc:podcast:p0pkwmnd",
    "title": "River rebound"
-  },
-  {
-   "date": "2026-11-04",
-   "durationSec": 1401,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pkwtxl.mp3",
-   "guid": "urn:bbc:podcast:p0pkwvmb",
-   "title": "Japan’s next meal?"
-  },
-  {
-   "date": "2026-11-03",
-   "durationSec": 1455,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pkz0wr.mp3",
-   "guid": "urn:bbc:podcast:p0pkz125",
-   "title": "Recommending - Inheritance: Fiat"
   }
  ]
 }

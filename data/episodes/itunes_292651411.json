@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "durationSec": 1587,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqy9wb.mp3",
+   "guid": "urn:bbc:podcast:w3ct8ftj",
+   "title": "Jensen Huang appears in Washington"
+  },
+  {
+   "date": "2026-12-02",
+   "durationSec": 534,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqvbdk.mp3",
+   "guid": "urn:bbc:podcast:p0pqvbr8",
+   "title": "Jensen Huang faces questions in Washington"
+  },
+  {
    "date": "2026-12-01",
    "durationSec": 1586,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqq6yn.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmcfq4.mp3",
    "guid": "urn:bbc:podcast:w3ct8ftf",
    "title": "US inflation jumps higher than expected"
-  },
-  {
-   "date": "2026-11-11",
-   "durationSec": 536,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pm9xxt.mp3",
-   "guid": "urn:bbc:podcast:p0pm9yl0",
-   "title": "How might Jensen Huang's Nvidia indiscretions change the AI chips race?"
-  },
-  {
-   "date": "2026-11-10",
-   "durationSec": 1587,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pm67w0.mp3",
-   "guid": "urn:bbc:podcast:w3ct8fnx",
-   "title": "Could a Spy Scandal Shake Nvidia's AI Empire?"
   }
  ]
 }

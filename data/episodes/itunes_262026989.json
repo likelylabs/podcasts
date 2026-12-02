@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-01",
+   "durationSec": 134,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqrlyc.mp3",
+   "guid": "urn:bbc:podcast:p0pqrm8y",
+   "title": "Give someone a break"
+  },
+  {
    "date": "2026-11-24",
    "durationSec": 145,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pplj4v.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nkqkvj.mp3",
    "guid": "urn:bbc:podcast:p0nkqlyq",
    "title": "The English We Speak: A hunch"
-  },
-  {
-   "date": "2026-05-05",
-   "durationSec": 157,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0njcnkq.mp3",
-   "guid": "urn:bbc:podcast:p0njcp6n",
-   "title": "The English We Speak: Take it as a given"
   }
  ]
 }

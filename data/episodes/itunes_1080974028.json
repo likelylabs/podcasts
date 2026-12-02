@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-01",
+   "durationSec": 566,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqrmw2.mp3",
+   "guid": "urn:bbc:podcast:p0pqrmzp",
+   "title": "Things you have to do"
+  },
+  {
    "date": "2026-11-24",
    "durationSec": 538,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppljm7.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nm1x3c.mp3",
    "guid": "urn:bbc:podcast:p0nm1xgj",
    "title": "Choosing a home"
-  },
-  {
-   "date": "2026-05-12",
-   "durationSec": 566,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nkqm4j.mp3",
-   "guid": "urn:bbc:podcast:p0nkqm84",
-   "title": "Things you have to do"
   }
  ]
 }

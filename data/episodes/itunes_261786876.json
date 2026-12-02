@@ -1,11 +1,18 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "durationSec": 1048,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvtt1.mp3",
+   "guid": "urn:bbc:podcast:w3ct98sz",
+   "title": "Founders: Building WorldRemit after leaving Somaliland"
+  },
+  {
    "date": "2026-12-01",
    "durationSec": 1048,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqmk5s.mp3",
    "guid": "urn:bbc:podcast:w3ct8grw",
-   "title": "Follow the Money: The jumper you bought and sent back"
+   "title": "Follow the money: The jumper you bought and sent back"
   },
   {
    "date": "2026-11-30",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pk63hj.mp3",
    "guid": "urn:bbc:podcast:w3ct8gm6",
    "title": "Power Players: Can Meta reinvent itself for the AI age?"
-  },
-  {
-   "date": "2026-10-28",
-   "durationSec": 1049,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pjx1f7.mp3",
-   "guid": "urn:bbc:podcast:w3ct98st",
-   "title": "What do France's protests reveal about its economy?"
   }
  ]
 }

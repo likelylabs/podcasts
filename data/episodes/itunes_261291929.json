@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-02",
+   "durationSec": 1155,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqx9gx.mp3",
+   "guid": "urn:bbc:podcast:p0pqxdqh",
+   "title": "United sack Jason Wilcox - where do they go from here?"
+  },
+  {
    "date": "2026-12-01",
    "durationSec": 3308,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqpxtp.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pksd8z.mp3",
    "guid": "urn:bbc:podcast:p0pks2xb",
    "title": "Are Liverpool too meek?"
-  },
-  {
-   "date": "2026-10-31",
-   "durationSec": 873,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pkgmtx.mp3",
-   "guid": "urn:bbc:podcast:p0pkgq2g",
-   "title": "Alan Shearer: Will the Premier League goalscoring record ever be broken?"
   }
  ]
 }
