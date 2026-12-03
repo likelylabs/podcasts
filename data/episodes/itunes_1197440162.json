@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "durationSec": 2578,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr3z9d.mp3",
+   "guid": "urn:bbc:podcast:p0pr3zjm",
+   "title": "Rugby's Long Haul Problem"
+  },
+  {
    "date": "2026-12-01",
    "durationSec": 3546,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqpxcp.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p9zhdc.mp3",
    "guid": "urn:bbc:podcast:p0p9zll2",
    "title": "Prem Players Special: Fin Smith, LRZ, JVP & more!"
-  },
-  {
-   "date": "2026-09-15",
-   "durationSec": 3264,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p9lyg5.mp3",
-   "guid": "urn:bbc:podcast:p0p9m1hc",
-   "title": "Brilliant Boks and Six Nations Stateside?"
   }
  ]
 }

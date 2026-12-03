@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "durationSec": 3302,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pl9xzb.mp3",
+   "guid": "urn:bbc:podcast:m0033pd5",
+   "title": "Jataka Tales : Stories of the Buddha's Many Births"
+  },
+  {
    "date": "2026-11-30",
    "durationSec": 2635,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pkv1z5.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nsj70w.mp3",
    "guid": "urn:bbc:podcast:m002xp5l",
    "title": "The Delian League"
-  },
-  {
-   "date": "2026-07-09",
-   "durationSec": 3222,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nqz886.mp3",
-   "guid": "urn:bbc:podcast:m002xgz1",
-   "title": "Machado de Assis"
   }
  ]
 }

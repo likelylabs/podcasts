@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "durationSec": 1481,
+   "enclosure": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+   "guid": "substack:post:227563037",
+   "title": "Anthropic & OpenAI should release their secret internal models"
+  },
+  {
    "date": "2026-11-28",
    "durationSec": 5762,
    "enclosure": "https://api.substack.com/feed/podcast/226789196/89485c0543b57f829184d38024dba666.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.substack.com/feed/podcast/191582481/09bfc20781f3d248e53c5f3350823514.mp3",
    "guid": "substack:post:191582481",
    "title": "Terence Tao – Kepler, Newton, and the true nature of mathematical discovery"
-  },
-  {
-   "date": "2026-03-14",
-   "durationSec": 9044,
-   "enclosure": "https://api.substack.com/feed/podcast/190839917/e3c75a06762af10f374661e8af1d1af6.mp3",
-   "guid": "substack:post:190839917",
-   "title": "Dylan Patel — Deep dive on the 3 big bottlenecks to scaling AI compute"
   }
  ]
 }
