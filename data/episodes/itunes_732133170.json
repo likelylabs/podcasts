@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "durationSec": 2823,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prh683.mp3",
+   "guid": "urn:bbc:podcast:p0prh6hx",
+   "title": "Hans Zimmer called us!"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 3026,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr7sf0.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pht32v.mp3",
    "guid": "urn:bbc:podcast:p0pht3nz",
    "title": "Rent-A-Greg?"
-  },
-  {
-   "date": "2026-10-20",
-   "durationSec": 2678,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0phmvnt.mp3",
-   "guid": "urn:bbc:podcast:p0phmw5t",
-   "title": "Greg's Nightdress"
   }
  ]
 }

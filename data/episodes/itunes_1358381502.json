@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "durationSec": 179,
+   "enclosure": "https://api.spreaker.com/download/episode/76853474/wsb_shadow_2026_12_04_am_exchanges_to_trade_almost_nonstop.mp3",
+   "guid": "https://api.spreaker.com/episode/76853474",
+   "title": "Exchanges to trade almost nonstop"
+  },
+  {
    "date": "2026-11-25",
    "durationSec": 234,
    "enclosure": "https://api.spreaker.com/download/episode/76582696/utf_8_q_wsbf_5fcombined_5f112526_11_25_26_6_05_e2_80_afam_wav.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76140549/utf_8_q_wsl_11_2_11_2_26_10_56_e2_80_afam_mp3.mp3",
    "guid": "https://api.spreaker.com/episode/76140549",
    "title": "Big tech earnings take center stage"
-  },
-  {
-   "date": "2026-11-02",
-   "durationSec": 238,
-   "enclosure": "https://api.spreaker.com/download/episode/76133785/utf_8_q_wsbf_5fb_5fcombined_5f110226_11_2_26_6_52_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76133785",
-   "title": "S&P cuts Meta's credit outlook to negative"
   }
  ]
 }

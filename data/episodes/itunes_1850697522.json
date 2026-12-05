@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-05",
+   "durationSec": 1049,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prdw0c.mp3",
+   "guid": "urn:bbc:podcast:w3ct9bzj",
+   "title": "The death of reading"
+  },
+  {
    "date": "2026-12-02",
    "durationSec": 1429,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqrctg.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p79lbk.mp3",
    "guid": "urn:bbc:podcast:p0p79lks",
    "title": "The AI data centre boom in South East Asia"
-  },
-  {
-   "date": "2026-08-29",
-   "durationSec": 1062,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p6927h.mp3",
-   "guid": "urn:bbc:podcast:p0p6929w",
-   "title": "What if leaving your bedroom felt impossible?"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "durationSec": 1188,
+   "enclosure": "https://traffic.libsyn.com/secure/dailyhope/2026-12-04_DailyHope_building-character_podcast_building-character-at-work_pt-1.mp3?dest-id=430545",
+   "guid": "https://dailyhope.s3.us-east-1.amazonaws.com/broadcast-mp3-podcast/2026-12-04_DailyHope_building-character_podcast_building-character-at-work_pt-1.mp3",
+   "title": "Building Character at Work - Pt 1"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 1460,
    "enclosure": "https://traffic.libsyn.com/secure/dailyhope/2026-12-03_DailyHope_building-character_podcast_how-god-tests-your-faith_pt-2.mp3?dest-id=430545",
@@ -202,13 +209,6 @@
    "enclosure": "https://traffic.libsyn.com/secure/dailyhope/2026-10-26_DailyHope_this-is-us_podcast_what-on-earth-am-i-here-for_pt-3.mp3?dest-id=430545",
    "guid": "https://dailyhope.s3.us-east-1.amazonaws.com/broadcast-mp3-podcast/2026-10-26_DailyHope_this-is-us_podcast_what-on-earth-am-i-here-for_pt-3.mp3",
    "title": "What on Earth Am I Here For? - Part 3"
-  },
-  {
-   "date": "2026-10-23",
-   "durationSec": 1223,
-   "enclosure": "https://traffic.libsyn.com/secure/dailyhope/2026-10-23_DailyHope_this-is-us_podcast_what-on-earth-am-i-here-for_pt-2.mp3?dest-id=430545",
-   "guid": "https://dailyhope.s3.us-east-1.amazonaws.com/broadcast-mp3-podcast/2026-10-23_DailyHope_this-is-us_podcast_what-on-earth-am-i-here-for_pt-2.mp3",
-   "title": "What on Earth Am I Here For? - Part 2"
   }
  ]
 }

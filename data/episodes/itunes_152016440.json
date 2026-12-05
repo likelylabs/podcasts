@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-05",
+   "durationSec": 714,
+   "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/0dbc8964-a08c-4ada-8b10-b1cf0a89eb8a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=0dbc8964-a08c-4ada-8b10-b1cf0a89eb8a&feed=BA5QWI2p",
+   "guid": "A6E4B7A5-2E3C-4799-B601-4D7AD3F299E6",
+   "title": "U.S. Lost Jobs in November for the First Time Since July"
+  },
+  {
+   "date": "2026-12-04",
+   "durationSec": 870,
+   "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/2dd07d4c-cd6f-4c59-91c0-ee64d0a823b9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=2dd07d4c-cd6f-4c59-91c0-ee64d0a823b9&feed=BA5QWI2p",
+   "guid": "7A9DA237-1B03-4233-BEF4-55023093DA62",
+   "title": "The State Going All-In on Data Centers"
+  },
+  {
+   "date": "2026-12-04",
+   "durationSec": 604,
+   "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/1c27dd4f-e7a3-45e4-abca-9eb43e9caad0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=1c27dd4f-e7a3-45e4-abca-9eb43e9caad0&feed=BA5QWI2p",
+   "guid": "0335304E-6175-41F6-B0AE-2F8755DD1E2E",
+   "title": "A Bruising Day on Capitol Hill for Nvidia’s Jensen Huang"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 995,
    "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/7567dea5-1061-4b66-bc42-809574792e8e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=7567dea5-1061-4b66-bc42-809574792e8e&feed=BA5QWI2p",
@@ -188,27 +209,6 @@
    "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/aa5f372b-775f-458a-a8d9-26ffb214b042/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=aa5f372b-775f-458a-a8d9-26ffb214b042&feed=BA5QWI2p",
    "guid": "4E6FE17C-6F10-4093-9D28-11D55841785D",
    "title": "Sean Duffy Wants $50 Billion to Prevent More Travel Chaos"
-  },
-  {
-   "date": "2026-11-15",
-   "durationSec": 1427,
-   "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/e2201d42-1110-4f2d-ba31-ce352348b5d4/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=e2201d42-1110-4f2d-ba31-ce352348b5d4&feed=BA5QWI2p",
-   "guid": "9A266A92-4695-4A95-A92A-D4D13FD4597E",
-   "title": "Where Does Nvidia Go From Here?"
-  },
-  {
-   "date": "2026-11-14",
-   "durationSec": 298,
-   "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/db97bafb-7d8c-4ac7-b7d2-d31afb877a0b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=db97bafb-7d8c-4ac7-b7d2-d31afb877a0b&feed=BA5QWI2p",
-   "guid": "2635D786-A73A-43BA-B6B3-9CC1C8CA921B",
-   "title": "What’s News in Markets: Nvidia’s Next Chapter, Coreweave’s Bullish Backlog, Microsoft’s Global Outage"
-  },
-  {
-   "date": "2026-11-14",
-   "durationSec": 926,
-   "enclosure": "https://dowjones.simplecastaudio.com/3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b/episodes/3489ceff-f44d-4ec9-9468-84028c25ccaf/audio/128/default.mp3?aid=rss_feed&awCollectionId=3d1c8b0a-4b6d-4ea9-a455-ab1adaa7e74b&awEpisodeId=3489ceff-f44d-4ec9-9468-84028c25ccaf&feed=BA5QWI2p",
-   "guid": "EBD40812-F426-48FA-A569-9AB894C75537",
-   "title": "Flights Grounded Across the U.S."
   }
  ]
 }

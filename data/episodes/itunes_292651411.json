@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-05",
+   "durationSec": 1588,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prlqct.mp3",
+   "guid": "urn:bbc:podcast:w3ct8flr",
+   "title": "Nvidia: Can America trust its tech giants?"
+  },
+  {
+   "date": "2026-12-05",
+   "durationSec": 535,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prjb88.mp3",
+   "guid": "urn:bbc:podcast:p0prjcbw",
+   "title": "AI encryption fears sends Bitcoin falling"
+  },
+  {
+   "date": "2026-12-04",
+   "durationSec": 1586,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prd035.mp3",
+   "guid": "urn:bbc:podcast:w3ct8fr8",
+   "title": "Jensen Huang grilled at US Senate"
+  },
+  {
    "date": "2026-12-04",
    "durationSec": 537,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr918g.mp3",
@@ -188,27 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmzgfy.mp3",
    "guid": "urn:bbc:podcast:w3ct8fln",
    "title": "US Airlines grounded"
-  },
-  {
-   "date": "2026-11-14",
-   "durationSec": 553,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmwzgh.mp3",
-   "guid": "urn:bbc:podcast:p0pmwzvf",
-   "title": "Out of Office: Are we too reliant on Microsoft?"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 1586,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmqv8s.mp3",
-   "guid": "urn:bbc:podcast:w3ct8fr5",
-   "title": "Nvidia without Jensen Huang: What happens next?"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 535,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmndfr.mp3",
-   "guid": "urn:bbc:podcast:p0pmngwp",
-   "title": "Jensen Huang out at Nvidia"
   }
  ]
 }

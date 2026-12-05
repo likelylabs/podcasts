@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "durationSec": 475,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prfzx3.mp3",
+   "guid": "urn:bbc:podcast:p0prg0ld",
+   "title": "Talking about online shopping"
+  },
+  {
    "date": "2026-11-27",
    "durationSec": 463,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pq6lbm.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nldfwl.mp3",
    "guid": "urn:bbc:podcast:p0nldg6b",
    "title": "Real Easy English: Talking about DIY"
-  },
-  {
-   "date": "2026-05-08",
-   "durationSec": 380,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nk2nsf.mp3",
-   "guid": "urn:bbc:podcast:p0nk2r0x",
-   "title": "Real Easy English: Talking about fruit"
   }
  ]
 }
