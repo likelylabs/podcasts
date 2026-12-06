@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-05",
+   "durationSec": 3911,
+   "enclosure": "https://sphinx.acast.com/p/open/s/69d4da06bfb0dc501b2ef5c2/e/6b0e839022b52e2d1dfd7fd7/media.mp3",
+   "guid": "6b0e839022b52e2d1dfd7fd7",
+   "title": "When Room Number Matters Part 2"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 5772,
    "enclosure": "https://sphinx.acast.com/p/open/s/69d4da06bfb0dc501b2ef5c2/e/6ae6b37f7af5f087de61c825/media.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://sphinx.acast.com/p/open/s/69d4da06bfb0dc501b2ef5c2/e/6acddb91da4ec19c538aa642/media.mp3",
    "guid": "6acddb91da4ec19c538aa642",
    "title": "The Gates Are Open Part 2"
-  },
-  {
-   "date": "2026-10-14",
-   "durationSec": 3327,
-   "enclosure": "https://sphinx.acast.com/p/open/s/69d4da06bfb0dc501b2ef5c2/e/6acddabcda4ec19c538aa641/media.mp3",
-   "guid": "6acddabcda4ec19c538aa641",
-   "title": "The Gates Are Open Part 1"
   }
  ]
 }

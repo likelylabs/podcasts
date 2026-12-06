@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-06",
+   "durationSec": 181,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3193601.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3193601?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Faux coup de file et accusations de complot: que prépare Poutine? - Vos questions sms -"
+  },
+  {
+   "date": "2026-12-06",
+   "durationSec": 3705,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3193608.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3193608?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Faux coup de file et accusations de complot: que prépare Poutine? - L'intégrale -"
+  },
+  {
+   "date": "2026-12-05",
+   "durationSec": 745,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3189372.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3189372?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Isabelle Rivère - Kate, Harry, Meghan: rancoeurs et confidences"
+  },
+  {
    "date": "2026-12-05",
    "durationSec": 295,
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3189368.mp3?origin=rss",
@@ -188,27 +209,6 @@
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3133810.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3133810?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Flavie Flament - Elle a choisi de parler"
-  },
-  {
-   "date": "2026-11-27",
-   "durationSec": 728,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3124011.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3124011?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Jean-Noël Barrot - Ukraine: la guerre hors de contrôle?"
-  },
-  {
-   "date": "2026-11-27",
-   "durationSec": 396,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3124009.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3124009?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Ukraine : la guerre change d'échelle - Vos questions sms -"
-  },
-  {
-   "date": "2026-11-27",
-   "durationSec": 3699,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3124008.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3124008?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Ukraine : la guerre change d'échelle - L'intégrale -"
   }
  ]
 }
