@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-06",
+   "durationSec": 738,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3193477.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3193477?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Lucas Menget - de retour d'Ukraine: \"Le pire hiver de la guerre\"."
+  },
+  {
+   "date": "2026-12-06",
    "durationSec": 181,
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3193601.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3193601?productor=6889b58c-454d-4b39-be81-d14254401a23",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3137322.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3137322?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Affaire Bardella, percée de Lisnard : premières alertes au RN ? - L'intégrale"
-  },
-  {
-   "date": "2026-11-27",
-   "durationSec": 755,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3133810.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3133810?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Flavie Flament - Elle a choisi de parler"
   }
  ]
 }

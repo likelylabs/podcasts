@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "durationSec": 1806,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prtt42.mp3",
+   "guid": "urn:bbc:podcast:p0prtt8b",
+   "title": "Abu Dhabi GP Review: Verstappen’s Perfect Ending"
+  },
+  {
    "date": "2026-12-06",
    "durationSec": 1443,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prpdy0.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pc4m1x.mp3",
    "guid": "urn:bbc:podcast:p0pc4mc6",
    "title": "Azerbaijan GP Preview: Can Kimi Conquer Baku?"
-  },
-  {
-   "date": "2026-09-17",
-   "durationSec": 1659,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pb20bt.mp3",
-   "guid": "urn:bbc:podcast:p0pb23sn",
-   "title": "Chequered Flag Extra: Verstappen vs 100 Go-Karts"
   }
  ]
 }
