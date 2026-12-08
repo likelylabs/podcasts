@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-07",
+   "durationSec": 3107,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0plmj93.mp3",
+   "guid": "urn:bbc:podcast:p0plmh9b",
+   "title": "Archive: Karma"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 3302,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pl9xzb.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ntls0h.mp3",
    "guid": "urn:bbc:podcast:m002y1gt",
    "title": "Vigée Le Brun"
-  },
-  {
-   "date": "2026-07-16",
-   "durationSec": 3284,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nsj70w.mp3",
-   "guid": "urn:bbc:podcast:m002xp5l",
-   "title": "The Delian League"
   }
  ]
 }
