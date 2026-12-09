@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-08",
+   "durationSec": 162,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps36qz.mp3",
+   "guid": "urn:bbc:podcast:p0ps37vt",
+   "title": "Itching to"
+  },
+  {
    "date": "2026-12-01",
    "durationSec": 134,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqrlyc.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nm1vs6.mp3",
    "guid": "urn:bbc:podcast:p0nm1wl1",
    "title": "The English We Speak: In over my head"
-  },
-  {
-   "date": "2026-05-12",
-   "durationSec": 152,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nkqkvj.mp3",
-   "guid": "urn:bbc:podcast:p0nkqlyq",
-   "title": "The English We Speak: A hunch"
   }
  ]
 }

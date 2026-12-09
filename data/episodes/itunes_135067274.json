@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "durationSec": 1550,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3",
+   "guid": "urn:bbc:podcast:p0ps52pp",
+   "title": "Germany gets first far-right state premier since WW2"
+  },
+  {
    "date": "2026-12-08",
    "durationSec": 1720,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppkq65.mp3",
    "guid": "urn:bbc:podcast:p0ppkqn5",
    "title": "Stock markets jump after Nvidia boss reinstated"
-  },
-  {
-   "date": "2026-11-24",
-   "durationSec": 1896,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pphdx7.mp3",
-   "guid": "urn:bbc:podcast:p0pphgd5",
-   "title": "Jensen Huang reinstated as Nvidia CEO"
   }
  ]
 }

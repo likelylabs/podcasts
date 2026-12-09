@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-08",
+   "durationSec": 197,
+   "enclosure": "https://api-audiodata.babybus.com/audio/url/0/en/74419/2288877.mp3?v=3E8A51C3D3392C9BB7D018AB62F5E33E",
+   "guid": "C4B5C02555D89948EADC485C43FF08C8",
+   "title": "Showdown at the Icy Wonderland P2 | Snowflake Town"
+  },
+  {
+   "date": "2026-12-08",
    "durationSec": 138,
    "enclosure": "https://api-audiodata.babybus.com/audio/url/0/en/74419/2288860.mp3?v=C4E6D2A71F44918BBD55A688D359C064",
    "guid": "5EB6FD8C127AB1032CF38CDED4AB7584",
@@ -201,13 +208,6 @@
    "enclosure": "https://api-audiodata.babybus.com/audio/url/0/en/74419/2288329.mp3?v=5E46E582788E97C11CF529F1B029AD21",
    "guid": "D806F463015FCA69419B18D2EAF95A66",
    "title": "Surrender! Grim Porker! P2丨Bubble Island"
-  },
-  {
-   "date": "2026-10-30",
-   "durationSec": 171,
-   "enclosure": "https://api-audiodata.babybus.com/audio/url/0/en/74419/2288328.mp3?v=439E45839F04F8A8927344673893FD20",
-   "guid": "BE3029F498FC0BE5728C3072E6FE6763",
-   "title": "Surrender! Grim Porker! P1丨Bubble Island"
   }
  ]
 }

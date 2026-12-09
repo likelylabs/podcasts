@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "durationSec": 1397,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps5xkh.mp3",
+   "guid": "urn:bbc:podcast:p0ps5y4t",
+   "title": "The maths makeover"
+  },
+  {
    "date": "2026-12-07",
    "durationSec": 1065,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prkfpr.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmc34s.mp3",
    "guid": "urn:bbc:podcast:p0pmc3h1",
    "title": "Ten years of progress"
-  },
-  {
-   "date": "2026-11-10",
-   "durationSec": 1620,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm27mn.mp3",
-   "guid": "urn:bbc:podcast:p0pm2gtr",
-   "title": "The model trap: Exposing Jeffrey Epstein’s network"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "durationSec": 1337,
+   "enclosure": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b186c81d4f11e3b9bcbb66b/media.mp3",
+   "guid": "6b186c81d4f11e3b9bcbb66b",
+   "title": "Market Huangst"
+  },
+  {
    "date": "2026-12-04",
    "durationSec": 1320,
    "enclosure": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b11d1588a789222c7c8e5d7/media.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6a90879da5bd8d1a783abb26/media.mp3",
    "guid": "6a90879da5bd8d1a783abb26",
    "title": "Canada says no thank you"
-  },
-  {
-   "date": "2026-08-26",
-   "durationSec": 1378,
-   "enclosure": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6a8dd30b83ad88db015d0aa6/media.mp3",
-   "guid": "6a8dd30b83ad88db015d0aa6",
-   "title": "Bombing the bond market"
   }
  ]
 }
