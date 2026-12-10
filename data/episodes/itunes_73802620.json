@@ -1,11 +1,32 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "durationSec": 2315,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4n25.mp3",
+   "guid": "urn:bbc:podcast:p0ps4npj",
+   "title": "UAE and Saudi Arabia: From partners to rivals - part two"
+  },
+  {
+   "date": "2026-12-10",
+   "durationSec": 2357,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4kdq.mp3",
+   "guid": "urn:bbc:podcast:p0ps4lm6",
+   "title": "UAE and Saudi Arabia: From partners to rivals - part one"
+  },
+  {
    "date": "2026-12-09",
    "durationSec": 1397,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps5xkh.mp3",
    "guid": "urn:bbc:podcast:p0ps5y4t",
    "title": "The maths makeover"
+  },
+  {
+   "date": "2026-12-08",
+   "durationSec": 1703,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps1t7x.mp3",
+   "guid": "urn:bbc:podcast:p0ps1v0b",
+   "title": "Gaza birders without borders"
   },
   {
    "date": "2026-12-07",
@@ -188,27 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pms2sb.mp3",
    "guid": "urn:bbc:podcast:p0pms4s8",
    "title": "The tomb in the mountain"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 1645,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmnysy.mp3",
-   "guid": "urn:bbc:podcast:p0pmp0bf",
-   "title": "The Global Story: Why the Nvidia scandal is bigger than one tech CEO’s affair"
-  },
-  {
-   "date": "2026-11-12",
-   "durationSec": 2511,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm8g4v.mp3",
-   "guid": "urn:bbc:podcast:p0pm8h05",
-   "title": "Ukraine v Russia: The drones race"
-  },
-  {
-   "date": "2026-11-11",
-   "durationSec": 1391,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmc34s.mp3",
-   "guid": "urn:bbc:podcast:p0pmc3h1",
-   "title": "Ten years of progress"
   }
  ]
 }

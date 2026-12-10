@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "durationSec": 440,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps8wjq.mp3",
+   "guid": "urn:bbc:podcast:p0ps8y33",
+   "title": "Social media ban for under 16s in UK"
+  },
+  {
    "date": "2026-12-02",
    "durationSec": 523,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr15xs.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nm99r6.mp3",
    "guid": "urn:bbc:podcast:p0nm9crs",
    "title": "Deadly Ebola virus spreads"
-  },
-  {
-   "date": "2026-05-13",
-   "durationSec": 456,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nky62n.mp3",
-   "guid": "urn:bbc:podcast:p0nky8qz",
-   "title": "Hantavirus ship evacuated"
   }
  ]
 }

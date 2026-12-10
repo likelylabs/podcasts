@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "durationSec": 1514,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psdsvf.mp3",
+   "guid": "urn:bbc:podcast:w3ct8gmd",
+   "title": "Power Players: Will AI lead to more hacks?"
+  },
+  {
    "date": "2026-12-09",
    "durationSec": 1048,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps39gk.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0plddpd.mp3",
    "guid": "urn:bbc:podcast:w3ct8gm7",
    "title": "Power Players: Is Apple missing the AI boat?"
-  },
-  {
-   "date": "2026-11-04",
-   "durationSec": 1048,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl2w95.mp3",
-   "guid": "urn:bbc:podcast:w3ct98sv",
-   "title": "Founders: The entrepreneur betting AI will replace apps"
   }
  ]
 }

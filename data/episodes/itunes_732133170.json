@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "durationSec": 3140,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ps99pd.mp3",
+   "guid": "urn:bbc:podcast:p0ps9bht",
+   "title": "Sexy or Not Sexy: The Christmas Edition"
+  },
+  {
    "date": "2026-12-08",
    "durationSec": 2135,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ps47l0.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pjnt51.mp3",
    "guid": "urn:bbc:podcast:p0pjntjd",
    "title": "Pants on a plane"
-  },
-  {
-   "date": "2026-10-23",
-   "durationSec": 2624,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pj8g9j.mp3",
-   "guid": "urn:bbc:podcast:p0pj8hdb",
-   "title": "A Bunch of Wrong-Uns"
   }
  ]
 }

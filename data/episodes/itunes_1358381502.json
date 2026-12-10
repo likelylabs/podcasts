@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "durationSec": 249,
+   "enclosure": "https://api.spreaker.com/download/episode/76956523/utf_8_q_wsl_5ffed_5f120926_12_9_26_5_03_e2_80_afpm_wav.mp3",
+   "guid": "https://api.spreaker.com/episode/76956523",
+   "title": "Fed hikes rates, signals more tightening in 2027"
+  },
+  {
+   "date": "2026-12-09",
+   "durationSec": 160,
+   "enclosure": "https://api.spreaker.com/download/episode/76949384/wsb_shadow_2026_12_09_am_fed_hike_puts_dot_plot_in_focus.mp3",
+   "guid": "https://api.spreaker.com/episode/76949384",
+   "title": "Fed Hike Puts Dot Plot In Focus"
+  },
+  {
    "date": "2026-12-08",
    "durationSec": 157,
    "enclosure": "https://api.spreaker.com/download/episode/76921526/wsb_shadow_2026_12_08_am_pentagon_readies_ukraine_aid_halt.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76178210/utf_8_q_wsl_11_4_11_4_26_10_44_e2_80_afam_mp3.mp3",
    "guid": "https://api.spreaker.com/episode/76178210",
    "title": "Uncertainty removed, optimism returns"
-  },
-  {
-   "date": "2026-11-04",
-   "durationSec": 269,
-   "enclosure": "https://api.spreaker.com/download/episode/76172925/utf_8_q_wsbf_5fcombined_5f110426_11_4_26_6_32_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76172925",
-   "title": "Wall Street rallies after blue tsunami"
-  },
-  {
-   "date": "2026-11-04",
-   "durationSec": 369,
-   "enclosure": "https://api.spreaker.com/download/episode/76158726/utf_8_q_wsl_11_3_11_3_26_10_31_e2_80_afam_mp3.mp3",
-   "guid": "https://api.spreaker.com/episode/76158726",
-   "title": "Midterm elections & earnings"
   }
  ]
 }
