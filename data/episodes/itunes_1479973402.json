@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "durationSec": 1690,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk9dyx.mp3",
+   "guid": "urn:bbc:podcast:p0pm97q4",
+   "title": "History of Tea (Radio Edit)"
+  },
+  {
    "date": "2026-12-04",
    "durationSec": 1687,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk9dmg.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ndpt9m.mp3",
    "guid": "urn:bbc:podcast:p0ndpj3n",
    "title": "Philippe, Duc d’Orléans (Radio Edit)"
-  },
-  {
-   "date": "2026-05-08",
-   "durationSec": 1688,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nc08sw.mp3",
-   "guid": "urn:bbc:podcast:p0nc092x",
-   "title": "Renaissance Medicine (Radio Edit)"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "durationSec": 1584,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psmrpv.mp3",
+   "guid": "urn:bbc:podcast:w3ct8fr9",
+   "title": "Jensen Huang says 'Sorry' for security failings ahead of latest grilling"
+  },
+  {
    "date": "2026-12-10",
    "durationSec": 1586,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psdsfx.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnr2b2.mp3",
    "guid": "urn:bbc:podcast:w3ct8fwq",
    "title": "The verdicts are in for GTA 6 and Anthropic's value"
-  },
-  {
-   "date": "2026-11-19",
-   "durationSec": 536,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnnjlw.mp3",
-   "guid": "urn:bbc:podcast:p0pnnk28",
-   "title": "Grand Theft Auto 6: The early reviews are in..."
   }
  ]
 }

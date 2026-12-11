@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "durationSec": 3082,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmffqz.mp3",
+   "guid": "urn:bbc:podcast:m003417m",
+   "title": "Margaret Cavendish"
+  },
+  {
    "date": "2026-12-07",
    "durationSec": 3107,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0plmj93.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nw62hn.mp3",
    "guid": "urn:bbc:podcast:m002ybkj",
    "title": "Seashells"
-  },
-  {
-   "date": "2026-07-23",
-   "durationSec": 3383,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ntls0h.mp3",
-   "guid": "urn:bbc:podcast:m002y1gt",
-   "title": "Vigée Le Brun"
   }
  ]
 }

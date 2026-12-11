@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-10",
+   "durationSec": 400,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psghlz.mp3",
+   "guid": "urn:bbc:podcast:p0psgn8p",
+   "title": "The future of Vietnam’s coffee"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 373,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr6j7k.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nmfyjw.mp3",
    "guid": "urn:bbc:podcast:p0nmg0q1",
    "title": "Making cities feel quieter"
-  },
-  {
-   "date": "2026-05-14",
-   "durationSec": 395,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nl4l5w.mp3",
-   "guid": "urn:bbc:podcast:p0nl4mwz",
-   "title": "How reading shapes your brain"
   }
  ]
 }

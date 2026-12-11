@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "durationSec": 1598,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psl17y.mp3",
+   "guid": "urn:bbc:podcast:p0psl6xy",
+   "title": "The man who climbed Everest without legs"
+  },
+  {
    "date": "2026-12-10",
    "durationSec": 2315,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4n25.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmwz7d.mp3",
    "guid": "urn:bbc:podcast:p0pmwzsh",
    "title": "Living through the Gaza floods"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 1590,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pms2sb.mp3",
-   "guid": "urn:bbc:podcast:p0pms4s8",
-   "title": "The tomb in the mountain"
   }
  ]
 }

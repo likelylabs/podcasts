@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "durationSec": 2553,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psm2sx.mp3",
+   "guid": "urn:bbc:podcast:p0psm55n",
+   "title": "A Tribute to Ian Robertson"
+  },
+  {
    "date": "2026-12-08",
    "durationSec": 3421,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0przr0r.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pbtc10.mp3",
    "guid": "urn:bbc:podcast:p0pbtcjk",
    "title": "Prem season predictions & Edwards joins England"
-  },
-  {
-   "date": "2026-09-17",
-   "durationSec": 4378,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p9zhdc.mp3",
-   "guid": "urn:bbc:podcast:p0p9zll2",
-   "title": "Prem Players Special: Fin Smith, LRZ, JVP & more!"
   }
  ]
 }

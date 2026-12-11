@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "durationSec": 237,
+   "enclosure": "https://api.spreaker.com/download/episode/76970054/utf_8_q_wsl_5fcombined_5f121026_12_10_26_12_32_e2_80_afpm_wav.mp3",
+   "guid": "https://api.spreaker.com/episode/76970054",
+   "title": "Anthropic's Amodei, not Claude, is Person of the Year"
+  },
+  {
+   "date": "2026-12-10",
+   "durationSec": 180,
+   "enclosure": "https://api.spreaker.com/download/episode/76964541/wsb_shadow_2026_12_10_am_all_eyes_on_cpi_after_fed_hike.mp3",
+   "guid": "https://api.spreaker.com/episode/76964541",
+   "title": "All Eyes On CPI After Fed Hike"
+  },
+  {
    "date": "2026-12-10",
    "durationSec": 249,
    "enclosure": "https://api.spreaker.com/download/episode/76956523/utf_8_q_wsl_5ffed_5f120926_12_9_26_5_03_e2_80_afpm_wav.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76195399/utf_8_q_wsl_11_5_11_5_26_10_53_e2_80_afam_mp3.mp3",
    "guid": "https://api.spreaker.com/episode/76195399",
    "title": "Fear grips the market"
-  },
-  {
-   "date": "2026-11-05",
-   "durationSec": 253,
-   "enclosure": "https://api.spreaker.com/download/episode/76190240/utf_8_q_wsbf_5fcombined_5f110526_11_5_26_7_32_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76190240",
-   "title": "Wall Street sheds jitters as fear gauge tumbles"
-  },
-  {
-   "date": "2026-11-05",
-   "durationSec": 559,
-   "enclosure": "https://api.spreaker.com/download/episode/76178210/utf_8_q_wsl_11_4_11_4_26_10_44_e2_80_afam_mp3.mp3",
-   "guid": "https://api.spreaker.com/episode/76178210",
-   "title": "Uncertainty removed, optimism returns"
   }
  ]
 }
