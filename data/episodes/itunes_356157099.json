@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-12",
+   "durationSec": 2669,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pstqrk.mp3",
+   "guid": "urn:bbc:podcast:w1730bndtvlnspr",
+   "title": "Security researcher exposes world leaders' passports"
+  },
+  {
+   "date": "2026-12-11",
+   "durationSec": 2782,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrlsv.mp3",
+   "guid": "urn:bbc:podcast:w1730bndtvlmygv",
+   "title": "Eisenkot vows \"repair and healing\""
+  },
+  {
    "date": "2026-12-11",
    "durationSec": 2785,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psmmml.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq4y9c.mp3",
    "guid": "urn:bbc:podcast:w1730bnd39z0lkz",
    "title": "Are data centres in space a good idea?"
-  },
-  {
-   "date": "2026-11-26",
-   "durationSec": 2849,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq2gby.mp3",
-   "guid": "urn:bbc:podcast:w1730bnd39yzrc2",
-   "title": "US regulators approve a million data satellites in space"
-  },
-  {
-   "date": "2026-11-26",
-   "durationSec": 2831,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppy9sq.mp3",
-   "guid": "urn:bbc:podcast:w1730bnd39yxpnw",
-   "title": "US: New tariffs on countries including China"
   }
  ]
 }

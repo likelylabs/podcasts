@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-12",
+   "durationSec": 1676,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prk1b0.mp3",
+   "guid": "urn:bbc:podcast:p0prh0gw",
+   "title": "The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs"
+  },
+  {
    "date": "2026-12-05",
    "durationSec": 1668,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pq98t5.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nlhsj5.mp3",
    "guid": "urn:bbc:podcast:p0nkc6th",
    "title": "The News Quiz Ep5. Starmer psychodrama"
-  },
-  {
-   "date": "2026-05-16",
-   "durationSec": 1706,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nk60zt.mp3",
-   "guid": "urn:bbc:podcast:p0nk5rj1",
-   "title": "The News Quiz: Ep4. The people have spoken"
   }
  ]
 }

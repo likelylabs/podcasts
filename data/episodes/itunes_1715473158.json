@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-11",
+   "durationSec": 1646,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pspc2t.mp3",
+   "guid": "urn:bbc:podcast:w3ct8m9v",
+   "title": "Why Jacky Liang’s death struck a nerve in China"
+  },
+  {
    "date": "2026-12-10",
    "durationSec": 1632,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psgbf8.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pl00n7.mp3",
    "guid": "urn:bbc:podcast:w3ct8mjg",
    "title": "They fled Russia. The US sent them back"
-  },
-  {
-   "date": "2026-11-02",
-   "durationSec": 1581,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pktfbs.mp3",
-   "guid": "urn:bbc:podcast:w3ct8mcy",
-   "title": "Anthropic warns its AI could be dangerous. So why do people want to invest?"
   }
  ]
 }

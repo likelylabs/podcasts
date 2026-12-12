@@ -1,6 +1,27 @@
 {
  "episodes": [
   {
+   "date": "2026-12-12",
+   "durationSec": 886,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3221384.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3221384?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Antoine Mesnier - Son combat contre la maladie de Charcot"
+  },
+  {
+   "date": "2026-12-12",
+   "durationSec": 3664,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3221421.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3221421?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "David Lisnard : succès d'audience mais combien de convaincus ? - L'intégrale -"
+  },
+  {
+   "date": "2026-12-12",
+   "durationSec": 444,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3221415.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3221415?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "David Lisnard : succès d'audience mais combien de convaincus ? - Vos questions sms -"
+  },
+  {
    "date": "2026-12-11",
    "durationSec": 746,
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3217063.mp3?origin=rss",
@@ -188,27 +209,6 @@
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3175126.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3175126?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Sarkozy condamné, Hollande en campagne… Les Ex à l’affiche - L'intégrale -"
-  },
-  {
-   "date": "2026-12-01",
-   "durationSec": 660,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3170211.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3170211?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Virginie Calmels - Présidentielle, récession: les patrons se rebiffent"
-  },
-  {
-   "date": "2026-12-01",
-   "durationSec": 405,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3170418.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3170418?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Espagne : l'extrême droite revient... 50 ans après Franco - Vos questions sms -"
-  },
-  {
-   "date": "2026-12-01",
-   "durationSec": 3780,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3170550.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3170550?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Espagne : l'extrême droite revient... 50 ans après Franco - L'intégrale -"
   }
  ]
 }
