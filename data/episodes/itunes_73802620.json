@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-14",
+   "durationSec": 1201,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psskjs.mp3",
+   "guid": "urn:bbc:podcast:p0pssqbp",
+   "title": "Can China win the AI race without advanced chips?"
+  },
+  {
    "date": "2026-12-13",
    "durationSec": 1539,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psl7ft.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn9b26.mp3",
    "guid": "urn:bbc:podcast:p0pn9dh3",
    "title": "Libya: From Bombs to Boom?"
-  },
-  {
-   "date": "2026-11-16",
-   "durationSec": 1956,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn76s8.mp3",
-   "guid": "urn:bbc:podcast:p0pn77v1",
-   "title": "Ten years of CrowdScience"
   }
  ]
 }
