@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "durationSec": 177,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptb77x.mp3",
+   "guid": "urn:bbc:podcast:p0ptb93d",
+   "title": "Up there"
+  },
+  {
    "date": "2026-12-08",
    "durationSec": 162,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps36qz.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nn9jhl.mp3",
    "guid": "urn:bbc:podcast:p0nn9jvy",
    "title": "The English We Speak: Gatekeep"
-  },
-  {
-   "date": "2026-05-19",
-   "durationSec": 173,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nm1vs6.mp3",
-   "guid": "urn:bbc:podcast:p0nm1wl1",
-   "title": "The English We Speak: In over my head"
   }
  ]
 }

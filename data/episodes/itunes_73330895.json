@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-14",
+   "durationSec": 1795,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmws14.mp3",
+   "guid": "urn:bbc:podcast:p0pmwqt8",
+   "title": "Archive: The Restoration"
+  },
+  {
    "date": "2026-12-10",
    "durationSec": 3082,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmffqz.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nxf51w.mp3",
    "guid": "urn:bbc:podcast:p0nwwkjc",
    "title": "Archive: Aphra Behn"
-  },
-  {
-   "date": "2026-07-30",
-   "durationSec": 3209,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nw62hn.mp3",
-   "guid": "urn:bbc:podcast:m002ybkj",
-   "title": "Seashells"
   }
  ]
 }

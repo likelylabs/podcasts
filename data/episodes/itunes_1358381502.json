@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "durationSec": 166,
+   "enclosure": "https://api.spreaker.com/download/episode/77075233/wsb_shadow_2026_12_15_am_congress_moves_to_lift_supersonic_flight_ban.mp3",
+   "guid": "https://api.spreaker.com/episode/77075233",
+   "title": "Congress Moves to Lift Supersonic Flight Ban"
+  },
+  {
+   "date": "2026-12-14",
+   "durationSec": 193,
+   "enclosure": "https://api.spreaker.com/download/episode/77050455/wsb_shadow_2026_12_14_am_g20_opens_in_miami_amid_trade_disputes.mp3",
+   "guid": "https://api.spreaker.com/episode/77050455",
+   "title": "G20 Opens in Miami Amid Trade Disputes"
+  },
+  {
    "date": "2026-12-11",
    "durationSec": 224,
    "enclosure": "https://api.spreaker.com/download/episode/76986065/wsb_shadow_2026_12_11_am_ai_buildout_faces_financing_and_grid_delays.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76264615/wsb110926.mp3",
    "guid": "https://api.spreaker.com/episode/76264615",
    "title": "The spy who loved Nvidia"
-  },
-  {
-   "date": "2026-11-09",
-   "durationSec": 277,
-   "enclosure": "https://api.spreaker.com/download/episode/76244573/utf_8_q_wsb_5fcombined_5f110826_11_8_26_11_24_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76244573",
-   "title": "Anthropic's historic IPO roadshow begins"
-  },
-  {
-   "date": "2026-11-06",
-   "durationSec": 288,
-   "enclosure": "https://api.spreaker.com/download/episode/76209268/utf_8_q_wsbf_5fcombined_5f110626_11_6_26_7_38_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76209268",
-   "title": "Sayonara, Cybertruck"
   }
  ]
 }
