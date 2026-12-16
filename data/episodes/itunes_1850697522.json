@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "durationSec": 1337,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pt9vvy.mp3",
+   "guid": "urn:bbc:podcast:p0pt9w0v",
+   "title": "How Jacky Liang’s killing became a test of Chinese identity"
+  },
+  {
    "date": "2026-12-12",
    "durationSec": 1049,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psp9d1.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p8c0fy.mp3",
    "guid": "urn:bbc:podcast:w3ct9byz",
    "title": "Why are Australia’s native animals going extinct?"
-  },
-  {
-   "date": "2026-09-09",
-   "durationSec": 1123,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p8c05t.mp3",
-   "guid": "urn:bbc:podcast:p0p8c09r",
-   "title": "Can Indonesia stop SE Asia’s annual smoke haze?"
   }
  ]
 }

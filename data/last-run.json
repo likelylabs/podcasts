@@ -1,12 +1,12 @@
 {
  "aborted": null,
  "budget": 3000,
- "episode_lists_pruned": 3,
- "failures": 4,
- "feeds_bad": 43,
- "feeds_ok": 849,
- "feeds_validated": 892,
- "finishedAt": "2026-12-15T23:10:03+08:00",
+ "episode_lists_pruned": 1,
+ "failures": 7,
+ "feeds_bad": 46,
+ "feeds_ok": 847,
+ "feeds_validated": 893,
+ "finishedAt": "2026-12-16T17:33:49+08:00",
  "markets": {
   "hk": {
    "chart": 100,
@@ -20,7 +20,7 @@
   },
   "my": {
    "chart": 100,
-   "chart_resolved": 94,
+   "chart_resolved": 93,
    "keyword_hits": {
     "华语": 18,
     "马来西亚": 6
@@ -47,12 +47,12 @@
   }
  },
  "podcastindex": "skipped (no PODCASTINDEX_KEY/SECRET)",
- "pool": 889,
- "pool_forgotten": 3,
- "requests": 1244,
- "rthk_episodes": 30504,
+ "pool": 891,
+ "pool_forgotten": 2,
+ "requests": 1246,
+ "rthk_episodes": 30581,
  "rthk_programmes": 330,
- "seconds": 1157,
- "startedAt": "2026-12-15T22:50:46+08:00",
+ "seconds": 2017,
+ "startedAt": "2026-12-16T17:00:13+08:00",
  "warnings": []
 }
