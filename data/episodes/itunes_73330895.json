@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "durationSec": 3029,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnlmn4.mp3",
+   "guid": "urn:bbc:podcast:m00349s6",
+   "title": "The Pre-Raphaelites"
+  },
+  {
    "date": "2026-12-14",
    "durationSec": 1795,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmws14.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ny4m97.mp3",
    "guid": "urn:bbc:podcast:p0nx0z4j",
    "title": "Archive: Coffee"
-  },
-  {
-   "date": "2026-08-06",
-   "durationSec": 3131,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nxf51w.mp3",
-   "guid": "urn:bbc:podcast:p0nwwkjc",
-   "title": "Archive: Aphra Behn"
   }
  ]
 }
