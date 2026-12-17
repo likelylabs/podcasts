@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "durationSec": 197,
+   "enclosure": "https://api.spreaker.com/download/episode/77093658/wsb_shadow_2026_12_16_am_nvidia_shares_fall_51_from_peak.mp3",
+   "guid": "https://api.spreaker.com/episode/77093658",
+   "title": "Nvidia Shares Fall 51% From Peak"
+  },
+  {
    "date": "2026-12-15",
    "durationSec": 166,
    "enclosure": "https://api.spreaker.com/download/episode/77075233/wsb_shadow_2026_12_15_am_congress_moves_to_lift_supersonic_flight_ban.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76272849/utf_8_q_wsl_5fcombined_5f110926_11_9_26_1_48_e2_80_afpm_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76272849",
    "title": "Nvidia spy saga takes a DOJ turn"
-  },
-  {
-   "date": "2026-11-09",
-   "durationSec": 357,
-   "enclosure": "https://api.spreaker.com/download/episode/76264615/wsb110926.mp3",
-   "guid": "https://api.spreaker.com/episode/76264615",
-   "title": "The spy who loved Nvidia"
   }
  ]
 }
