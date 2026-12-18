@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-19",
+   "durationSec": 3399,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ptzywj.mp3",
+   "guid": "urn:bbc:podcast:m0035y9p",
+   "title": "Big F1 Quiz of the Year"
+  },
+  {
    "date": "2026-12-07",
    "durationSec": 1806,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prtt42.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pcjgn2.mp3",
    "guid": "urn:bbc:podcast:p0pcjgv0",
    "title": "Azerbaijan GP Quali Review: Drama for Russell and Antonelli"
-  },
-  {
-   "date": "2026-09-24",
-   "durationSec": 2848,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pc4m1x.mp3",
-   "guid": "urn:bbc:podcast:p0pc4mc6",
-   "title": "Azerbaijan GP Preview: Can Kimi Conquer Baku?"
   }
  ]
 }

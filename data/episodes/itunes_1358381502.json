@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-18",
+   "durationSec": 178,
+   "enclosure": "https://api.spreaker.com/download/episode/77131381/wsb_shadow_2026_12_18_am_avengers_and_dune_square_off_at_theaters.mp3",
+   "guid": "https://api.spreaker.com/episode/77131381",
+   "title": "Avengers and Dune Square Off at Theaters"
+  },
+  {
    "date": "2026-12-17",
    "durationSec": 176,
    "enclosure": "https://api.spreaker.com/download/episode/77114442/wsb_shadow_2026_12_17_am_new_york_takes_on_amazon_deliveries.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76288251/utf_8_q_wsl_5fcombined_5f111026_11_10_26_12_32_e2_80_afpm_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76288251",
    "title": "Anthropic IPO targets record $90B haul"
-  },
-  {
-   "date": "2026-11-10",
-   "durationSec": 291,
-   "enclosure": "https://api.spreaker.com/download/episode/76282580/wsb111026.mp3",
-   "guid": "https://api.spreaker.com/episode/76282580",
-   "title": "GTA 6 hype trumps the miss"
   }
  ]
 }
