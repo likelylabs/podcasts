@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-20",
+   "durationSec": 885,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3246580.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3246580?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Élizabeth Martichoux - Manifestations, hausse des taxes: Un noël sous tension"
+  },
+  {
+   "date": "2026-12-20",
    "durationSec": 318,
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3246549.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3246549?productor=6889b58c-454d-4b39-be81-d14254401a23",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3213135.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3213135?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Lecornu/Le Pen: bras de fer sur les retraités - L'intégrale -"
-  },
-  {
-   "date": "2026-12-09",
-   "durationSec": 659,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3207371.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3207371?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Dr. Yann Penverne - SAMU:  1h15 d'attente...et la mort de Morgane"
   }
  ]
 }
