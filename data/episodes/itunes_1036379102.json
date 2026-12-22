@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-21",
+   "durationSec": 402,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvcg0q.mp3",
+   "guid": "urn:bbc:podcast:p0pvcg6q",
+   "title": "Hyphenation"
+  },
+  {
    "date": "2026-12-14",
    "durationSec": 387,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nr3fhz.mp3",
    "guid": "urn:bbc:podcast:p0nr3g99",
    "title": "English in a Minute: Phrases with 'change'"
-  },
-  {
-   "date": "2026-06-15",
-   "durationSec": 362,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ns1rnn.mp3",
-   "guid": "urn:bbc:podcast:p0ns23tj",
-   "title": "Binomials"
   }
  ]
 }

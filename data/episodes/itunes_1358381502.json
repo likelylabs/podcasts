@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-22",
+   "durationSec": 231,
+   "enclosure": "https://api.spreaker.com/download/episode/77179803/utf_8_q_wsl_5fcombined_5f122126_12_21_26_1_01_e2_80_afpm_wav.mp3",
+   "guid": "https://api.spreaker.com/episode/77179803",
+   "title": "AI agents say 'I do,' OpenAI pops"
+  },
+  {
+   "date": "2026-12-21",
+   "durationSec": 193,
+   "enclosure": "https://api.spreaker.com/download/episode/77175170/wsb_shadow_2026_12_21_am_anthropic_joins_the_nasdaq_100.mp3",
+   "guid": "https://api.spreaker.com/episode/77175170",
+   "title": "Anthropic Joins the Nasdaq 100"
+  },
+  {
    "date": "2026-12-18",
    "durationSec": 178,
    "enclosure": "https://api.spreaker.com/download/episode/77131381/wsb_shadow_2026_12_18_am_avengers_and_dune_square_off_at_theaters.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76304029/utf_8_q_wsl_5fcombined_5f111126_11_11_26_12_12_e2_80_afpm_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76304029",
    "title": "Anthropic CEO prescribes AI miracles"
-  },
-  {
-   "date": "2026-11-11",
-   "durationSec": 274,
-   "enclosure": "https://api.spreaker.com/download/episode/76298873/wsb111126.mp3",
-   "guid": "https://api.spreaker.com/episode/76298873",
-   "title": "Stocking up on Costco cash"
-  },
-  {
-   "date": "2026-11-11",
-   "durationSec": 219,
-   "enclosure": "https://api.spreaker.com/download/episode/76288251/utf_8_q_wsl_5fcombined_5f111026_11_10_26_12_32_e2_80_afpm_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76288251",
-   "title": "Anthropic IPO targets record $90B haul"
   }
  ]
 }
