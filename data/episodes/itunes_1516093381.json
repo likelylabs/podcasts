@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "durationSec": 4246,
+   "enclosure": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+   "guid": "substack:post:230458923",
+   "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?"
+  },
+  {
    "date": "2026-12-03",
    "durationSec": 1481,
    "enclosure": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.substack.com/feed/podcast/193466212/e5343bce6cf37efafa778abc5594aa67.mp3",
    "guid": "substack:post:193466212",
    "title": "Michael Nielsen – How science actually progresses"
-  },
-  {
-   "date": "2026-03-21",
-   "durationSec": 5024,
-   "enclosure": "https://api.substack.com/feed/podcast/191582481/09bfc20781f3d248e53c5f3350823514.mp3",
-   "guid": "substack:post:191582481",
-   "title": "Terence Tao – Kepler, Newton, and the true nature of mathematical discovery"
   }
  ]
 }

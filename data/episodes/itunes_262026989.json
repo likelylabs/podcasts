@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-22",
+   "durationSec": 121,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvf1vr.mp3",
+   "guid": "urn:bbc:podcast:p0pvf4qj",
+   "title": "The English we speak: That old chestnut"
+  },
+  {
    "date": "2026-12-15",
    "durationSec": 177,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptb77x.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0npm428.mp3",
    "guid": "urn:bbc:podcast:p0npm5hz",
    "title": "The English We Speak: Like a moth to a flame"
-  },
-  {
-   "date": "2026-05-26",
-   "durationSec": 180,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nn9jhl.mp3",
-   "guid": "urn:bbc:podcast:p0nn9jvy",
-   "title": "The English We Speak: Gatekeep"
   }
  ]
 }

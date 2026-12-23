@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-22",
+   "durationSec": 173,
+   "enclosure": "https://api.spreaker.com/download/episode/77191917/wsb_shadow_2026_12_22_am_congress_passes_tougher_chip_export_rules.mp3",
+   "guid": "https://api.spreaker.com/episode/77191917",
+   "title": "Congress Passes Tougher Chip Export Rules"
+  },
+  {
+   "date": "2026-12-22",
    "durationSec": 231,
    "enclosure": "https://api.spreaker.com/download/episode/77179803/utf_8_q_wsl_5fcombined_5f122126_12_21_26_1_01_e2_80_afpm_wav.mp3",
    "guid": "https://api.spreaker.com/episode/77179803",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76314872/utf_8_q_wsbf_5fcombined_5f111226_11_12_26_6_48_e2_80_afam_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76314872",
    "title": "Nvidia board prepares to oust Jensen Huang"
-  },
-  {
-   "date": "2026-11-12",
-   "durationSec": 180,
-   "enclosure": "https://api.spreaker.com/download/episode/76304029/utf_8_q_wsl_5fcombined_5f111126_11_11_26_12_12_e2_80_afpm_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76304029",
-   "title": "Anthropic CEO prescribes AI miracles"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-22",
+   "durationSec": 497,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfcd5.mp3",
+   "guid": "urn:bbc:podcast:p0pvffbm",
+   "title": "Describing a job"
+  },
+  {
    "date": "2026-12-15",
    "durationSec": 483,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptb6c7.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0npm1bf.mp3",
    "guid": "urn:bbc:podcast:p0npm32p",
    "title": "Asking strangers"
-  },
-  {
-   "date": "2026-05-26",
-   "durationSec": 498,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nn9kbx.mp3",
-   "guid": "urn:bbc:podcast:p0nn9kgb",
-   "title": "Describing a job"
   }
  ]
 }
