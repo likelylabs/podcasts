@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "durationSec": 1620,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvs56n.mp3",
+   "guid": "urn:bbc:podcast:w3ct8mly",
+   "title": "How your world changed in 2026"
+  },
+  {
    "date": "2026-12-22",
    "durationSec": 1624,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvp3tv.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pms1n3.mp3",
    "guid": "urn:bbc:podcast:w3ct8m9q",
    "title": "GTA 6: A mirror of America?"
-  },
-  {
-   "date": "2026-11-12",
-   "durationSec": 1635,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmn4hw.mp3",
-   "guid": "urn:bbc:podcast:w3ct8mg7",
-   "title": "Why the Nvidia scandal is bigger than one tech CEO’s affair"
   }
  ]
 }

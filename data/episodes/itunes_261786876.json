@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "durationSec": 1398,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvh8my.mp3",
+   "guid": "urn:bbc:podcast:w3ct8gmg",
+   "title": "Power Players: The biggest business stories of 2026"
+  },
+  {
    "date": "2026-12-23",
    "durationSec": 1049,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvp2jx.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn9b1m.mp3",
    "guid": "urn:bbc:podcast:w3ct8grt",
    "title": "Follow the Money: Who pays for the AI boom now?"
-  },
-  {
-   "date": "2026-11-16",
-   "durationSec": 1049,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmxz5c.mp3",
-   "guid": "urn:bbc:podcast:w3ct8ggs",
-   "title": "Bringing baseball to Europe"
   }
  ]
 }

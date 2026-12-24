@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "durationSec": 1390,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvs0yv.mp3",
+   "guid": "urn:bbc:podcast:p0pvs188",
+   "title": "Seeing the world through animal eyes"
+  },
+  {
    "date": "2026-12-22",
    "durationSec": 1790,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pttx83.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqcjns.mp3",
    "guid": "urn:bbc:podcast:p0pqck32",
    "title": "The stigma of schizophrenia"
-  },
-  {
-   "date": "2026-11-27",
-   "durationSec": 1596,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq2hwr.mp3",
-   "guid": "urn:bbc:podcast:p0pq2lyn",
-   "title": "The descendants of the Bulgarian Miracle"
   }
  ]
 }

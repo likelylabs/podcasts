@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "durationSec": 529,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfkcl.mp3",
+   "guid": "urn:bbc:podcast:p0pvfn1c",
+   "title": "Top news stories of 2026"
+  },
+  {
    "date": "2026-12-16",
    "durationSec": 576,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptjv6x.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0npt9y8.mp3",
    "guid": "urn:bbc:podcast:p0nptc1z",
    "title": "El Niño: What to expect"
-  },
-  {
-   "date": "2026-05-27",
-   "durationSec": 580,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nnj76r.mp3",
-   "guid": "urn:bbc:podcast:p0nnj8cy",
-   "title": "Is social media 'the new smoking'?"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-23",
+   "durationSec": 2780,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvt028.mp3",
+   "guid": "urn:bbc:podcast:p0pvt13s",
+   "title": "A festive Bedtime Story from Calum."
+  },
+  {
    "date": "2026-12-22",
    "durationSec": 3533,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvm2tf.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pllv89.mp3",
    "guid": "urn:bbc:podcast:p0pllvyd",
    "title": "Introducing...The Pineapple Geezer!"
-  },
-  {
-   "date": "2026-11-05",
-   "durationSec": 3140,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0plgcjv.mp3",
-   "guid": "urn:bbc:podcast:p0plgcln",
-   "title": "Greg earns himself an Honorary title at Tittesworth Reservoir!"
   }
  ]
 }

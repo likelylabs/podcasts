@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "durationSec": 1587,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvwwdt.mp3",
+   "guid": "urn:bbc:podcast:w3ct8fww",
+   "title": "US inflation still stubbornly high"
+  },
+  {
+   "date": "2026-12-24",
+   "durationSec": 537,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvv9xn.mp3",
+   "guid": "urn:bbc:podcast:p0pvvbmg",
+   "title": "US inflation and gold's slide"
+  },
+  {
    "date": "2026-12-23",
    "durationSec": 1587,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvqkzb.mp3",
@@ -195,20 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prd035.mp3",
    "guid": "urn:bbc:podcast:w3ct8fr8",
    "title": "Jensen Huang grilled at US Senate"
-  },
-  {
-   "date": "2026-12-04",
-   "durationSec": 537,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr918g.mp3",
-   "guid": "urn:bbc:podcast:p0pr91xn",
-   "title": "Jensen Huang: Nvidia did not sell chips to China"
-  },
-  {
-   "date": "2026-12-03",
-   "durationSec": 1584,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr4zyh.mp3",
-   "guid": "urn:bbc:podcast:w3ct8fws",
-   "title": "How Warren Buffett put Omaha on the map"
   }
  ]
 }
