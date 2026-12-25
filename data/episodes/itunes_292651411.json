@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-25",
+   "durationSec": 1588,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psc6mk.mp3",
+   "guid": "urn:bbc:podcast:w3ct8flv",
+   "title": "2026 Review of the year"
+  },
+  {
+   "date": "2026-12-25",
    "durationSec": 1586,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pw1kx4.mp3",
    "guid": "urn:bbc:podcast:w3ct8frc",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psr9v5.mp3",
    "guid": "urn:bbc:podcast:p0psrcdm",
    "title": "Why SpaceX and Tesla merger talks fell apart"
-  },
-  {
-   "date": "2026-12-05",
-   "durationSec": 1588,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prlqct.mp3",
-   "guid": "urn:bbc:podcast:w3ct8flr",
-   "title": "Nvidia: Can America trust its tech giants?"
   }
  ]
 }

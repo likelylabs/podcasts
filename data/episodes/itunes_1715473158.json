@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-25",
+   "durationSec": 1696,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvy7rv.mp3",
+   "guid": "urn:bbc:podcast:p0pvy83h",
+   "title": "Has Emily ruined Paris?"
+  },
+  {
    "date": "2026-12-24",
    "durationSec": 1713,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvy7g9.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pncpnw.mp3",
    "guid": "urn:bbc:podcast:w3ct8mjj",
    "title": "AI can imitate a human. But can it think like one?"
-  },
-  {
-   "date": "2026-11-16",
-   "durationSec": 1629,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pn712h.mp3",
-   "guid": "urn:bbc:podcast:w3ct8md0",
-   "title": "Dan Carlin on AI: Lessons from the dawn of the nuclear age"
   }
  ]
 }

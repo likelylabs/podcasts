@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-25",
+   "durationSec": 2384,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvsqbc.mp3",
+   "guid": "urn:bbc:podcast:p0pvsr8l",
+   "title": "Alice Cooper: Love, God and rock ’n’ roll"
+  },
+  {
    "date": "2026-12-24",
    "durationSec": 1691,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptsdb4.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8xjt.mp3",
    "guid": "urn:bbc:podcast:p0pq8ymf",
    "title": "What do cyber-attacks and outages mean for critical infrastructure?"
-  },
-  {
-   "date": "2026-11-29",
-   "durationSec": 1609,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8sl5.mp3",
-   "guid": "urn:bbc:podcast:p0pq8wlb",
-   "title": "Epstein’s enablers in Paris"
   }
  ]
 }
