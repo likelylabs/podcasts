@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "durationSec": 2312,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvz48r.mp3",
+   "guid": "urn:bbc:podcast:p0pvz4bf",
+   "title": "It's Christmas Eve!"
+  },
+  {
    "date": "2026-12-23",
    "durationSec": 2780,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvt028.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pm2hmz.mp3",
    "guid": "urn:bbc:podcast:p0pm2hvw",
    "title": "Greg auditions for Bond, Poundland, 60 Second Styles"
-  },
-  {
-   "date": "2026-11-06",
-   "durationSec": 1855,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pllv89.mp3",
-   "guid": "urn:bbc:podcast:p0pllvyd",
-   "title": "Introducing...The Pineapple Geezer!"
   }
  ]
 }

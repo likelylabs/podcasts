@@ -1,8 +1,29 @@
 {
  "episodes": [
   {
+   "date": "2026-12-25",
+   "durationSec": 416,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3260703.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3260703?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Présidentielle: comment survivre au repas de noël? - Vos questions sms -"
+  },
+  {
+   "date": "2026-12-25",
+   "durationSec": 3918,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3260701.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3260701?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Présidentielle: comment survivre au repas de noël? L'intégrale -"
+  },
+  {
    "date": "2026-12-24",
-   "durationSec": 648,
+   "durationSec": 647,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3257464.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3257464?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Thierry Marx - Un réveillon sans se ruiner"
+  },
+  {
+   "date": "2026-12-24",
+   "durationSec": 279,
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3257656.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3257656?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Nvidia : le trouble jeu de Donald Trump avec la Chine - Vos questions sms -"
@@ -188,27 +209,6 @@
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3224124.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3224124?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Stéphane Boujnah - Economie: \"La France est touchée par les 7 fléaux de l'apocalypse\""
-  },
-  {
-   "date": "2026-12-13",
-   "durationSec": 218,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3224235.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3224235?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "À qui David Lisnard fait-il peur ? - Vos questions sms -"
-  },
-  {
-   "date": "2026-12-13",
-   "durationSec": 3654,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3224232.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3224232?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Le Pen-Mélenchon: comment ils veulent freiner David Lisnard - L'intégrale -"
-  },
-  {
-   "date": "2026-12-12",
-   "durationSec": 875,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3221384.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3221384?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Antoine Mesnier - Son combat contre la maladie de Charcot"
   }
  ]
 }

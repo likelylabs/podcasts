@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T08:12:55+08:00",
+ "generatedAt": "2026-12-25T08:08:07+08:00",
  "catalogVersion": 1,
  "replay": {
-  "generatedAt": "2026-12-24T08:08:31+08:00",
+  "generatedAt": "2026-12-25T08:00:35+08:00",
   "streamTemplate": "https://rthkaod2022.akamaized.net/m4a/radio/archive/{channel}/{slug}/m4a/{date}.m4a/master.m3u8",
   "streamVersion": 1
  },
@@ -15,55 +15,55 @@
      "title_en": "Top Podcasts",
      "shows": [
       "itunes_1529670928",
-      "itunes_1749781362",
       "itunes_1522773953",
+      "itunes_1749781362",
       "itunes_1573189055",
       "itunes_1602844524",
       "itunes_1533238835",
-      "itunes_1896311142",
       "itunes_1895661416",
       "itunes_1455784513",
+      "itunes_1896311142",
       "itunes_1577389191",
       "itunes_1647139037",
       "itunes_1536374746",
+      "itunes_1585375783",
+      "itunes_1528053800",
+      "itunes_1751211014",
       "itunes_1520392595",
       "itunes_1712064916",
-      "itunes_1585375783",
       "itunes_1491146223",
       "itunes_1528446263",
+      "itunes_1552904790",
+      "itunes_1615939013",
       "itunes_1106847606",
-      "itunes_1528053800",
-      "itunes_1535487671",
-      "itunes_1580238479",
-      "itunes_1574441855",
-      "itunes_1619340827",
-      "itunes_1559480667",
-      "itunes_1845795396",
       "itunes_1588512726",
-      "itunes_1511308681",
-      "itunes_1797203050",
+      "itunes_1619340827",
+      "itunes_1845795396",
+      "itunes_1580238479",
+      "itunes_1535487671",
+      "itunes_1574441855",
+      "itunes_1559480667",
+      "itunes_1676099257",
       "itunes_1794422481",
       "itunes_1489096912",
-      "itunes_1615939013",
-      "itunes_1498541229",
-      "itunes_1877889954",
-      "itunes_1605731163",
+      "itunes_1511308681",
       "itunes_1500839292",
-      "itunes_1671490972",
+      "itunes_1877889954",
+      "itunes_1797203050",
+      "itunes_1605731163",
       "itunes_1562003088",
-      "itunes_1477164549",
+      "itunes_1498541229",
+      "itunes_1823974818",
+      "itunes_1166949390",
+      "itunes_80063725",
+      "itunes_1523253391",
       "itunes_1549521834",
-      "itunes_1659605645",
-      "itunes_1519263839",
-      "itunes_522845993",
-      "itunes_1482731836",
-      "itunes_1552904790",
+      "itunes_1477164549",
+      "itunes_1753662430",
       "itunes_1603580035",
-      "itunes_1572447901",
-      "itunes_1532820533",
-      "itunes_1510554676",
-      "itunes_1635318254",
-      "itunes_520986449"
+      "itunes_1488080680",
+      "itunes_1671490972",
+      "itunes_1659605645"
      ]
     },
     {
@@ -77,25 +77,26 @@
       "itunes_1535657288",
       "itunes_1489096912",
       "itunes_1877889954",
+      "itunes_1753662430",
       "itunes_1659605645",
       "itunes_1635318254",
-      "itunes_1753662430",
-      "itunes_1695725745",
+      "itunes_1547953074",
+      "itunes_1735462952",
+      "itunes_1748443149",
       "itunes_1568010605",
+      "itunes_6796397486",
+      "itunes_1695725745",
+      "itunes_1725751842",
       "itunes_6799997425",
       "itunes_6808949643",
+      "itunes_1323932759",
       "itunes_1734721713",
-      "itunes_1547953074",
-      "itunes_6796397486",
-      "itunes_1735462952",
       "itunes_6816819481",
-      "itunes_1725751842",
       "itunes_1791707604",
       "itunes_1609785567",
       "itunes_1875232662",
       "itunes_1482989574",
       "itunes_1584550711",
-      "itunes_1748443149",
       "itunes_1702295143",
       "itunes_1818698422",
       "itunes_1779256753",
@@ -105,8 +106,7 @@
       "itunes_1609924024",
       "itunes_1805017532",
       "itunes_1661295723",
-      "itunes_1746197263",
-      "itunes_1560297804"
+      "itunes_1746197263"
      ]
     },
     {
@@ -240,11 +240,11 @@
      "gate": "replay",
      "source": "rthk",
      "shows": [
-      "rthk_radio3_earlyam",
       "rthk_radio3_nightmusic",
       "rthk_radio3_after_hours",
       "rthk_radio3_backchat",
       "rthk_radio3_brunch",
+      "rthk_radio3_earlyam",
       "rthk_radio3_hongkongtoday",
       "rthk_radio3_common_room",
       "rthk_radio3_money_talk",
@@ -280,11 +280,11 @@
       "rthk_radio3_theclassical",
       "rthk_radio3_trendingchina",
       "rthk_radio3_weekend_am",
+      "rthk_radio3_holiday_early_show",
+      "rthk_radio3_holiday_sunset_show",
       "rthk_radio3_100",
       "rthk_radio3_thatsanidea",
       "rthk_radio3_snackattack",
-      "rthk_radio3_holiday_early_show",
-      "rthk_radio3_holiday_sunset_show",
       "rthk_radio3_sportsbreak",
       "rthk_radio3_cephone2026",
       "rthk_radio3_policy2026",
@@ -302,22 +302,24 @@
      "gate": "replay",
      "source": "rthk",
      "shows": [
+      "rthk_radio4_midnightmass2025",
       "rthk_radio4_nightmusic",
+      "rthk_radio4_anewchristmas2026_r",
       "rthk_radio4_ArtsNews",
       "rthk_radio4_Aubade",
       "rthk_radio4_concerton4rpt",
       "rthk_radio4_concerton4",
       "rthk_radio4_delightinabite",
       "rthk_radio4_firstnotes",
-      "rthk_radio4_musicalexoticism_r",
+      "rthk_radio4_nocturne",
       "rthk_radio4_NonstopClassics",
       "rthk_radio4_Reflection",
       "rthk_radio4_simplyclassical",
       "rthk_radio4_sunsetmusicdiary",
+      "rthk_radio4_musicalexoticism_r",
       "rthk_radio4_musicfromchina_r",
       "rthk_radio4_jazzingup_r",
       "rthk_radio4_moment_musical",
-      "rthk_radio4_nocturne",
       "rthk_radio4_anewchristmas2026",
       "rthk_radio4_churchservice",
       "rthk_radio4_earthandheaveninsong",
@@ -335,7 +337,6 @@
       "rthk_radio4_theclassicalandthecurious",
       "rthk_radio4_wwmm2026",
       "rthk_radio4_earthandheaveninsong_r",
-      "rthk_radio4_anewchristmas2026_r",
       "rthk_radio4_onebeltoneroadcentralasia_r",
       "rthk_radio4_classicalmusicabc2026_r",
       "rthk_radio4_balletsballade2026_r",
@@ -362,18 +363,21 @@
      "gate": "replay",
      "source": "rthk",
      "shows": [
+      "rthk_radio5_midnight_mass",
       "rthk_radio5_hellosunrise",
       "rthk_radio5_tcoexcitingnight",
       "rthk_radio5_6oclocknews",
       "rthk_radio5_what_a_cozy_evening",
-      "rthk_radio5_hong_kong_phonograph",
+      "rthk_radio5_waves_of_thought",
       "rthk_radio5_tconight",
       "rthk_radio5_tco",
       "rthk_radio5_eveningnews",
       "rthk_radio5_standbyme_2011",
-      "rthk_radio5_colorfuljourney",
+      "rthk_radio5_green_fighting",
       "rthk_radio5_relax_morning",
       "rthk_radio5_elderly",
+      "rthk_radio5_hong_kong_phonograph",
+      "rthk_radio5_colorfuljourney",
       "rthk_radio5_goodpost",
       "rthk_radio5_study_hard",
       "rthk_radio5_heart_to_class",
@@ -403,8 +407,6 @@
       "rthk_radio5_lifeabu",
       "rthk_radio5_elderly_go",
       "rthk_radio5_teensforgreen",
-      "rthk_radio5_waves_of_thought",
-      "rthk_radio5_green_fighting",
       "rthk_radio5_77prc_celebration",
       "rthk_radio5_chinesefable",
       "rthk_radio5_elderly_qindynasty",
@@ -423,8 +425,8 @@
       "rthk_pth_morningsuite",
       "rthk_pth_keepuco",
       "rthk_pth_2022morningnewsfinance",
-      "rthk_pth_p2438_community_coffee_time",
-      "rthk_pth_p2424_classic_car_fever",
+      "rthk_pth_p2379_social_cinema",
+      "rthk_pth_p2436_renovation_master",
       "rthk_pth_uxiubang",
       "rthk_pth_ezone2020",
       "rthk_pth_noonnews",
@@ -436,6 +438,8 @@
       "rthk_pth_schooltour",
       "rthk_pth_MoonlightDejavu1",
       "rthk_pth_yinyuebaobao",
+      "rthk_pth_p2438_community_coffee_time",
+      "rthk_pth_p2424_classic_car_fever",
       "rthk_pth_p2390_carers_are_not_alone",
       "rthk_pth_g1690_physical_fitness_and_u",
       "rthk_pth_g1664_spectrum_of_life",
@@ -466,8 +470,6 @@
       "rthk_pth_g1698_rip_on_my_way",
       "rthk_pth_p2368_arts_beyond_boundaries",
       "rthk_pth_g1656_b_side_music",
-      "rthk_pth_p2379_social_cinema",
-      "rthk_pth_p2436_renovation_master",
       "rthk_pth_2026law",
       "rthk_pth_debate_2026",
       "rthk_pth_p2386_young_ethnic_diverse",
@@ -509,49 +511,49 @@
       "itunes_1535319502",
       "itunes_1488295306",
       "itunes_1106847606",
-      "itunes_1510554676",
-      "itunes_1580238479",
-      "itunes_1605731163",
       "itunes_1477164549",
+      "itunes_1510554676",
+      "itunes_1605731163",
+      "itunes_1580238479",
       "itunes_1536242998",
-      "itunes_1535487671",
       "itunes_1531106786",
       "itunes_1549159896",
-      "itunes_1536374746",
+      "itunes_1636817588",
+      "itunes_1535487671",
       "itunes_1486227803",
-      "itunes_1549521834",
-      "itunes_1519263839",
       "itunes_1560266097",
-      "itunes_1530827619",
-      "itunes_1482463498",
+      "itunes_1536374746",
+      "itunes_1549521834",
+      "itunes_1863982135",
+      "itunes_1590144894",
       "itunes_1525687063",
-      "itunes_1532755821",
-      "itunes_1565512053",
-      "itunes_1474007441",
-      "itunes_1528877811",
-      "itunes_1532820533",
-      "itunes_1549121203",
-      "itunes_1546879892",
+      "itunes_1519263839",
+      "itunes_1530827619",
       "itunes_1800180117",
-      "itunes_1681464862",
+      "itunes_1528877811",
+      "itunes_1452688611",
+      "itunes_1565512053",
+      "itunes_1532755821",
+      "itunes_1474007441",
+      "itunes_1546879892",
       "itunes_1526048089",
+      "itunes_1549121203",
+      "itunes_1758761679",
+      "itunes_1729749924",
       "itunes_1558410138",
       "itunes_1469553043",
-      "itunes_1681769031",
-      "itunes_1636817588",
-      "itunes_1538723717",
-      "itunes_1500162537",
-      "itunes_1613154587",
-      "itunes_1669389484",
-      "itunes_1587575849",
+      "itunes_1532820533",
+      "itunes_1482463498",
+      "itunes_1533645986",
       "itunes_1475418379",
-      "itunes_1452688611",
-      "itunes_1482088693",
-      "itunes_1590144894",
-      "itunes_1547950387",
-      "itunes_1743751250",
-      "itunes_1523253391",
-      "itunes_1553505373"
+      "itunes_1521198080",
+      "itunes_1681769031",
+      "itunes_1527363214",
+      "itunes_1567737927",
+      "itunes_1681464862",
+      "itunes_1586296758",
+      "itunes_1707366669",
+      "itunes_1669389484"
      ]
     },
     {
@@ -563,17 +565,22 @@
       "itunes_1513810531",
       "itunes_1630663582",
       "itunes_1506018589",
-      "itunes_1727484527",
-      "itunes_1550687907",
       "itunes_1550687726",
-      "itunes_1526430359",
-      "itunes_1759121093",
-      "itunes_1437022644",
+      "itunes_1687414617",
+      "itunes_1550687907",
+      "itunes_1607447086",
+      "itunes_1560798383",
       "itunes_1573869097",
+      "itunes_1727484527",
+      "itunes_1441248864",
       "itunes_1879020271",
       "itunes_6788305586",
+      "itunes_1526430359",
+      "itunes_1759121093",
+      "itunes_1508245836",
+      "itunes_6850740542",
+      "itunes_1437022644",
       "itunes_1762839601",
-      "itunes_1607447086",
       "itunes_1895702200",
       "itunes_1739507482",
       "itunes_1794816747",
@@ -581,25 +588,21 @@
       "itunes_1884618808",
       "itunes_1654081197",
       "itunes_1519672472",
-      "itunes_6849804446",
       "itunes_1707526529",
       "itunes_1743794752",
       "itunes_1588412361",
       "itunes_1626234669",
-      "itunes_1560798383",
-      "itunes_6822594310",
       "itunes_1584454389",
       "itunes_1555083162",
       "itunes_6801483063",
-      "itunes_1441248864",
-      "itunes_1687414617",
       "itunes_1636106938",
       "itunes_1681376503",
       "itunes_1625657140",
       "itunes_1563113866",
       "itunes_1609558436",
       "itunes_1527543666",
-      "itunes_1895938601"
+      "itunes_1895938601",
+      "itunes_1841187542"
      ]
     }
    ]
@@ -614,18 +617,19 @@
       "itunes_1573189055",
       "itunes_1522773953",
       "itunes_1455784513",
-      "itunes_1106847606",
-      "itunes_1580238479",
-      "itunes_1535487671",
-      "itunes_1536374746",
       "itunes_1500839292",
       "itunes_1559480667",
-      "itunes_1526048089",
-      "itunes_1535319502",
-      "itunes_1460656783",
       "itunes_1615939013",
-      "itunes_1633600039",
-      "itunes_1536242998"
+      "itunes_1526048089",
+      "itunes_1535487671",
+      "itunes_1106847606",
+      "itunes_1535319502",
+      "itunes_1536374746",
+      "itunes_1580238479",
+      "itunes_1552904790",
+      "itunes_1536242998",
+      "itunes_1676099257",
+      "itunes_1166949390"
      ]
     },
     {
@@ -634,24 +638,23 @@
      "title_en": "Local",
      "shows": [
       "itunes_1732161501",
-      "itunes_1437022644",
-      "itunes_1824332246",
-      "itunes_1886078040",
-      "itunes_1734175342",
+      "itunes_1854584999",
       "itunes_1824332021",
+      "itunes_1824332246",
+      "itunes_1819523416",
+      "itunes_1886078040",
+      "itunes_1437022644",
+      "itunes_1734175342",
       "itunes_1375420250",
       "itunes_1212644189",
       "itunes_1569034794",
       "itunes_1859351806",
       "itunes_1876495259",
       "itunes_1197892983",
-      "itunes_1854584999",
       "itunes_1549491319",
-      "itunes_1819523416",
       "itunes_6806201934",
       "itunes_6826113522",
-      "itunes_6812317248",
-      "itunes_6810987700"
+      "itunes_6812317248"
      ]
     }
    ]
@@ -663,56 +666,56 @@
      "title_zh": "熱門",
      "title_en": "Top Podcasts",
      "shows": [
-      "itunes_1522773953",
       "itunes_1709868653",
+      "itunes_1522773953",
       "itunes_1526048089",
       "itunes_1106847606",
       "itunes_1535487671",
       "itunes_1455784513",
-      "itunes_1621232779",
       "itunes_1573189055",
       "itunes_1536374746",
+      "itunes_1621232779",
+      "itunes_1633600039",
       "itunes_1605731163",
+      "itunes_1500839292",
+      "itunes_1452688611",
       "itunes_1580238479",
       "itunes_1547950387",
-      "itunes_1500839292",
       "itunes_1549159896",
-      "itunes_1477164549",
-      "itunes_1452688611",
-      "itunes_1681464862",
-      "itunes_1519263839",
-      "itunes_6798489880",
-      "itunes_1633600039",
-      "itunes_1603580035",
-      "itunes_1841061376",
       "itunes_1800180117",
-      "itunes_1759522623",
       "itunes_1510554676",
+      "itunes_1519263839",
+      "itunes_1477164549",
+      "itunes_1536242998",
+      "itunes_1681464862",
+      "itunes_1636817588",
       "itunes_1528526820",
       "itunes_1613154587",
-      "itunes_1809749032",
-      "itunes_1559480667",
-      "itunes_1513786617",
-      "itunes_1532820533",
-      "itunes_1536242998",
-      "itunes_1521006597",
-      "itunes_1743751250",
-      "itunes_1535319502",
-      "itunes_1546879892",
-      "itunes_1636817588",
-      "itunes_1474007441",
-      "itunes_1482088693",
-      "itunes_1500162537",
-      "itunes_1549121203",
       "itunes_1676099257",
-      "itunes_1495159355",
+      "itunes_1521006597",
+      "itunes_6798489880",
       "itunes_1541133020",
+      "itunes_1759522623",
+      "itunes_1474007441",
       "itunes_1823974818",
-      "itunes_1671490972",
-      "itunes_1576087739",
+      "itunes_1603580035",
+      "itunes_1841061376",
+      "itunes_1559480667",
+      "itunes_1532820533",
+      "itunes_1743751250",
+      "itunes_1569204119",
       "itunes_1883624602",
       "itunes_1523253391",
-      "itunes_1511877815"
+      "itunes_1809749032",
+      "itunes_1519378369",
+      "itunes_1495159355",
+      "itunes_1527363214",
+      "itunes_1488439861",
+      "itunes_1546879892",
+      "itunes_1576087739",
+      "itunes_1758761679",
+      "itunes_1500162537",
+      "itunes_1547115698"
      ]
     },
     {
@@ -722,26 +725,25 @@
      "shows": [
       "itunes_1709868653",
       "itunes_1732161501",
-      "itunes_1437022644",
-      "itunes_1886078040",
-      "itunes_1734175342",
-      "itunes_1889124980",
-      "itunes_1375420250",
+      "itunes_1854584999",
       "itunes_1250805221",
+      "itunes_1819523416",
+      "itunes_1886078040",
+      "itunes_1826909797",
+      "itunes_1437022644",
+      "itunes_1734175342",
+      "itunes_1375420250",
+      "itunes_1889124980",
       "itunes_1530618785",
       "itunes_1569034794",
       "itunes_1876495259",
       "itunes_947744219",
-      "itunes_1854584999",
       "itunes_1549491319",
       "itunes_1896931693",
-      "itunes_1826909797",
       "itunes_6783040262",
       "itunes_1503879192",
       "itunes_1806263198",
-      "itunes_1819523416",
-      "itunes_808060679",
-      "itunes_6810987700"
+      "itunes_808060679"
      ]
     }
    ]
@@ -765,6 +767,25 @@
     "enclosure": "https://m.cdn.firstory.me/track/cmjaz594i0000hdvpdpnd4fw8/cmxsltrsb015e01teh2uebzbe/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmjaz594i0000hdvpdpnd4fw8%2Fcmxsltrsb015f01te5myxeuca.mp3?v=1797575279118",
     "durationSec": 5122,
     "guid": "cmxsltrsb015e01teh2uebzbe"
+   }
+  },
+  "itunes_1166949390": {
+   "title": "日谈公园",
+   "author": "日谈公园",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/7f/94/9e/7f949e9e-4b07-0e66-0321-733843fed63c/mza_2625935947068091835.jpg/600x600bb.jpg",
+   "feedUrl": "http://www.ximalaya.com/album/5574153.xml",
+   "lang": "zh-cn",
+   "explicit": true,
+   "category": "Performing Arts",
+   "enclosureHost": "jt.ximalaya.com",
+   "itunesId": 1166949390,
+   "description": "我们的所思所想所好奇，我们眼中的世界。",
+   "latestEpisode": {
+    "title": "人间攻略之再见2026",
+    "date": "2026-12-24",
+    "enclosure": "https://jt.ximalaya.com//GKwRIMAPAarCA6BDjQUSIvNT.m4a?channel=rss&album_id=5574153&track_id=1043686038&uid=59126029&jt=https://podcast.xmcdn.com/storages/1501-audiofreehighqps/B6/D6/GKwRIMAPAarCA6BDjQUSIvNT.m4a",
+    "durationSec": 7515,
+    "guid": "xmly_track_1043686038"
    }
   },
   "itunes_1197892983": {
@@ -817,11 +838,30 @@
    "itunesId": 1250805221,
    "description": "《环球华人》面向广大海外华侨华人，是一档服务类型的综合资讯类脱口秀节目，主要提供侨社最新资讯和活动信息，聚焦华人关注热点话题，关注华侨华人的打拼故事，同时精选经典华人感兴趣的古典诗文播出。",
    "latestEpisode": {
-    "title": "绵绵吉祥 喜气洋洋：2027年总台春晚主题、主标识发布",
+    "title": "辽宁舰再破纪录  台军鸦雀无声",
+    "date": "2026-12-24",
+    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6388071802a89e37a0bed967/2026/12/24/42398546d87849aabd16ff8ad61d68a7.mp3",
+    "durationSec": 1561,
+    "guid": "6b2cea7f05290a121545d824"
+   }
+  },
+  "itunes_1323932759": {
+   "title": "尴尬院长•粤语播客",
+   "author": "尴尬院长•粤语播客",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/be/29/ab/be29abe8-ca0c-c68b-c348-2069e5eccc37/mza_17734789733511907598.jpg/600x600bb.jpg",
+   "feedUrl": "http://rss.lizhi.fm/rss/1063597.xml",
+   "lang": "zh-CN",
+   "explicit": true,
+   "category": "搞笑",
+   "enclosureHost": "cdn.lizhi.fm",
+   "itunesId": 1323932759,
+   "description": "联系：Whosgaamguy\n点击“播单”听不同栏目！\n\n【⭐️主频道⭐️】\n搜：尴卵尬粤语播客（Fm54998）\n免费收听录播节目\n\n【主频道：直播时间】\n月首周一晚：真寒子\n周三晚：周中宵夜档\n周四晚：今夜闷不闷\n周日下午：电影考尴赏",
+   "latestEpisode": {
+    "title": "【考尴赏】《复仇者联盟5》辛辣观后感+《欢迎来龙餐馆》真心推介 - 261219",
     "date": "2026-12-21",
-    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6388071802a89e37a0bed967/2026/12/21/1fb11ceaa1d546f4bca3c38eca6cf84f.mp3",
-    "durationSec": 1560,
-    "guid": "6b289fe7e9634a796544271a"
+    "enclosure": "https://cdn.lizhi.fm/audio/2026/12/21/3252593680073642502_hd.mp3",
+    "durationSec": 6029,
+    "guid": "http://cdn.lizhi.fm/audio/2026/12/21/3252593680073642502_hd.mp3"
    }
   },
   "itunes_1375420250": {
@@ -874,11 +914,11 @@
    "itunesId": 1441248864,
    "description": "🔥 加入摯友群組、參加直播、收聽更多特別節目，會員福利都在這👇🏻😍\nhttps://shorturl.at/GLV68\n\n—\n《Juicy Baskets 就是籃球》是一個以「NBA 美國職籃」為主的網路廣播節目（Podcast）。我們是幾個在美國加州柏克萊大學認識，現在在世界各個角落工作，和你們一樣喜歡打籃球、打2K、討論籃球、靠北Fantasy Basketball的臭男生。每集會以過去幾天有趣的NBA頭條為主題，提供我們的看法，也會有認真的辯論/不認真的預測，以及翻譯國外體育新聞或Podcast平台的內容。\n—\n《Juicy Baskets 就是籃球》以Podcast的形式，聊聊台灣電視及網路上較少討論的話題。希望透過我們的分享，帶給你不同的籃球觀點和NBA動態。若想推薦之後的主題或來賓，歡迎私訊或留言告訴我們喔。Peace!\n—\nAndy / Angus / Chase",
    "latestEpisode": {
-    "title": "第 282 集 — NBA Cup四強、Kuminga王子復仇、史上最強射手＆愛醬互換",
-    "date": "2026-12-08",
-    "enclosure": "https://track.fstry.me/p/dmunc74c/http://feeds.soundcloud.com/stream/2451695832-juicybaskets-282a.mp3",
-    "durationSec": 3280,
-    "guid": "tag:soundcloud,2010:tracks/2451695832"
+    "title": "第 283 集 — 聖誕大戰＆安心亞馬、詹蝗兄弟籃球＆金塊快艇交易、Nike KD事件、Angus回台灣割XX",
+    "date": "2026-12-24",
+    "enclosure": "https://track.fstry.me/p/dmunc74c/http://feeds.soundcloud.com/stream/2463566100-juicybaskets-a283.mp3",
+    "durationSec": 3169,
+    "guid": "tag:soundcloud,2010:tracks/2463566100"
    }
   },
   "itunes_1452688611": {
@@ -919,25 +959,6 @@
     "guid": "xmly_track_1042867001"
    }
   },
-  "itunes_1460656783": {
-   "title": "【灵异鬼事】免费鬼故事 恐怖奇谈 | 一听就上瘾",
-   "author": "雨田故事",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/c0/2c/25/c02c2516-bccf-82c2-80dc-2f74190a280f/mza_9485710765950708901.jpg/600x600bb.jpg",
-   "feedUrl": "http://www.ximalaya.com/album/17015854.xml",
-   "lang": "zh-cn",
-   "explicit": false,
-   "category": "TV & Film",
-   "enclosureHost": "jt.ximalaya.com",
-   "itunesId": 1460656783,
-   "description": "�【新专辑上线·抽奖福利】� 诡异故事爱好者集合！我的最新乡村怪谈专辑《乡村诡事》今晚上线了�点击这里或者专辑名字【乡村诡事】可直接跳转~�内容亮点：百年槐树下的红衣新娘午夜井口的锁链声响被封印的宗祠秘闻...�留言抽奖攻略：  订阅专辑+收听第一集  在首集评论区留下听后感  3月3日起至3月25日晚上8点抽300位幸运听众： �头奖：雷击枣木手串（镇邪纳福） �二等奖：喜马会员月卡x50份 �三等奖：喜马体验卡x249份PS：中奖率超1/3！枣木手串经白云观道长开光，留言越走心越容易中奖哦~ � 一听就上瘾的鬼故事，本专辑包涵了校园、民间、都市、医院、个人的鬼故事，你想要的，我这儿都有！投稿交流vx：ytgs5588主播简介： 雨田故事：喜马拉雅独家签约主播，凭借低沉磁性的嗓音，生动形象的演播，短时间内获得几十万的忠实粉丝。本专辑最为主播的第一部作品，前后故事录制的时间跨度比较大，从播",
-   "latestEpisode": {
-    "title": "《灵异作者的绝笔》 第四集",
-    "date": "2026-12-18",
-    "enclosure": "https://jt.ximalaya.com//GKwRIJIO-xIdAGDwyAUPh8Oh.m4a?channel=rss&album_id=17015854&track_id=1042253034&uid=70446399&jt=https://podcast.xmcdn.com/storages/abd8-audiofreehighqps/BD/F1/GKwRIJIO-xIdAGDwyAUPh8Oh.m4a",
-    "durationSec": 784,
-    "guid": "xmly_track_1042253034"
-   }
-  },
   "itunes_1469553043": {
    "title": "轉角國際新聞 Daily Podcast",
    "author": "轉角國際新聞 Daily Podcast",
@@ -950,11 +971,11 @@
    "itunesId": 1469553043,
    "description": "Podcast by 轉角國際\n主編／林齊晧\n編輯／張郁婕、丁昱瑄\n網站：https://global.udn.com\n主編信箱：chihao.lin@udngroup.com\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "2026.12.23 美國晶片出口管制法案只差川普簽字／聯合國：加薩人道救援仍未改善／黎智英急性肝衰竭送醫治療",
-    "date": "2026-12-23",
-    "enclosure": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/63104f30-ac5f-4166-b9e1-0152b0f00f6c/rssFileVip.mp3?timestamp=1798011801438",
-    "durationSec": 653,
-    "guid": "63104f30-ac5f-4166-b9e1-0152b0f00f6c"
+    "title": "2026.12.24 烏俄聖誕節停火，但俄國先猛轟一輪／美中貿易戰休兵延長半年／韓國反對彈劾大法院院長案，學生發起示威／聖誕老人芬蘭出發中",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/4f4a009b-d95b-4590-85cf-d5e050ead84e/feedurl/087331ed-a28d-4959-ac49-6f70d352e53b/rssFileVip.mp3?timestamp=1798089927394",
+    "durationSec": 805,
+    "guid": "087331ed-a28d-4959-ac49-6f70d352e53b"
    }
   },
   "itunes_1474007441": {
@@ -1014,25 +1035,6 @@
     "guid": "f5a14fa0-4a18-4862-ba9b-3d94a42e3f27"
    }
   },
-  "itunes_1482088693": {
-   "title": "婊姐必請",
-   "author": "丹妮婊姐",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/6f/e0/536fe0ea-8356-2c37-6a81-3384e0c90165/mza_12528611416560239316.jpeg/600x600bb.jpg",
-   "feedUrl": "https://feeds.soundon.fm/podcasts/9ccb133d-97ce-4e06-b88f-78ce077038c7.xml",
-   "lang": "zh",
-   "explicit": false,
-   "category": "Comedy",
-   "enclosureHost": "rss.soundon.fm",
-   "itunesId": 1482088693,
-   "description": "丹妮婊姐，美妝部落客起家，因為直率個性及超幽默的垃圾話獲得關注，除了出書晉身作家，近年也開始主持網路節目，臉書粉絲超過47萬人。\n\n✉️ 通告合作邀約➠ yifang@allaroundyou.com.tw（製作人：Yifang）\n✉️ 廣告合作邀約➠ melonxo0425@hotmail.com\n\n本節目由【聲歷其境】團隊製作播出\n\n--\nHosting provided by SoundOn",
-   "latestEpisode": {
-    "title": "EP364｜挖化石還要帶槍防身？從蘇聯買水晶到印尼假化石，海外尋寶根本玩命 feat.蕭語富",
-    "date": "2026-12-21",
-    "enclosure": "https://rss.soundon.fm/rssf/9ccb133d-97ce-4e06-b88f-78ce077038c7/feedurl/4f10e7c1-98d5-4ca2-b5e9-a3cb4e6bfea8/rssFileVip.mp3?timestamp=1797837282240",
-    "durationSec": 3612,
-    "guid": "4f10e7c1-98d5-4ca2-b5e9-a3cb4e6bfea8"
-   }
-  },
   "itunes_1482463498": {
    "title": "法客電台 BY 法律白話文 Plain Law Media",
    "author": "法律白話文運動",
@@ -1050,25 +1052,6 @@
     "enclosure": "https://sw.soundon.fm/p/UP0RXZ/m.cdn.firstory.me/track/ckudnw7fn4tqg0870axzgirva/cmxwp2hkh01cz01txc6szboyv/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckudnw7fn4tqg0870axzgirva%2Fcmxwp2hkh01d001tx3ucl96ti.mp3?v=1797934118528",
     "durationSec": 3758,
     "guid": "cmxwp2hkh01cz01txc6szboyv"
-   }
-  },
-  "itunes_1482731836": {
-   "title": "文化有限",
-   "author": "文化有限",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/600x600bb.jpg",
-   "feedUrl": "https://s1.proxy.wavpub.com/weknownothing.xml",
-   "lang": "zh-cn",
-   "explicit": false,
-   "category": "書籍",
-   "enclosureHost": "tk.wavpub.com",
-   "itunesId": 1482731836,
-   "description": "「文化有限」是一档泛文化播客，每周二更新，和你分享最打动我们的作品。主播大壹、星光和超哥，是三位来自互联网和文化行业的从业者。在这个可以把“知识”做成产品售卖的时代，很多人说通过几个视频、几条音频、几篇文章，就能让人认知升级、人格跃迁。和他们相比，「文化有限」除了能给你解解闷儿以外，百无一用。我们也知道，自己对这个世界乃至我们自己，知之甚少。好在，我们希望通过这档播客提醒自己，永远对这个世界保持好奇，保持谦卑。在各大音频平台都能搜到我们，欢迎点击订阅。",
-   "latestEpisode": {
-    "title": "Vol.366 冬日特辑：幸好还有这些东西可以喜欢",
-    "date": "2026-12-22",
-    "enclosure": "https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a",
-    "durationSec": 8347,
-    "guid": "xmly_track_1042987975"
    }
   },
   "itunes_1482989574": {
@@ -1102,11 +1085,30 @@
    "itunesId": 1486227803,
    "description": "【聽天下】天下雜誌精闢觀點、深度解析，不只用看的也可以用聽的！\n提供聚焦財經、國際、趨勢的優質新聞、訪談與評論，天天更新。最新節目表看這邊：https://bit.ly/3Esp2Fl \n\n【天下零時差】早上8點聽天下，掌握國際、財經趨勢零時差。\n【決策者・聽天下】天下總編輯對話產官學界關鍵領袖人物，導讀天下封面故事。\n【經濟學人＠天下】每週導讀最新一期《經濟學人》，掌握世界政經趨勢。\n【阿榕伯胡說科技】科技輕鬆聊，天下總主筆陳良榕暢談半導體產業趨勢與科技時事。\n【永續會】投資新準則，企業好公民，永續會不會，收聽掌握ESG大機會。\n【未來城市】科技、經濟和永續的總和，城市的未來，充滿無限想像。\n【管理同學會】天下雜誌出版總編輯為你解析管理實務與應用。\n【Off學】星期天用聽的美好時尚生活提案。\n【微笑台灣】以深度旅遊和人情故事，體驗台灣鄉鎮魅力。（完整節目表：https://bit.ly/",
    "latestEpisode": {
-    "title": "【決策者・聽天下Ep.171】AI讓駭客武器大升級！攻擊成本只要1％，我們該怎麼防範？",
-    "date": "2026-12-24",
-    "enclosure": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/59a95cd6-1e83-435a-9b34-917f150eca2c/rssFileVip.mp3?timestamp=1798067418533",
-    "durationSec": 2067,
-    "guid": "59a95cd6-1e83-435a-9b34-917f150eca2c"
+    "title": "【天下零時差12.25.26】中國AI短劇出海大逃亡？深圳直擊》婆媳劇變印尼版，千億爽劇生意愈做愈苦",
+    "date": "2026-12-25",
+    "enclosure": "https://track.fstry.me/p/bhsvrbdz/rss.soundon.fm/rssf/e0baca98-490d-4f44-83c9-32f8ec8eec45/feedurl/d80cd0af-4a13-4158-9776-5bee19a42713/rssFileVip.mp3?timestamp=1798150571882",
+    "durationSec": 551,
+    "guid": "d80cd0af-4a13-4158-9776-5bee19a42713"
+   }
+  },
+  "itunes_1488080680": {
+   "title": "谐星聊天会",
+   "author": "单立人喜剧",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/63/5b/4e/635b4e6d-e2be-364f-eeaa-de7899c0a6ed/mza_8978952534818963368.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.danlirencomedy.com/xxlth.xml",
+   "lang": "zh-CN",
+   "explicit": false,
+   "category": "喜劇專訪",
+   "enclosureHost": "tk.wavpub.com",
+   "itunesId": 1488080680,
+   "description": "谐星聊天会是一档单口喜剧演员与听众一同线下录制完成的音频节目，用幽默开解生活中的沉杂琐事！",
+   "latestEpisode": {
+    "title": "vol.92 以上内容由人类生成，仅供参考",
+    "date": "2026-12-23",
+    "enclosure": "https://tk.wavpub.com/WPTK_X8apPCfQ8nNkmAc1.m4a",
+    "durationSec": 4100,
+    "guid": "https://hosting.wavpub.cn/danlirencomedy/?p=1044"
    }
   },
   "itunes_1488295306": {
@@ -1116,16 +1118,35 @@
    "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:735679489/sounds.rss",
    "lang": "zh-tw",
    "explicit": false,
-   "category": "Business",
+   "category": "商業",
    "enclosureHost": "feeds.soundcloud.com",
    "itunesId": 1488295306,
    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱。\n新友會員 https://jackalopelin.com \n老友會員 https://yutinghao.finance \n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\"",
    "latestEpisode": {
-    "title": "2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】",
-    "date": "2026-12-23",
-    "enclosure": "https://feeds.soundcloud.com/stream/2462759595-l9j0totnyhgh-2026-12-23-ai.mp3",
-    "durationSec": 2148,
-    "guid": "tag:soundcloud,2010:tracks/2462759595"
+    "title": "2026/12/24(四)中美休戰延長 年底聖誕劫 多頭能翻身?台股月線連三黑 美股到底了?【早晨財經速解讀】",
+    "date": "2026-12-24",
+    "enclosure": "https://feeds.soundcloud.com/stream/2463308520-l9j0totnyhgh-2026-12-24.mp3",
+    "durationSec": 1984,
+    "guid": "tag:soundcloud,2010:tracks/2463308520"
+   }
+  },
+  "itunes_1488439861": {
+   "title": "TSP怪奇档案",
+   "author": "TSP怪奇档案",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/d8/83/04/d883044f-7b13-7d15-9270-ebd7027a8560/mza_8193832955662829579.jpg/600x600bb.jpg",
+   "feedUrl": "http://www.ximalaya.com/album/19206387.xml",
+   "lang": "zh-cn",
+   "explicit": true,
+   "category": "True Crime",
+   "enclosureHost": "jt.ximalaya.com",
+   "itunesId": 1488439861,
+   "description": "《TSP怪奇档案》（The Strange Profile）是一档集合了科幻 / 野史 / 中外神话 / 都市传说 等题材于一身的强趣味，强科普性质的脱口秀节目。由《凹凸电波》原班人马共同打造，希望在带给你冷门科普的同时，让你获得更多有趣的谈资。本节目由播客厂牌——凹凸宇宙出品weibo：凹凸电波攻种号：凹凸电波商务联系：aotu_hezuo@163.com版权所有，保留一切权利。禁止未经授权的二次上传、修改及任何商业用途，包括AI学习、采样或训练。基于本作品的二次创作，请在明确标注原始出处的前提下进行，感谢理解。如需举报侵权行为，请通过官方渠道向我们联系。",
+   "latestEpisode": {
+    "title": "原创闯关游戏《找爸爸》：半人高的酒坛，和枕下的剔骨刀，一家团聚了",
+    "date": "2026-12-24",
+    "enclosure": "https://jt.ximalaya.com//GKwRIaIPAqigAveoZAUSbYcw.m4a?channel=rss&album_id=19206387&track_id=1043912163&uid=96384113&jt=https://podcast.xmcdn.com/storages/f174-audiofreehighqps/D6/A3/GKwRIaIPAqigAveoZAUSbYcw.m4a",
+    "durationSec": 6150,
+    "guid": "xmly_track_1043912163"
    }
   },
   "itunes_1489096912": {
@@ -1178,7 +1199,7 @@
    "itunesId": 1495159355,
    "description": "探討現代女生關心的話題\n勇敢說出內心真實的聲音\n透過Melody 和 Jenny的分享\n希望姐妹們都活出最好的自己\n\nFacebook/Instegram/PodCast 搜尋 : \n姐妹悄悄話Sisterstalktalkshow\n\n合作邀約\nsisterstalktalkshow@gmail.com",
    "latestEpisode": {
-    "title": "EP 227｜瑪麗亞凱莉解凍了，今年的聖誕禮物有新想法！",
+    "title": "EP 227｜巴菲特葬禮只有這幾個人！聖誕節才懂：原來我們一直在忙錯的事",
     "date": "2026-12-23",
     "enclosure": "https://anchor.fm/s/13f91920/podcast/play/131892165/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fa5c0e498-4cd3-e32b-f940-9ac3f747ddb2.mp3",
     "durationSec": 1936,
@@ -1273,11 +1294,30 @@
    "itunesId": 1506018589,
    "description": "《台灣人台灣事》全台語Podcast，是一個從社會關懷的視角探索台灣文化和時事的節目。這裡可聽到傳統文化習俗的由來、性別文化的反思、時事和政策的歷史發展脈絡、以及精采的生命故事。歡迎來信 henama2020@gmail.com，網站: www.cultivataiwan.com，粉專 facebook.com/HenamaTaiwan。贊助節目 https://p.ecpay.com.tw/B3A47EF ; https://www.paypal.com/paypalme/henama 。",
    "latestEpisode": {
-    "title": "423 阿舍邱罔",
-    "date": "2026-12-18",
-    "enclosure": "https://anchor.fm/s/1a348ea0/podcast/play/131647684/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439749558-44100-2-4f4d0a37021ec8.m4a",
-    "durationSec": 883,
-    "guid": "1f9e975f-c16f-4edd-b183-23926de3a1cb"
+    "title": "424 竹管厝",
+    "date": "2026-12-25",
+    "enclosure": "https://anchor.fm/s/1a348ea0/podcast/play/132138752/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440422336-44100-2-9e1f2b4f98bf28.m4a",
+    "durationSec": 796,
+    "guid": "8306ed41-166c-4153-9ac3-b4c5272b2c45"
+   }
+  },
+  "itunes_1508245836": {
+   "title": "美國台灣觀測站",
+   "author": "US Taiwan Watch",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/f3/d9/13/f3d91361-530f-b295-87b3-f947472876d0/mza_14181407602096438241.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/6cdfccc6-7c47-4c35-8352-7f634b1b6f71.xml",
+   "lang": "zh-Hant",
+   "explicit": true,
+   "category": "政治",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1508245836,
+   "description": "「US Taiwan Watch 美國台灣觀測站」要來和大家抬槓了。\n\n蔥蒜爆香，新鮮料多，大火翻炒。每一集，小編們會和大家一起討論台美關係、國際政治的動態和最新發展。如果你平常就已經有收看觀測站的文章，那麼你應該來聽我們的podcast，因為我們會在內容加料、加辣！\n\n* 本站內容以 CC BY-SA 3.0 授權。\n\n--\nHosting provided by SoundOn",
+   "latestEpisode": {
+    "title": "S3EP261 - FAPA 開講：豪豬法案的前世今生",
+    "date": "2026-12-23",
+    "enclosure": "https://rss.soundon.fm/rssf/6cdfccc6-7c47-4c35-8352-7f634b1b6f71/feedurl/3b207d44-42c2-4cf7-b297-af2cacc3ba34/rssFileVip.mp3?timestamp=1798089064093",
+    "durationSec": 3805,
+    "guid": "3b207d44-42c2-4cf7-b297-af2cacc3ba34"
    }
   },
   "itunes_1510554676": {
@@ -1294,8 +1334,8 @@
    "latestEpisode": {
     "title": "EP609 剛跑完",
     "date": "2026-12-21",
-    "enclosure": "https://anchor.fm/s/1ea77470/podcast/play/131890683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F8f54e1c2-182a-a296-17b1-79e82ebc54c3.mp3",
-    "durationSec": 3231,
+    "enclosure": "https://anchor.fm/s/1ea77470/podcast/play/131890683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F1017c2da-a982-ad10-b059-3e382a917069.mp3",
+    "durationSec": 3234,
     "guid": "00ecfa5b-fe26-4b2a-8c40-59c01e34199c"
    }
   },
@@ -1318,44 +1358,6 @@
     "guid": "cf443406-2e02-4fb4-969e-233cbcec4472"
    }
   },
-  "itunes_1511877815": {
-   "title": "LOVE 972 周公讲鬼 | Mr Zhou's Ghost Stories",
-   "author": "Mediacorp",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/01/10/a9/0110a951-31f7-6132-0382-ebfffce6dd8d/mza_15754734584743499001.jpg/600x600bb.jpg",
-   "feedUrl": "https://www.omnycontent.com/d/playlist/7740012e-e1bd-4f85-81c4-a7f50047134a/54d4d500-6d5b-45b8-bd38-abad008f28b7/24b826c4-2b90-4d19-9bd1-abad008f92f2/podcast.rss",
-   "lang": "zh-Hans",
-   "explicit": false,
-   "category": "Society & Culture",
-   "enclosureHost": "traffic.omny.fm",
-   "itunesId": 1511877815,
-   "description": "You're not the only one listening… ‘they’ are too. Tune in LOVE 972 every Friday at 11PM for ghost stories with Dennis Zhou Chongqing. The podcast version will be released a few days after the radio broadcast.\n你在听，“他们”也在听。每逢星期五，晚上11点，LOVE 972 现场播出, #周崇庆 和你一起讲鬼。PODCAST 在空中首播播出几日后上传这里。\n#mediacorpLOVE972 #LOVE972 #最爱频道 #有你的感觉真好\n\nThe views and opinions shared during this podcast series are those of th",
-   "latestEpisode": {
-    "title": "11/12/2026 | The Faceless Ghost in White, Two Vanishing Passengers & the Mysterious Figure in Green | 白衣无脸鬼纠缠女佣、丧礼乘客凭空消失与午夜天桥的神秘绿衣人",
-    "date": "2026-12-14",
-    "enclosure": "https://traffic.omny.fm/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/54d4d500-6d5b-45b8-bd38-abad008f28b7/1cf27007-c26c-41cf-b7f4-b520000e790f/audio.mp3?utm_source=Podcast&in_playlist=24b826c4-2b90-4d19-9bd1-abad008f92f2",
-    "durationSec": 2508,
-    "guid": "1cf27007-c26c-41cf-b7f4-b520000e790f"
-   }
-  },
-  "itunes_1513786617": {
-   "title": "文森說書",
-   "author": "文森",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/e9/2e/44e92e9a-00b8-be86-0893-bc4ed715ccd1/mza_7170973576831658205.jpg/600x600bb.jpg",
-   "feedUrl": "https://rss.buzzsprout.com/1096139.rss",
-   "lang": "zh-tw",
-   "explicit": false,
-   "category": "Self-Improvement",
-   "enclosureHost": "www.buzzsprout.com",
-   "itunesId": 1513786617,
-   "description": "我的YouTube頻道: 文森說書。嗨，你喜歡看書但又沒時間看書嗎！？🤔是，我就是。基於大家都有這樣的煩惱，我想把我所閱讀到的東西分享給聽眾，如果你在通勤時或上班時，能因為聽到我的內容，從中捕捉到一兩句能影響到你的話，我就覺得非常值得了。商業合作可以寫信至：readrwork@gmail.comInstagram：https://www.instagram.com/vincent_readingThreads: https://www.threads.net/@vincent_readingYouTube：https://www.youtube.com/@vincent_reading定額贊助：https://www.youtube.com/@vincent_reading/join",
-   "latestEpisode": {
-    "title": "會失眠，大部分是某件事打破了平衡 feat. 臨床心理師 吳家碩",
-    "date": "2026-12-22",
-    "enclosure": "https://www.buzzsprout.com/1096139/episodes/20298425-feat.mp3",
-    "durationSec": 3557,
-    "guid": "Buzzsprout-20298425"
-   }
-  },
   "itunes_1513810531": {
    "title": "財報狗 - 掌握台股美股時事議題",
    "author": "財報狗 - 台灣最大基本面投資平台",
@@ -1368,11 +1370,11 @@
    "itunesId": 1513810531,
    "description": "收聽財報狗 Podcast 節目，利用通勤、睡前的閒暇時間，掌握台股、美股重要情報。  財報狗是台灣最大的基本面投資平台，我們的目標是賦予每個人本身更好的投資能力，平等資訊，協助大家做出更好的決策，讓每個人有生活的選擇權！  歡迎來到財報狗 ▶️ https://statementdog.com/ Podcast 業務合作信箱 ▶️ business@statementdog.com",
    "latestEpisode": {
-    "title": "589.【台股美股提款機】NAND 產業：2027 上半年消費性加速下滑，下半年企業級 SSD 轉向供需平衡",
-    "date": "2026-12-21",
-    "enclosure": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmxvz0kvw071001rwdqoq4ld4/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmxvz0kvw071101rwg8rpb1w9.mp3?v=1797778726278",
-    "durationSec": 2043,
-    "guid": "cmxvz0kvw071001rwdqoq4ld4"
+    "title": "590.【財經時事放大鏡】Ada 讓機器人不再阿達",
+    "date": "2026-12-25",
+    "enclosure": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmy1qlaws01qg01s9h2lf3wrm/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmy1qlaws01qh01s9c1hhdmoo.mp3?v=1798127391416",
+    "durationSec": 2824,
+    "guid": "cmy1qlaws01qg01s9h2lf3wrm"
    }
   },
   "itunes_1519263839": {
@@ -1387,11 +1389,30 @@
    "itunesId": 1519263839,
    "description": "虛構故事改編，虛虛可能得實。 透過童話和寓言故事，戳破生活謊言。 唱得比說得好聽 ♪ #有肉西褲～ 　 ◆ 找我們聊天 ◆ IG搜尋：童話裡都是騙人的 ◆ 跟我們合作 ◆ 歡迎來信：whateveryousay202006@gmail.com 　 歡迎留下評價還有留言！我們都有看喔 ♫  Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "#490｜看戀綜結果看到自己欸只好淚奔｜愛在山林間3 ft.泰辣、尚恩",
-    "date": "2026-12-21",
-    "enclosure": "https://m.cdn.firstory.me/track/cklhyyd8qui910892ojj0pe92/cmxx6ygin000c01we4mj1a0lo/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcklhyyd8qui910892ojj0pe92%2Fcmxx6ygin000d01wehz8bgl72.mp3?v=1797852634993",
-    "durationSec": 8196,
-    "guid": "cmxx6ygin000c01we4mj1a0lo"
+    "title": "#491｜懷念過去也期待未來，你在的地方就是家 ft. 信佐",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/cklhyyd8qui910892ojj0pe92/cmy1p386d01rt01v111qs79gt/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcklhyyd8qui910892ojj0pe92%2Fcmy1p386d01ru01v1htmld5vb.mp3?v=1798124992684",
+    "durationSec": 11016,
+    "guid": "cmy1p386d01rt01v111qs79gt"
+   }
+  },
+  "itunes_1519378369": {
+   "title": "那些電影教我的事",
+   "author": "水尢水某",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/51/16/ef/5116ef69-d861-7bdc-2ad5-45d024a8c237/mza_11573141670746288639.jpg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:366689468/sounds.rss",
+   "lang": "zh-tw",
+   "explicit": true,
+   "category": "TV & Film",
+   "enclosureHost": "feeds.soundcloud.com",
+   "itunesId": 1519378369,
+   "description": "人生就像是一部電影，精不精彩取決於你怎麼看，和怎麼感受。\nLife is like a movie, it’s only as exciting as how you see and what you feel about it.\n\n《那些電影教我的事》，在FaceBook、Instagram專頁，以及YouTube頻道上共有300萬名訂閱者。是由一對夫妻水尢與水某，共同經營的影視評論自媒體。每週更新電影、影集、動漫等等內容帶給兩人的啟發。\n\n歡迎來到我們的Podcast頻道收聽我們想要盡情聊的大小事，同樣的內容也可以在YouTube頻道上收看，配有影視畫面的影音呈現版本，也可以觀看更多，其他作品的深度解析！\n\n其他平台資訊\nFB：https://www.facebook.com/lessonsfrommovies\nIG：https://www.instagram.com/lessonsf",
+   "latestEpisode": {
+    "title": "ep824 -《復仇者聯盟：末日崛起》就是瑞秋做的鹹蛋糕？什麼材料都有，但一口咬下味道卻像X？其實誤會大了，因背後還有更大計畫？",
+    "date": "2026-12-24",
+    "enclosure": "https://feeds.soundcloud.com/stream/2461946871-lessonsfrommovies-ep824.mp3",
+    "durationSec": 2400,
+    "guid": "tag:soundcloud,2010:tracks/2461946871"
    }
   },
   "itunes_1519672472": {
@@ -1425,11 +1446,11 @@
    "itunesId": 1520392595,
    "description": "Hello大家好，歡迎嚟到麥田圈🌾～\n呢個podcast嘅主持會以近乎失控嘅狀態，\n去探討生命中唔同嘅課題💭希望用聲音陪住大家。\n\n🎧每週更新時間：\n星期一 【麥子攻略】 6am\n星期三 【超暴力溝通】 6am\n星期五 【麥麥開咪】 6am\n　　　\n如果你鍾意聽，記得訂閱同follow我哋IG：hkcrop.radio\n請我哋飲杯咖啡☕ https://www.buymeacoffee.com/hkcrop.radio\n同埋俾個五⭐評分我哋呀！\n\n如果想聽更多節目，可以加入Patreon：https://www.patreon.com/HKCROP\n收聽更多節目：【麥麥講電影】、【亂世情侶】、【藍色大門】\n\nPatreon麥友可以按以下連結直接以Spotify收聽付費節目 ：\nhttps://open.spotify.com/show/0cLITFZLQRGJwJVkhNfFeR\n　　　\n",
    "latestEpisode": {
-    "title": "EP51: 英國留學Flatmate衛生狀況極差仲要老奉我幫佢扔垃圾【超暴力溝通!!!】",
-    "date": "2026-12-23",
-    "enclosure": "https://anchor.fm/s/284eb8f8/podcast/play/131898435/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F098b1b2a-48d6-9947-40f9-9afe7036b8cc.mp3",
-    "durationSec": 1975,
-    "guid": "e701ef1a-e4f9-401f-a9da-dd34cc2ec60c"
+    "title": "你會選擇活在別人的期望下還是過自己本願的生活？｜🎙S7EP39",
+    "date": "2026-12-25",
+    "enclosure": "https://anchor.fm/s/284eb8f8/podcast/play/132069292/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fffb49467-fe3e-51a5-9b87-4d193039cf84.mp3",
+    "durationSec": 2942,
+    "guid": "cc249f7d-12f3-4ec8-aa7e-5d8da6dfae31"
    }
   },
   "itunes_1521006597": {
@@ -1449,6 +1470,25 @@
     "enclosure": "https://m.cdn.firstory.me/track/cle6toa3i05t401tjbrdmgvpf/cmxz62pur01la01y03skfbz2p/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcle6toa3i05t401tjbrdmgvpf%2Fcmxz62pur01lb01y09ts21tdg.mp3?v=1798020984685",
     "durationSec": 2896,
     "guid": "cmxz62pur01la01y03skfbz2p"
+   }
+  },
+  "itunes_1521198080": {
+   "title": "夏日只想躺在家 (Summer on Bed)",
+   "author": "Mandark & 浚瑋",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/0e/80/520e80c7-7f67-e9f0-8c66-a8000efc7dfb/mza_11074540557126982754.jpg/600x600bb.jpg",
+   "feedUrl": "https://feed.firstory.me/rss/user/ckby1zmba5u6k0918m4lc4wbs",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "音樂",
+   "enclosureHost": "m.cdn.firstory.me",
+   "itunesId": 1521198080,
+   "description": "反差感討好型人格Mandark aka 夏日・CP值王者人間鋼鐵人浚瑋 你的人格異世界內梗天堂 每週四中午！ 🏆TOP1霸榜中音樂類podcast  【 PODCAST IG 】 www.instagram.com/summer.on.bed/ 合作來信：darkpotato.podcast@gmail.com  Powered by Firstory Hosting",
+   "latestEpisode": {
+    "title": "【番外7】記憶中最美好的姊姊，看雪的瞬間⛄️ 弱點！腳與肋骨再度殞落🩻",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckby1zmba5u6k0918m4lc4wbs/cmxt853tx05wd01tccj5u3ece/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckby1zmba5u6k0918m4lc4wbs%2Fcmxt853tx05we01tc8oz6741y.mp3?v=1797614487300",
+    "durationSec": 2154,
+    "guid": "cmxt853tx05wd01tccj5u3ece"
    }
   },
   "itunes_1522773953": {
@@ -1501,11 +1541,11 @@
    "itunesId": 1525687063,
    "description": "Hi！我是水獺媽媽蘇巧慧 🦦\n在這裡，不只可以聽故事，還能學台語！\n歡迎大朋友、小朋友，一起進入水獺媽媽的說故事世界！\n\n用故事拉近親子間的距離，\n用繪本和孩子談重要的事。\n\n各種耳熟能詳的經典故事，\n還有台灣原創故事繪本、母語故事繪本，\n讓孩子們聽見更多好故事。\n\n🎧 每週四更新，敬請期待！\n\n合作出版社（依授權順序）：\n小魯文化\n未來親子學習平台　小天下\n後青春繪本館\n水滴文化\n妙蒜工作室\n步步出版\n玉山社／星月書房\n任勢知識\n信誼基金出版社\n上誼文化公司\n小熊出版\n韋伯文化\n唯心科技\n愛智圖書\n米奇巴克出版社\n親子天下\n小康軒\n阿布拉教育文化\n臺灣吧與小黑啤\n薪展文化\n小文房\n字畝文化\n橙實文化\n台灣東方出版社\n天下生活出版\n小山丘\n大好書屋\n五南出版社\n衛生福利部社會及家庭署\n農業部林業及自然保育署\n小典藏出版社\n小光點\n風潮音樂\n聯經出版\n\nFacebook｜YouTube｜In",
    "latestEpisode": {
-    "title": "EP378 媽咪在哪裡？（美好的相遇）",
-    "date": "2026-12-17",
-    "enclosure": "https://anchor.fm/s/2e916170/podcast/play/131582700/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F0e4fc1e6-2bab-8050-03d0-087ac4ebd9fa.mp3",
-    "durationSec": 517,
-    "guid": "703ad7ff-492b-4113-9ba2-9adb119c8bc1"
+    "title": "EP379 完美的地方（有溫暖還有愛）",
+    "date": "2026-12-24",
+    "enclosure": "https://anchor.fm/s/2e916170/podcast/play/132108768/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F74d49aa9-0e57-7beb-6edd-6dd3baca27e0.mp3",
+    "durationSec": 605,
+    "guid": "bda3ad8e-e4c4-4c8e-aa68-e9006bf8197e"
    }
   },
   "itunes_1526048089": {
@@ -1520,11 +1560,11 @@
    "itunesId": 1526048089,
    "description": "如果你也上班到厭世，就來偷聽故事吧！！ 真實、靈異、驚悚鬼故事 都市傳說、世界怪奇異聞、民間信仰與文化習俗 每週日、四 晚上11:00 讓康納與卡菈以及配樂師艾瑞克 以溫柔的聲線與精心設計的原創音樂 帶你走入另一個世界👻 . 加入偷聽客的行列和我們一起嚇（笑）到不行！  訂閱/贊助支持：https://linktr.ee/talkingstoryofficial 鬼故事投稿箱：https://www.surveycake.com/s/gWo4B 合作邀約：talkingstoryofficial@gmail.com - Instagram ：偷聽史多利 Talking Story Facebook：偷聽文化 Talking Culture 偷聽團購Line社群：https://reurl.cc/EQ2rLR Discord 偷聽客社區：https://discord.gg/RwxSJBEk",
    "latestEpisode": {
-    "title": "EP.667｜基督禱告會上被不乾淨的靈附身 … feat.《Re:密室遊戲》舞台劇編導Migo、演員 沙宣",
-    "date": "2026-12-20",
-    "enclosure": "https://m.cdn.firstory.me/track/ckde8ef385npj0804bryvqbb6/cmxuqh5mg083901v80ces116o/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckde8ef385npj0804bryvqbb6%2Fcmxuqh5mg083a01v82kla4uiv.mp3?v=1797703952447",
-    "durationSec": 3121,
-    "guid": "cmxuqh5mg083901v80ces116o"
+    "title": "EP.668｜聖誕節特輯🎄/小心聖誕小子來搗蛋！冰島人的聖誕提心吊膽…",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckde8ef385npj0804bryvqbb6/cmy0gfm2d03uq01z1cdsu23df/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckde8ef385npj0804bryvqbb6%2Fcmy0gfm2d03ur01z1f402d1by.mp3?v=1798049883022",
+    "durationSec": 2289,
+    "guid": "cmy0gfm2d03uq01z1cdsu23df"
    }
   },
   "itunes_1526430359": {
@@ -1544,6 +1584,25 @@
     "enclosure": "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-formosavoice.mp3",
     "durationSec": 1380,
     "guid": "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-formosavoice.mp3[Tue, 22 Dec 2026 23:30:00 +0000]"
+   }
+  },
+  "itunes_1527363214": {
+   "title": "不正常愛情研究中心",
+   "author": "黃豪平 & 劉宇珊",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/1c/73/3e1c7345-a602-abbf-2bc2-5894a5419f4c/mza_3154559125085000166.jpg/600x600bb.jpg",
+   "feedUrl": "https://feed.firstory.me/rss/user/ckd8deg7ps84s0856gfvc5ti6",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "Comedy",
+   "enclosureHost": "m.cdn.firstory.me",
+   "itunesId": 1527363214,
+   "description": "每週三晚上九點，脫口秀演員黃豪平碰上唱跳歌手宇珊，用最獨特的觀點剖析奇葩的愛情故事，一起來挖掘愛情的真相吧！  不正常愛情研究中心❤️ IG 更多精彩故事，幕後花絮都在這裡 點擊連結👉馬上追蹤：https://lihi1.com/u3Bfv  不正常愛情研究中心私密社團（歡迎加入！https://www.facebook.com/groups/157644489547833  有關愛情的問題、有關愛情有趣的故事，想和宇珊、豪平說話嗎？ 廠商合作也歡迎寄信到這裡唷 xlovemailbox@gmail.com -- ▸▸Youtube 頻道 https://reurl.cc/R0ZYEn -- ▸▸ 黃豪平 Youtube頻道 https://pse.is/THQ7A ▸▸ 黃豪平 FB https://pse.is/TSKZX ▸▸ 劉宇珊 FB https://pse.is/UPXQZ ",
+   "latestEpisode": {
+    "title": "偷偷花自己的錢，也算不忠？男友欠債50萬，分手後我們卻成了炮友！",
+    "date": "2026-12-23",
+    "enclosure": "https://m.cdn.firstory.me/track/ckd8deg7ps84s0856gfvc5ti6/cmxu5vsdm07hy01v8cqeo6mz3/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckd8deg7ps84s0856gfvc5ti6%2Fcmxu5vsdm07hz01v82aa41roc.mp3?v=1798107378452",
+    "durationSec": 4787,
+    "guid": "cmxu5vsdm07hy01v8cqeo6mz3"
    }
   },
   "itunes_1527543666": {
@@ -1577,11 +1636,11 @@
    "itunesId": 1528053800,
    "description": "Hello 大家好，我係白兵\n\n籠裏出生的鳥認為飛翔是一種病，我是來醫病的。\n\n希望除左係時事政治，流行文化方面都提供多d內容分享比大家。\n\n\n廣東話頻道\n\n白兵Youtube（主）：Stormtrooper白兵\n\n白兵Youtube（電台）：白兵與他的朋友們\n\n\n白兵網頁：https://www.ytstormtrooper.com\n\n白兵Patreon：https://www.patreon.com/whitesoldierr\n\n白兵Facebook：https://www.facebook.com/whitesoldierr\n\n白兵Instagram：https://www.instagram.com/whitesoldierr/\n\n白兵Payme：https://upload.cc/i1/2019/09/06/zcd0MA.jpg\n\n\n白兵電台（Podcast）\n\nSpotify：",
    "latestEpisode": {
-    "title": "在Benz上修行 EP192 － 如何看待原生家庭",
-    "date": "2026-12-18",
-    "enclosure": "https://feeds.soundcloud.com/stream/2459164764-ytstormtrooper-benz-ep192.mp3",
-    "durationSec": 4069,
-    "guid": "tag:soundcloud,2010:tracks/2459164764"
+    "title": "多謝高人cine EP128－全劇透分析《復仇者聯盟5 末日降臨》｜缺點優點逐個捉！",
+    "date": "2026-12-25",
+    "enclosure": "https://feeds.soundcloud.com/stream/2463683661-ytstormtrooper-cine-ep128-5.mp3",
+    "durationSec": 3978,
+    "guid": "tag:soundcloud,2010:tracks/2463683661"
    }
   },
   "itunes_1528446263": {
@@ -1615,11 +1674,11 @@
    "itunesId": 1528526820,
    "description": "用閨蜜的視角，讓大家好好面對現實，有時候溫暖，更多時候是靠北。\n\n女生聽了更了解自己；男生聽了更懂得女生。\n\n每週五固定更新\n各大收聽平台｜https://linktr.ee/plgm0827\n贊助｜p.ecpay.com.tw/2A4D3F6\n臉書粉專｜潑辣閨蜜阿該｜https://www.facebook.com/plgm0827/\nIG｜潑辣閨蜜阿該｜https://www.instagram.com/plgm_0827/\n合作邀約｜plgm0827@gmail.com\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP338|來賓|下集|大阪/奈良性愛巴士。Feat.童話裡都是騙人的",
-    "date": "2026-12-18",
-    "enclosure": "https://rss.soundon.fm/rssf/d240050a-bf55-4ee0-b779-649ab69e7267/feedurl/becfae60-3e29-4d39-8863-6a18045bef12/rssFileVip.mp3?timestamp=1797585285233",
-    "durationSec": 5514,
-    "guid": "becfae60-3e29-4d39-8863-6a18045bef12"
+    "title": "EP339|來賓|你的蜜糖，我之毒藥。Feat.萬萬兩尚恩跟V姐、QQ",
+    "date": "2026-12-25",
+    "enclosure": "https://rss.soundon.fm/rssf/d240050a-bf55-4ee0-b779-649ab69e7267/feedurl/d4e8b88d-dd8d-4e71-a6d5-c58a6833feb8/rssFileVip.mp3?timestamp=1798129122931",
+    "durationSec": 5383,
+    "guid": "d4e8b88d-dd8d-4e71-a6d5-c58a6833feb8"
    }
   },
   "itunes_1528877811": {
@@ -1710,11 +1769,11 @@
    "itunesId": 1531106786,
    "description": "即時國內外財經新聞評析、台股期貨盤勢解析、熱門產業發展與投資觀察、國際股市及原物料投資趨勢。 主持人阮慕驊與各方投資好手在【財經一路發】帶著大家悠遊投資市場。 　 任何合作提案請聯絡我們 : news98radio@gmail.com  Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "美國擴大出口管制 實體清單出爐！台廠風險？ 2026.12.23",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/ckuydilxj0ys508026gxkhbp4/cmy02wz8102t801z18t4zg75d/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckuydilxj0ys508026gxkhbp4%2Fcmy02wz8102t901z1ahfr5814.mp3?v=1798042843017",
-    "durationSec": 2721,
-    "guid": "cmy02wz8102t801z18t4zg75d"
+    "title": "不投機、不躺平、不All-in，如何隱形致富？  2026.12.24",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckuydilxj0ys508026gxkhbp4/cmy1h8ylk014m01tqfnub6erq/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckuydilxj0ys508026gxkhbp4%2Fcmy1h8ylk014n01tq9oew7j5k.mp3?v=1798111693193",
+    "durationSec": 2427,
+    "guid": "cmy1h8ylk014m01tqfnub6erq"
    }
   },
   "itunes_1532755821": {
@@ -1748,11 +1807,11 @@
    "itunesId": 1532820533,
    "description": "你喜歡閱讀嗎？還是你雖然喜歡，但是又抽不出時間讀呢？又或者，你不知道下一本到底該讀什麼書？這個頻道就是為你而生。  你好，我是「閱讀前哨站」的站長瓦基，歡迎來到「下一本讀什麼？」我想回答每個愛書人都曾問過自己的這個問題。我也會和你分享關於閱讀的大小事，還有許多書籍的心得和評論。更重要的是，我如何運用從書裡面學到的東西，開拓自己的視野，改變自己的生活。我希望你在這裡，可以認識更多的好書，找到你的下一本讀什麼。  📚 關於「閱讀前哨站」 部落格 https://readingoutpost.com/ 聯絡我 https://readingoutpost.com/contact/ 傳送門 https://readingoutpost.com/bio/  ☕ 歡迎你用每個月99元支持瓦基持續創作 贊助瓦基 https://readingoutpost.com/support/  Powered b",
    "latestEpisode": {
-    "title": "EP.683 《人體使用手冊》讀後心得：從睡眠到呼吸的生活練習",
-    "date": "2026-12-22",
-    "enclosure": "https://m.cdn.firstory.me/track/cl39lz2ky01co01ugaba7gr9y/cmxxyo51w019e01v572y35w68/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcl39lz2ky01co01ugaba7gr9y%2Fcmxxyo51x019f01v52g5geyx1.mp3?v=1797899093101",
-    "durationSec": 3682,
-    "guid": "cmxxyo51w019e01v572y35w68"
+    "title": "EP.684 《高見龍的關鍵 5% AI 架構力》教你從點子到產品上線",
+    "date": "2026-12-25",
+    "enclosure": "https://m.cdn.firstory.me/track/cl39lz2ky01co01ugaba7gr9y/cmxzkuiy2002z01vn2x2nc9tt/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcl39lz2ky01co01ugaba7gr9y%2Fcmxzkuiy2003001vn5bpbdh3b.mp3?v=1797996877376",
+    "durationSec": 3706,
+    "guid": "cmxzkuiy2002z01vn2x2nc9tt"
    }
   },
   "itunes_1533238835": {
@@ -1767,11 +1826,30 @@
    "itunesId": 1533238835,
    "description": "香港第一Podcast, 又頹又勵志嘅鳩笑節目, 逢二，四更新🦅\nIG: @laichieagle\n合作聯絡: laichieagle@gmail.com\n特別鳴謝(☞ﾟ∀ﾟ)☞刀仔 @knifesonyu 贈圖\n#香港podcast #廣東話podcast\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "聽陌生人的心事最痛？｜不用沉浸因為成長最痛 ft. Not a Gallery｜EP624｜勵志鷹laichieagle",
-    "date": "2026-12-22",
-    "enclosure": "https://rss.soundon.fm/rssf/83838d49-9f4f-43a8-95e9-921174e2730c/feedurl/2ccfcf69-98b2-42c9-bb9a-fb98b371b25c/rssFileVip.mp3?timestamp=1797921204734",
-    "durationSec": 3553,
-    "guid": "2ccfcf69-98b2-42c9-bb9a-fb98b371b25c"
+    "title": "心事信箱｜信錯相識多年朋友｜搞手悲歌😭我都想有人俾驚喜我｜EP625｜勵志鷹laichieagle",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/83838d49-9f4f-43a8-95e9-921174e2730c/feedurl/f0199bab-b5d4-48ba-b9e1-9594249a1b10/rssFileVip.mp3?timestamp=1798091686748",
+    "durationSec": 3608,
+    "guid": "f0199bab-b5d4-48ba-b9e1-9594249a1b10"
+   }
+  },
+  "itunes_1533645986": {
+   "title": "下班經濟學",
+   "author": "風傳媒",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/05/dd/d0/05ddd050-b917-7750-cdcc-bc6e6e59f8cd/mza_2123145778119025836.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/208dfd5b-d11b-4236-ab87-d8f0bf01d7d0.xml",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "商業",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1533645986,
+   "description": "人生，從下班開始！\n上班，幫老闆拚經濟\n下班，為自己拚經濟\n\n【下班經濟學】跟著謝哲青一起學理財，每周一&amp;周五 晚上六點準時發布\n\n【熱議！華爾街】一個國際財經的快速膠囊，每週四早上八點，導讀這一週華爾街日報的重點要聞，幫你迅速補充營養，看懂世界財經大小事。\n\n🎧 YouTube / Instagram 搜尋：下班經濟學\n\n--\nHosting provided by SoundOn",
+   "latestEpisode": {
+    "title": "【下班經濟學_商戰】全台只剩6間店，它憑什麼身價200億？揭手搖飲霸主的賺錢秘辛！ft.黃世聰",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/208dfd5b-d11b-4236-ab87-d8f0bf01d7d0/feedurl/8e3bfa4d-b632-4f53-9631-ff6273bbe8c6/rssFileVip.mp3?timestamp=1798107235068",
+    "durationSec": 1061,
+    "guid": "8e3bfa4d-b632-4f53-9631-ff6273bbe8c6"
    }
   },
   "itunes_1535319502": {
@@ -1843,11 +1921,11 @@
    "itunesId": 1536242998,
    "description": "命只有一條，\n你的固定成本是你的身體，你的機會成本，是你的時間，\n人生充滿選擇，吳淡如實用商學院，\n希望你做出最適選擇，而不是完美選擇。\n\n合作邀約：etjoey@yahoo.com.tw \n或 \nline：http://nav.cx/1INTyyx\n\n2026吳淡如打算當網紅囉☺️開始做YouTube，洽談請聯絡：david@blueberrys.tw\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP2615【吳淡如】所謂的炒股天份，往往是破產的詛咒",
-    "date": "2026-12-23",
-    "enclosure": "https://rss.soundon.fm/rssf/73930beb-4136-4b36-a910-39984335b7bb/feedurl/69f925b9-1c3a-4f5a-adbc-e587e6d78b50/rssFileVip.mp3?timestamp=1798005498774",
-    "durationSec": 928,
-    "guid": "69f925b9-1c3a-4f5a-adbc-e587e6d78b50"
+    "title": "EP2616【吳淡如】女版巴菲特？今年跌慘",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/73930beb-4136-4b36-a910-39984335b7bb/feedurl/6d9ad4b2-a13b-45e6-b238-374eda018d37/rssFileVip.mp3?timestamp=1798089667679",
+    "durationSec": 1288,
+    "guid": "6d9ad4b2-a13b-45e6-b238-374eda018d37"
    }
   },
   "itunes_1536374746": {
@@ -1867,25 +1945,6 @@
     "enclosure": "https://m.cdn.firstory.me/track/ckga7ibs77fgl0875bxwgl0y0/cmxy6kqkx020501v0gme6fzqe/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckga7ibs77fgl0875bxwgl0y0%2Fcmxy6kqkx020601v0d0a0e18i.mp3?v=1797915534393",
     "durationSec": 3622,
     "guid": "cmxy6kqkx020501v0gme6fzqe"
-   }
-  },
-  "itunes_1538723717": {
-   "title": "寧夏璐66號茶坊",
-   "author": "黃瑽寧、夏嘉璐",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/b6/dc/85/b6dc8582-6a7a-6611-4fe5-1d8a15141466/mza_14984384742878168053.jpeg/600x600bb.jpg",
-   "feedUrl": "https://feeds.soundon.fm/podcasts/4c4472db-610c-4add-978a-e51d0d5b2cbc.xml",
-   "lang": "zh-Hant",
-   "explicit": false,
-   "category": "社會與文化",
-   "enclosureHost": "track.fstry.me",
-   "itunesId": 1538723717,
-   "description": "這是由親子天下製作，兒科醫師黃瑽寧與新聞主播夏嘉璐聯合主持的66號茶坊Podcast。黃醫師和夏主播會在這裡跟大家輕鬆聊天，深入淺出談論各種時事話題。\n「茶坊」其實是「查房」的諧音，正如同黃醫師查房與家長交心，撫平家長在教養路上的集體焦慮。\n而身處新聞第一線的夏主播，也是個慧黠剛毅的三寶媽，從工作專業和親職角度看到的視界，又會有哪些不同呢？\n邀請大家定時收聽，讓心靈感受回甘滋味。\n\n-2024、2025年入選卓越新聞獎\n-2023年7月銀響力新聞獎唯一入圍Podcast節目\n\n【每期主題】那些我們在意的新聞關鍵字、教養甘苦談\n【更新頻次】每週三、六更新\n【想聽更多】\n1.訂閱寧夏璐66號茶坊Podcast \n2.給5星好評就是最好的鼓勵\n3.關注黃瑽寧醫師健康講堂FB、夏嘉璐FB，有任何建議歡迎給我們回饋。\n喜歡寧夏璐嗎？您的愛心贊助，將讓節目茁壯成長！\n\n👉社團、抖內、好書好物分享、許願",
-   "latestEpisode": {
-    "title": "1223 S8EP.002 AI＋少子化，孩子會變成一座座孤島嗎？年末總結：用真實行動守住連結的勇氣 ft.許芯瑋",
-    "date": "2026-12-23",
-    "enclosure": "https://track.fstry.me/p/pttrdxfn/rss.soundon.fm/rssf/4c4472db-610c-4add-978a-e51d0d5b2cbc/feedurl/73a88cca-5415-40ed-bf83-03521db97c8b/rssFileVip.mp3?timestamp=1798000525312",
-    "durationSec": 3492,
-    "guid": "73a88cca-5415-40ed-bf83-03521db97c8b"
    }
   },
   "itunes_1541133020": {
@@ -1919,11 +1978,30 @@
    "itunesId": 1546879892,
    "description": "JC財經觀點 創辦人\n📙 著作：《美股投資學》\n📝 專欄：美股投資學:高速成長與穩健收息（https://pse.is/3jmp93）\n🌐 網站：JC財經觀點（jcinsight.info）\n📧 合作Mail： jcinsightgroup@gmail.com\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "2026/12/23(三) 費半再崩，輝達被降評，CUDA 護城河鬆動了嗎？",
-    "date": "2026-12-23",
-    "enclosure": "https://rss.soundon.fm/rssf/4a8660a0-e0d0-490b-8d46-c28219606f47/feedurl/8b3bf207-e831-4b5a-bca4-f9745adb234a/rssFileVip.mp3?timestamp=1798000344998",
-    "durationSec": 1695,
-    "guid": "8b3bf207-e831-4b5a-bca4-f9745adb234a"
+    "title": "2026/12/24(四)  中美休戰延長，SpaceX下大單力挺輝達(NVDA)",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/4a8660a0-e0d0-490b-8d46-c28219606f47/feedurl/4f612118-3a24-4181-9ddb-e04550ff499a/rssFileVip.mp3?timestamp=1798086702519",
+    "durationSec": 1789,
+    "guid": "4f612118-3a24-4181-9ddb-e04550ff499a"
+   }
+  },
+  "itunes_1547115698": {
+   "title": "性愛誠引",
+   "author": "貝兒 灰姑娘",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/78/86/7e/78867e1f-fe6c-9219-6c1b-eb38a02c5ba5/mza_2956257714965060076.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/c895d5c8-0b23-48a1-9a6f-3523e62ea349.xml",
+   "lang": "zh-Hant",
+   "explicit": true,
+   "category": "Relationships",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1547115698,
+   "description": "世界上曠男怨女那麼多，每個人都有不能說的秘密。在這裡，可以聽到各式各樣的秘密，讓你感同身受，在禁錮的日常中，找到出口。\n從童話故事中走出來的灰姑娘及貝兒，帶著小隨從雪寶，揭開童話的假面，告訴你童話裡都是騙人的，教你怎麼在現實的情海中悠遊。\n\n如果您覺得兩位公主對您起了療癒(慾?)的作用，希望我們一直存在陪伴的話，可以用行動支持一下，讓我們製作更優質的節目來回饋您喔！\n斗內請進→https://p.ecpay.com.tw/A43CFB4\n海外小仙貝斗內→https://pay.soundon.fm/podcasts/c895d5c8-0b23-48a1-9a6f-3523e62ea349\n\n如果您是用APPLE PODCAST或是MB3收聽，也請不要吝嗇給我們一個五星評分和留下評論~大心感謝唷！\n\n各大收聽平台：\nhttps://linktr.ee/cinderbella_love\n\n節目",
+   "latestEpisode": {
+    "title": "S21E22 淫色郵輪春色無邊 夫妻交幹送入洞房",
+    "date": "2026-12-25",
+    "enclosure": "https://rss.soundon.fm/rssf/c895d5c8-0b23-48a1-9a6f-3523e62ea349/feedurl/d6c9950e-85b5-4e63-8681-e7ed3f2e2ff0/rssFileVip.mp3?timestamp=1798064244257",
+    "durationSec": 2453,
+    "guid": "d6c9950e-85b5-4e63-8681-e7ed3f2e2ff0"
    }
   },
   "itunes_1547950387": {
@@ -1938,11 +2016,11 @@
    "itunesId": 1547950387,
    "description": "人生沒有標準答案，很多事學校教不了。 \n但這裏有Power up秘笈：\n100種活出人生意義的可能性，\n好好生活的必備心理技能，\n都在《劉軒的How to人生學》。\n\nFacebook | Instagram\n搜尋：劉軒 XUAN\n\n想知道最優質的積極心理學知識\nFacebook | Instagram\n搜尋：軒言文創 SoundShine\n\n合作邀約：events@soundshine.com.tw\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP530｜想睡得更好，試著少躺一點？揭開影響睡眠的三大系統 ft. 楊建銘教授",
-    "date": "2026-12-22",
-    "enclosure": "https://track.fstry.me/p/tq23wa7v/rss.soundon.fm/rssf/17e025f5-3a87-41b5-8cff-af804ad195f3/feedurl/43d8b23d-eec1-4caf-96e9-f0ccdbaef446/rssFileVip.mp3?timestamp=1797994255864",
-    "durationSec": 2819,
-    "guid": "43d8b23d-eec1-4caf-96e9-f0ccdbaef446"
+    "title": "EP531｜別把最差的脾氣，留給最愛的人 ft. 賴佩霞",
+    "date": "2026-12-24",
+    "enclosure": "https://track.fstry.me/p/tq23wa7v/rss.soundon.fm/rssf/17e025f5-3a87-41b5-8cff-af804ad195f3/feedurl/eb6aaa98-6407-4f36-bd12-22d0a0d09112/rssFileVip.mp3?timestamp=1798106768319",
+    "durationSec": 3306,
+    "guid": "eb6aaa98-6407-4f36-bd12-22d0a0d09112"
    }
   },
   "itunes_1547953074": {
@@ -1957,11 +2035,11 @@
    "itunesId": 1547953074,
    "description": "我哋覺得性除咗係好嚴肅的話題，\n也可以係一個好有趣的現象，值得我哋探討\n我地會揾一D有趣同得意的性趣聞同大家分享...\n希望一齊了解性更多，了解自己更多!\n\n#廣東話podcast\n#支持我們探討性文化：轉數快FPS \nFPS ID：9513011  , 收款人：「HONG KONG SEX CULTURE SOCIETY LIMITED」。完成後，請保留「成功過數頁面截  圖」，連同捐款者姓名、電郵、電話及地址，電郵acc@scs.org.hk\n#其他捐款方法可Whatsapp(52001161) 查詢\n#或致電31651858\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP233 女朋友做緊OnlyFans月入6萬，我先得2萬。",
-    "date": "2026-12-18",
-    "enclosure": "https://track.fstry.me/p/xxn6zsj5/rss.soundon.fm/rssf/88c9d140-f1f1-4a43-aae2-d2129c0dc93d/feedurl/c679acab-f726-4e8b-a48b-03d6f72db529/rssFileVip.mp3?timestamp=1797662724035",
-    "durationSec": 2572,
-    "guid": "c679acab-f726-4e8b-a48b-03d6f72db529"
+    "title": "EP234 出軌只有 0 次同無限次？拆解 5 大偷食類型🚷⚠️",
+    "date": "2026-12-25",
+    "enclosure": "https://track.fstry.me/p/xxn6zsj5/rss.soundon.fm/rssf/88c9d140-f1f1-4a43-aae2-d2129c0dc93d/feedurl/57b7d40c-8856-49f1-8784-04f615852743/rssFileVip.mp3?timestamp=1798150350466",
+    "durationSec": 3377,
+    "guid": "57b7d40c-8856-49f1-8784-04f615852743"
    }
   },
   "itunes_1549121203": {
@@ -1971,16 +2049,16 @@
    "feedUrl": "https://feeds.soundon.fm/podcasts/63749886-9412-44bf-b524-c23115f66b2c.xml",
    "lang": "zh-Hant",
    "explicit": false,
-   "category": "Comedy",
+   "category": "喜劇",
    "enclosureHost": "rss.soundon.fm",
    "itunesId": 1549121203,
    "description": "話不落地的女子  IG搜尋：紫砂歐娜 / leonawww   業務合作請寄信：purplesand789@gmail.com  我的另一個Podcast：愚樂百昏百  \n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP275｜宇宙人大駕光臨！feat.宇宙人",
-    "date": "2026-12-22",
-    "enclosure": "https://rss.soundon.fm/rssf/63749886-9412-44bf-b524-c23115f66b2c/feedurl/ecf9efab-9343-4586-a83c-8c17cfe325a1/rssFileVip.mp3?timestamp=1797870025714",
-    "durationSec": 2988,
-    "guid": "ecf9efab-9343-4586-a83c-8c17cfe325a1"
+    "title": "晚安直播213｜❶祝大家聖誕快樂🎄❷逛了民生社區的酷店❸免膠睫毛開快閃（賣場放資訊欄囉～）",
+    "date": "2026-12-25",
+    "enclosure": "https://rss.soundon.fm/rssf/63749886-9412-44bf-b524-c23115f66b2c/feedurl/796cd4ec-71c8-499c-ba50-e4ec6f50a46f/rssFileVip.mp3?timestamp=1798129111554",
+    "durationSec": 3694,
+    "guid": "796cd4ec-71c8-499c-ba50-e4ec6f50a46f"
    }
   },
   "itunes_1549159896": {
@@ -1995,11 +2073,11 @@
    "itunesId": 1549159896,
    "description": "｜聲音直擊真實犯罪現場\n｜只聊真正經歷過的案件\n我是ETtoday記者劉邠如，我在案發現場\n\n🔎 案發資料庫｜全集索引 https://pse.is/truecrimetw-db\n\n▶️ YouTube 影音版 https://pse.is/truecrimetw-yt\n\n🎧 收聽高音質 Podcast 平台\n\n《Apple Podcast》https://apple.co/3BSSTQA\n\n《Spotify》https://spoti.fi/3mZMPQ8\n\n《KKBOX》https://kkbox.fm/0t0x1W\n\n《SoundOn》https://bit.ly/3vjt1eg\n\n⭐ 五星評論＋訂閱 https://apple.co/3uAwUtz\n\n💚 會員專屬 LINE 社群 https://pse.is/truecrimetw-mb\n\n💬 Discord 聊天群 https:",
    "latestEpisode": {
-    "title": "EP592｜從斬桃花到雙修陷阱！命理師揭問事背後的人性｜奇門遁甲●黃濤",
-    "date": "2026-12-22",
-    "enclosure": "https://rss.soundon.fm/rssf/77a014a2-7c0e-4abe-9178-8ee01a7c14f3/feedurl/a0206a9a-5a5f-4614-8aec-9fcc705780e4/rssFileVip.mp3?timestamp=1798052415839",
-    "durationSec": 1820,
-    "guid": "a0206a9a-5a5f-4614-8aec-9fcc705780e4"
+    "title": "EP593｜從不敢連線到主持6年，豐德告別前回望那個青澀的自己｜告別與祝福",
+    "date": "2026-12-25",
+    "enclosure": "https://rss.soundon.fm/rssf/77a014a2-7c0e-4abe-9178-8ee01a7c14f3/feedurl/3a84c0ad-3fe7-4f05-ae29-7ffed352b5e3/rssFileVip.mp3?timestamp=1798070963713",
+    "durationSec": 3367,
+    "guid": "3a84c0ad-3fe7-4f05-ae29-7ffed352b5e3"
    }
   },
   "itunes_1549491319": {
@@ -2051,11 +2129,11 @@
    "itunesId": 1550687726,
    "description": "《台灣最前線》是台灣民視新聞台的政論談話性節目。 每天晚上22:00上架，提供您最即時的新聞評論，廣談天下事。  Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "【台灣最前線】2026.12.23 陪伴幕僚辦畢旅！沈錄播掀露營潮！ 社會局刁難弱勢？北市冷血釀悲劇？",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/ckk64smel2xg70889ffpppwtz/cmy0765kq05u901vi488c0tqw/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckk64smel2xg70889ffpppwtz%2Fcmy0765kr05ua01viefq24fcq.mp3?v=1798043089273",
-    "durationSec": 5919,
-    "guid": "cmy0765kq05u901vi488c0tqw"
+    "title": "【台灣最前線】2026.12.24 畢業交棒！調皮市長邁邁.阿哲卸任！ 北洋南川拚補選？藍白議長鬥沒完？",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckk64smel2xg70889ffpppwtz/cmy1ouhw701pk01v9030h681l/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckk64smel2xg70889ffpppwtz%2Fcmy1ouhw701pl01v9e6u36tog.mp3?v=1798124507619",
+    "durationSec": 5873,
+    "guid": "cmy1ouhw701pk01v9030h681l"
    }
   },
   "itunes_1550687907": {
@@ -2070,11 +2148,11 @@
    "itunesId": 1550687907,
    "description": "台灣民視新聞台自行製播的政論談話性節目，由張孟琦主持。  Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "【台灣向前行】 2026.12.23 外景爆猛料？沈伯洋曝憨川動向？ 被撲馬點名！露營店家訂單爆量！",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/ckkcbc2sq2sfp08714v9ixyia/cmy0anyyr06e301x9fhteeera/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckkcbc2sq2sfp08714v9ixyia%2Fcmy0anyyr06e401x9emzoeqei.mp3?v=1798043249145",
-    "durationSec": 4537,
-    "guid": "cmy0anyyr06e301x9fhteeera"
+    "title": "【台灣向前行】 2026.12.24 綠營備戰補選！洋流川流南北合？ 藍白合又翻桌了！蔣萬安喬不動？",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckkcbc2sq2sfp08714v9ixyia/cmy1pnets01r201uwc2zs7kq9/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckkcbc2sq2sfp08714v9ixyia%2Fcmy1pnets01r301uw61rj7q65.mp3?v=1798125827533",
+    "durationSec": 4487,
+    "guid": "cmy1pnets01r201uwc2zs7kq9"
    }
   },
   "itunes_1552904790": {
@@ -2084,7 +2162,7 @@
    "feedUrl": "http://www.ximalaya.com/album/46587439.xml",
    "lang": "zh-cn",
    "explicit": false,
-   "category": "投資",
+   "category": "Investing",
    "enclosureHost": "jt.ximalaya.com",
    "itunesId": 1552904790,
    "description": "用简单易懂的语言解读商业现象。联系我们：thatisbiz@yicai.com",
@@ -2094,25 +2172,6 @@
     "enclosure": "https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&album_id=46587439&track_id=1043689874&uid=296309989&jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a",
     "durationSec": 3341,
     "guid": "xmly_track_1043689874"
-   }
-  },
-  "itunes_1553505373": {
-   "title": "關韶文關關x丘曄【負能量週記】",
-   "author": "關韶文、丘曄",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bc/cc/0f/bccc0f62-adc1-675b-8620-1b83a98daf1c/mza_6271310943317542960.jpeg/600x600bb.jpg",
-   "feedUrl": "https://feeds.soundon.fm/podcasts/dca6fc5c-2225-4da6-8b4f-28abd90808a4.xml",
-   "lang": "zh-Hant",
-   "explicit": false,
-   "category": "Comedy",
-   "enclosureHost": "rss.soundon.fm",
-   "itunesId": 1553505373,
-   "description": "【歡迎來到✨負能量週記】\n我們「負能量週記」開啟粉絲專屬LINE群\nhttps://reurl.cc/R971gg \n-\n這是一個純聊天的頻道，我們是真心當作私底下在聊天，熱愛諧音梗、俗諺、互相吐槽、互相插話，如果你期待這是一個脫口秀或晚會節目，那可能必須慎選，但如果你只是單純想聽聽朋友聊天，或是不同的價值觀和想法，那歡迎加入負能量週記！語速本身過快，完全沒有任何加速，請專心聆聽（也不一定要這麼專心！）\n-\n【固定上線時間】\n每週一Podcast上線：0700各大平台上線\n-\n【負能量週記主持群 IG在這裡❤️】\n關韶文：ethan_kuan_kuan\n丘曄：choo_yeh\n賴珮如：vinolai\n美寶：ihua_chen\n諾：liznono\n-\n【這還有你不知道的關韶文！📣】\n追蹤IG掌握限時動態 ‣ ethan_kuan_kuan\n加入LINE可以私訊我們 ‣ 打開LINE搜尋「關韶",
-   "latestEpisode": {
-    "title": "#194 心事交換所友情篇！朋友借錢出國玩？鬧翻情勒退群組？丨關韶文丨丘曄",
-    "date": "2026-12-21",
-    "enclosure": "https://rss.soundon.fm/rssf/dca6fc5c-2225-4da6-8b4f-28abd90808a4/feedurl/393b2694-51c4-438a-8bae-e03c478fef8d/rssFileVip.mp3?timestamp=1797717951657",
-    "durationSec": 2674,
-    "guid": "393b2694-51c4-438a-8bae-e03c478fef8d"
    }
   },
   "itunes_1555083162": {
@@ -2146,11 +2205,11 @@
    "itunesId": 1558410138,
    "description": "☀️ 小路&浩爾 策展主播 週一到週五台灣時間 8-9 am @ Clubhouse 補充時事營養素，與世界接軌  努力認真，希望節目越做越好，讓更多人關心國際，誠摯歡迎建議！  本節目由付費訂閱的聽友支持得以持續運作 歡迎加入Premium聽友的行列 👉 https://open.firstory.me/join/morningtaiwan  🙋‍♂️🙋‍♀️ \\Instagram好友募集中/：https://www.instagram.com/morningtaiwan/ 🔔加我們的Facebook 社團，跟大家串連在一起：https://www.facebook.com/groups/morningtaiwan/ ✉️ 早安新聞商業合作信箱 → morningtaiwannews@gmail.com  代表單位：浩瀚兄弟文創社 統編：42415706 Tel：02-25338767 ",
    "latestEpisode": {
-    "title": "1223 全球讀報｜以色列新總理訪美｜SpaceX首次完整回收火箭｜印尼通過死刑執行法｜串連",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/cklqae6gy388f0892i2qmv851/cmxzl6br8038501xb813ihzic/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcklqae6gy388f0892i2qmv851%2Fcmxzl6br8038601xbdiix46o2.mp3?v=1798020874423",
-    "durationSec": 3113,
-    "guid": "cmxzl6br8038501xb813ihzic"
+    "title": "1224 路透：中國考慮擴大稀土出口管制｜韓國大學生寒冬抗議大法院長彈劾案｜外媒：黎智英急性肝衰竭送醫｜串連",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/cklqae6gy388f0892i2qmv851/cmy10fmsa08g901x9ajcsg0v4/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcklqae6gy388f0892i2qmv851%2Fcmy10fmsa08ga01x9b5i1h5za.mp3?v=1798107246426",
+    "durationSec": 3388,
+    "guid": "cmy10fmsa08g901x9ajcsg0v4"
    }
   },
   "itunes_1559480667": {
@@ -2184,30 +2243,11 @@
    "itunesId": 1560266097,
    "description": "宅女小紅，知性、生活時尚的中年網美代表。作家/ 女性待業者/ 家管。畢業於醒吾商專企業管理科，曾就讀慈育幼稚園，目前是《OKAPI》專欄作家暨大潤發內湖二店榮譽會員。 出過六本書，靠著網友群/讀者熱力支持，榮獲部落格百傑第八十七名。 參與過數次大型百貨公司週年慶活動，通過Excel檢定考、取得汽車駕照，曾參與國際龍舟錦標賽，並屢獲統一發票陸獎殊榮。 電視節目參與：《Super Sunday》錄影觀眾，以及曾在路邊看過《綜藝大集合》拍攝。 2021年走出舒適圈踏入Podcast界，二度就業的婦女望大家牽成。  Music: Elvish Presto/64 Sundays/Digital Voyage by Twin Musicom(twinmusicom.org)   有一些事要找我的話請聯絡王小姐：chunchiawang@gmail.com  Powered by Firstory H",
    "latestEpisode": {
-    "title": "【您好我是宅女小紅】EP294 這樣你還愛得下去嗎 aka 新單元婚姻蘇利文來了（？）ft. 戀愛PM Azona",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/cklvwv3wgej5n08041ay73jjk/cmxzoan2w03q001vi5lj26nq3/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcklvwv3wgej5n08041ay73jjk%2Fcmxzoan2w03q101vi56hbarsr.mp3?v=1798002643462",
-    "durationSec": 3852,
-    "guid": "cmxzoan2w03q001vi5lj26nq3"
-   }
-  },
-  "itunes_1560297804": {
-   "title": "【粤语】得闲饮茶-探讨你关心的",
-   "author": "得闲饮茶_制作委员会",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/2f/43/8a2f4309-44e0-cbd4-12e6-62e6cc7523b6/mza_425038077026567024.jpeg/600x600bb.jpg",
-   "feedUrl": "http://www.ximalaya.com/album/47716306.xml",
-   "lang": "zh-cn",
-   "explicit": false,
-   "category": "書籍",
-   "enclosureHost": "jt.ximalaya.com",
-   "itunesId": 1560297804,
-   "description": "【得闲饮茶】两个中年大叔，围绕主题进行的纯粤语杂谈节目【关于我们】纯粤语探讨类节目，为粤语传承贡献微薄之力。邮件：dearjane0769@163.com喜马拉雅/小宇宙/Podcast：【粤语】得闲饮茶-探讨你关心的",
-   "latestEpisode": {
-    "title": "得闲饮茶S2E08|在功利与精神之间，我们该如何定义“自我成长”？",
-    "date": "2026-07-23",
-    "enclosure": "https://jt.ximalaya.com//GKwRIJION-1LAS9dWAS79tMX.m4a?channel=rss&album_id=47716306&track_id=1002525241&uid=251749240&jt=https://podcast.xmcdn.com/storages/7399-audiofreehighqps/0B/EF/GKwRIJION-1LAS9dWAS79tMX.m4a",
-    "durationSec": 2455,
-    "guid": "xmly_track_1002525241"
+    "title": "【聖誕新聞快報】2026/12/24 收到禮物了",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/cklvwv3wgej5n08041ay73jjk/cmy1gydm1014001qc9246egax/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcklvwv3wgej5n08041ay73jjk%2Fcmy1gydm1014101qc3mdpe2hp.mp3?v=1798111184669",
+    "durationSec": 1055,
+    "guid": "cmy1gydm1014001qc9246egax"
    }
   },
   "itunes_1560798383": {
@@ -2222,11 +2262,11 @@
    "itunesId": 1560798383,
    "description": "求子，或是試管這件事，其實跟很多議題都有相關，比如社會對女性跟男性的期待、家庭間的關係、企業與政府的支持等等。在這裡，除了專業的備孕知識，我們也希望提出一些思考跟討論，備孕路上，我們懂妳。趙小僑與歐洲基因檢測服務專家助你擁有健康寶寶。\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "從自然備孕到積極試管 她如何找到下一步的方向？｜李宛盈 × 勇氣媽咪 趙小僑",
-    "date": "2026-12-17",
-    "enclosure": "https://rss.soundon.fm/rssf/69c7aa00-89ba-4044-931d-8fee71dd2069/feedurl/186d9017-7dbf-4b5b-a164-3795337082c1/rssFileVip.mp3?timestamp=1797484645767",
-    "durationSec": 2830,
-    "guid": "186d9017-7dbf-4b5b-a164-3795337082c1"
+    "title": "高齡、卵少 歷經 10+ 次取卵 轉診譚舜仁醫師「科學辦案」一次植入迎來好消息｜Samantha & Cliff x 勇氣媽咪 趙小僑",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/69c7aa00-89ba-4044-931d-8fee71dd2069/feedurl/eedfdaf0-5dc5-45e7-8d7c-5cba1ddc09f0/rssFileVip.mp3?timestamp=1798084812791",
+    "durationSec": 1726,
+    "guid": "eedfdaf0-5dc5-45e7-8d7c-5cba1ddc09f0"
    }
   },
   "itunes_1562003088": {
@@ -2286,6 +2326,25 @@
     "guid": "cmx0d2mji05oa01ut3iym717x"
    }
   },
+  "itunes_1567737927": {
+   "title": "大仁來開槓",
+   "author": "大仁",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/df/57/c4/df57c43d-c384-8803-734b-b095a4483f23/mza_13034973101127713994.jpg/600x600bb.jpg",
+   "feedUrl": "https://feed.firstory.me/rss/user/ckol4gkei5t160848q58t6pzv",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "投資",
+   "enclosureHost": "m.cdn.firstory.me",
+   "itunesId": 1567737927,
+   "description": "觀看順序（很重要）：請從第 10 集，或最新集數開始。 千萬千萬千萬，不要從第 1 集開始。  Powered by Firstory Hosting",
+   "latestEpisode": {
+    "title": "EP82｜最短的捷徑，就是繞遠路：找到自己的絕對報酬",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckol4gkei5t160848q58t6pzv/cmy1198yf08lp01x91tv697zu/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckol4gkei5t160848q58t6pzv%2Fcmy1198yf08lq01x9hc0v6fnw.mp3?v=1798084864500",
+    "durationSec": 4753,
+    "guid": "cmy1198yf08lp01x91tv697zu"
+   }
+  },
   "itunes_1568010605": {
    "title": "2CR Radio Cantonese — 2CR電台（廣東話）",
    "author": "2CR",
@@ -2298,11 +2357,11 @@
    "itunesId": 1568010605,
    "description": "2CR Radio is Australia’s first 24/7 Chinese radio station, serving our community for over 20 years. Programs locally and independently produced. 2CR 澳洲中文廣播電台是澳洲第一間每周\n7 天不停歇，全天候 24 小時廣播的中文電台。節目獨立製作，本地製造，為澳洲本地華人服務超過二十載。",
    "latestEpisode": {
-    "title": "《恩雨同路人》EP17 - 訪問李硯文先生",
-    "date": "2026-12-23",
-    "enclosure": "https://mcdn.podbean.com/mf/web/yddshxstfqupjfku/EP_16_202612157aa0w.mp3",
-    "durationSec": 3193,
-    "guid": "chineseradio2cr.podbean.com/9931b2e9-497e-3a8a-aff7-153ff1150089"
+    "title": "《靚太360》第二季 EP26 —— 退休護士 Grace 帶你認識 Line Dancing",
+    "date": "2026-12-24",
+    "enclosure": "https://mcdn.podbean.com/mf/web/aauqz6yzs24jui54/_360_S2-26bewq9.mp3",
+    "durationSec": 3316,
+    "guid": "chineseradio2cr.podbean.com/395b5a50-9e88-37e9-b59c-f07c439162e9"
    }
   },
   "itunes_1569034794": {
@@ -2324,23 +2383,23 @@
     "guid": "https://feng-yin-yue-music.typlog.io/episodes/20261219"
    }
   },
-  "itunes_1572447901": {
-   "title": "牛哥講經丨廣東話哲學、書籍分享",
-   "author": "讀物農莊 Anybooks Farm",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/70/3a/65703af9-171b-b741-f05a-d89ff0fc5dde/mza_14811120680327631226.jpg/600x600bb.jpg",
-   "feedUrl": "https://anchor.fm/s/5d6da210/podcast/rss",
-   "lang": "zh-tw",
+  "itunes_1569204119": {
+   "title": "丁丁說故事",
+   "author": "原創兒童故事",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/a0/a2/73a0a281-56de-13dd-88df-a4ec3f895b55/mza_15709963393991174028.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/0096adbf-67bc-4843-8485-c962b5bd8edc.xml",
+   "lang": "zh-Hant",
    "explicit": false,
-   "category": "書籍",
-   "enclosureHost": "anchor.fm",
-   "itunesId": 1572447901,
-   "description": "牛哥講經，用廣東話詮釋經典畀你聽。\n🐂🐂🐂🐂🐂\n著作：《致間生──孤獨時代嘅哲學旅程，由荒謬走向自由》\n第一本廣東話哲學入門（希望唔會係唯一一本）\n\n夜晚瞓唔著就睇書，睇書就記錄下所思所想。主要睇哲學、政治、歷史。\n\n香港人，就用香港話講經。每星期開講。\n\nInstagram： @cowgortalk \nYouTube：讀物農莊 Anybooks Farm\nPatreon： patreon.com/cowgortalk\n文字版：cowgortalk.wordpress.com\n\n如果對會員podcast (牛哥解經、西哲幼稚園、生活雜談）有興趣，記得成為Patreon會員；或者參加到Spotify 嘅Paid Subscriber: https://podcasters.spotify.com/pod/show/cowgortalk/subscribe\n\n期待你嘅加入！",
+   "category": "Stories for Kids",
+   "enclosureHost": "track.fstry.me",
+   "itunesId": 1569204119,
+   "description": "丁丁說故事 | 原創兒童故事 Podcast\n講上學，講偵探，也講小煩惱。\n\n我是丁丁，一位二寶媽，和孩子一起成長，\n用故事記錄一路上的學習，愛和勇氣。\n創作有趣快樂的故事陪伴小孩長大。\n\n★ 東東偵探系列：環遊世界的偵探冒險\n★ 小兔子系列：上學記、暑假歷險記、星星班、畢業季、星星家人\n★ 更多故事：字島探險學國字、小熊阿尼的小煩惱、魔術師的祕密、聽故事學英文\n\n圖片：RaM 、高性能駝獸、Shyla Lan\n音樂：Music Time 版權音樂網\n\nFacebook：https://www.facebook.com/丁丁說故事-102891781998687/\nInstagram：@tingstoryteller\n合作邀約：tingstoryteller@gmail.com\n請丁丁喝杯咖啡，支持更多好聽的故事\nhttps://pay.soundon.fm/podcasts/0096ad",
    "latestEpisode": {
-    "title": "【影片重製】歷史中嘅耶穌係反抗領袖？一個被帝國同猶太祭司忌憚嘅拿撒勒人丨《革命分子耶穌》1丨牛哥講經S1EP44",
-    "date": "2026-12-22",
-    "enclosure": "https://anchor.fm/s/5d6da210/podcast/play/131923715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440120245-44100-2-e84f12a72eaea8.mp3",
-    "durationSec": 1336,
-    "guid": "bbc629be-2b1b-4060-8bbc-5921e305fca7"
+    "title": "【東東偵探】劍橋康河 (4) ft. 童話透中島",
+    "date": "2026-12-23",
+    "enclosure": "https://track.fstry.me/p/mAMRaO1rtqXrbZY2Isb7u/rss.soundon.fm/rssf/0096adbf-67bc-4843-8485-c962b5bd8edc/feedurl/2fdc75f8-a52c-4585-b183-993ec13d8e67/rssFileVip.mp3?timestamp=1797992233225",
+    "durationSec": 639,
+    "guid": "2fdc75f8-a52c-4585-b183-993ec13d8e67"
    }
   },
   "itunes_1573189055": {
@@ -2355,11 +2414,11 @@
    "itunesId": 1573189055,
    "description": "一个十五分钟的晨间仪式，轻松同步日常生活与商业世界。这是一档由声动活泼出品的清晨播客节目，在工作日的早晨，为你带来与日常生活息息相关的商业科技轻解读，开启能量满满新一天。",
    "latestEpisode": {
-    "title": "小红书计划上线众筹功能，耐克考虑与当家球星解约",
-    "date": "2026-12-24",
-    "enclosure": "https://jt.ximalaya.com//GKwRIW4PAZqEAFJRvgUSG86d.m4a?channel=rss&album_id=51076156&track_id=1043672136&uid=168606226&jt=https://podcast.xmcdn.com/storages/c67c-audiofreehighqps/20/7F/GKwRIW4PAZqEAFJRvgUSG86d.m4a",
-    "durationSec": 666,
-    "guid": "xmly_track_1043672136"
+    "title": "咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？",
+    "date": "2026-12-25",
+    "enclosure": "https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&album_id=51076156&track_id=1043935560&uid=168606226&jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a",
+    "durationSec": 1040,
+    "guid": "xmly_track_1043935560"
    }
   },
   "itunes_1573869097": {
@@ -2374,11 +2433,11 @@
    "itunesId": 1573869097,
    "description": "《美好時刻》是由台灣主言傳教會和主言家庭携手編輯的祈禱手冊。我們按照天主教會每日彌撒的經文，透過祈禱和在實際生活的經驗做更深一層的反思，希望祈禱者可以因此而親近聖言，用天主的話來豐富自己的生命，造福家庭和社會。  Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "12月24日 星期四 和聖嬰相遇",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/ckq4wwd6ml2nd091150yw1slh/cmwfp8but01oi01ry41hmbgg9/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckq4wwd6ml2nd091150yw1slh%2Fcmwfp8but01oj01ry2gja8ap0.mp3?v=1795011922501",
-    "durationSec": 392,
-    "guid": "cmwfp8but01oi01ry41hmbgg9"
+    "title": "12月25日 星期五 充滿喜樂與祝福的日子",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckq4wwd6ml2nd091150yw1slh/cmwfp8nmi009a01tkgqyr2kjv/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckq4wwd6ml2nd091150yw1slh%2Fcmwfp8nmi009b01tkh2j01j6m.mp3?v=1795183611508",
+    "durationSec": 322,
+    "guid": "cmwfp8nmi009a01tkgqyr2kjv"
    }
   },
   "itunes_1574441855": {
@@ -2431,11 +2490,11 @@
    "itunesId": 1577389191,
    "description": "加入天文學會，你唔會後悔。⬇️ Youtube會員：https://bit.ly/3u85q1L Podcast會員：https://apple.co/3AVfRqD  一週工作尾聲，讓我們微醺一點。 眾人皆醉我更醉，微醺中更清楚面對自己、看見世界。 逢星期三、五晚上，使我們在死前多一點品味。 節目類型：一個坦誠尖酸的社會觀察、文化研究過程  主持： 陳四、VVN   支援小平台，敬希打賞，少少無拘：https://bit.ly/Drunkirk_tipping_page 半夜微醺Drunkirk Youtube： https://bit.ly/3zzZ6PE Discord：https://discord.gg/N24SpkP8m4 _  Youtube視像版及各大Podcast ： Apple Podcast • Google Podcast • KKBOX • Firstory • ",
    "latestEpisode": {
-    "title": "【 #熱話 】EP525｜明總聖誕Fans Meet｜復仇者聯盟的悠長假期｜直播｜半夜微醺 Drunkirk",
-    "date": "2026-12-21",
-    "enclosure": "https://m.cdn.firstory.me/track/ckrc5wq2f9pij09307yht20qx/cmxu3t38q03q401te3i4a0218/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckrc5wq2f9pij09307yht20qx%2Fcmxu3t38q03q501tedqd94rm4.mp3?v=1797848371895",
-    "durationSec": 6374,
-    "guid": "cmxu3t38q03q401te3i4a0218"
+    "title": "【 #文化 】EP526｜沒有被復刻的千禧年聽歌法｜直播｜半夜微醺 Drunkirk",
+    "date": "2026-12-25",
+    "enclosure": "https://m.cdn.firstory.me/track/ckrc5wq2f9pij09307yht20qx/cmy12r31u08u701xb29x13fao/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckrc5wq2f9pij09307yht20qx%2Fcmy12r31u08u801xbezcvaxhh.mp3?v=1798087468453",
+    "durationSec": 9526,
+    "guid": "cmy12r31u08u701xb29x13fao"
    }
   },
   "itunes_1580238479": {
@@ -2463,7 +2522,7 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/16/84/ad/1684ad5d-2f72-3373-6ddd-8047b32939a2/mza_15439469274033843298.jpg/600x600bb.jpg",
    "feedUrl": "http://rss.lizhi.fm/rss/187124152.xml",
    "lang": "zh-CN",
-   "explicit": false,
+   "explicit": true,
    "category": "新聞評述",
    "enclosureHost": "cdn.lizhi.fm",
    "itunesId": 1583871347,
@@ -2533,23 +2592,23 @@
     "guid": "a0819572-1b10-48ab-bc49-5f65f4751076"
    }
   },
-  "itunes_1587575849": {
-   "title": "這個，我不推",
-   "author": "Yuli & 姚姚",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/55/2d/7b/552d7bcc-e881-14e1-ee7d-de38b07b0c90/mza_454291609174869091.jpg/600x600bb.jpg",
-   "feedUrl": "https://feed.firstory.me/rss/user/cku12g5if13tm0994l2hhe557",
+  "itunes_1586296758": {
+   "title": "今周大耳朵",
+   "author": "今周刊Business Today",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/32/d5/eb32d5e9-7072-e484-7937-81520acfc263/mza_3103290799867915324.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/0d428b4f-0cf3-44ad-a7ce-f6b359da55b9.xml",
    "lang": "zh-Hant",
    "explicit": false,
-   "category": "個人日誌",
-   "enclosureHost": "m.cdn.firstory.me",
-   "itunesId": 1587575849,
-   "description": "上班族Yuli與接案仔姚姚的真心話時間， 對於日常中的光怪陸離， 我們喜歡就是喜歡、討厭就是討厭、不推就是不推！ 追蹤我們IG：@eww_i_dont_recommend 我不推信箱📮 https://tellonym.me/EwwIdontRecommend  Powered by Firstory Hosting",
+   "category": "商業",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1586296758,
+   "description": "【今周大耳朵】\n本節目由今周刊製播，和您一起關心國際重大議題、財經產業趨勢；豐富投資理財知識、掌握社會脈動，提供多元觀點與深度解析。\n\n【毛利小姐變有錢】針對小資族規劃系列理財節目，每週二早上8點一起輕鬆學習致富之道！\n【毛利小姐變有房】無論買賣租賃、不動產政策與趨勢走向，週四雙周更準時報到成為房產達人！\n【編輯室好好說】精闢解析財經議題，每週四早上8點今周刊編輯團隊，帶你精準掌握世界與社會脈動。\n【總編！今天聊什麼】由今周刊總編輯許秀惠、數位內容部總監兼總編輯陳俍任領銜主持，邀請重磅嘉賓分享企業故事、經營心法與營運心路歷程。\n【摩王Talke經濟】講者王鴻嬪曾在兩大金融巨頭Morgan Stanley （大摩）與 JP Morgan（小摩）擔任總經理，每月為您精闢解析總體經濟。\n【Today來讀冊】名作家20分鐘導讀，帶您聽書，一起好好生活、領略台灣之美，徜徉浩瀚書海！\n【自綠生活 Ac",
    "latestEpisode": {
-    "title": "S10EP17-年度書單，我不推？有話題不等於好看？超直白真心話閱讀與看片心得！",
-    "date": "2026-12-22",
-    "enclosure": "https://m.cdn.firstory.me/track/cku12g5if13tm0994l2hhe557/cmxst2vfs05i901tc3w2vche3/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcku12g5if13tm0994l2hhe557%2Fcmxst2vfs05ia01tc2t20585y.mp3?v=1797688010047",
-    "durationSec": 8290,
-    "guid": "cmxst2vfs05i901tc3w2vche3"
+    "title": "【資安焦點】量子電腦還沒普及，你的資料可能已經被偷走了？專訪勤業眾信陳威棋：企業必懂的『後量子密碼 PQC』轉型指南",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/0d428b4f-0cf3-44ad-a7ce-f6b359da55b9/feedurl/ad5a56b2-d352-4628-bc19-35b84aaed5fd/rssFileVip.mp3?timestamp=1798096228434",
+    "durationSec": 1661,
+    "guid": "ad5a56b2-d352-4628-bc19-35b84aaed5fd"
    }
   },
   "itunes_1588412361": {
@@ -2602,11 +2661,11 @@
    "itunesId": 1590144894,
    "description": "榮獲國家粗俗金牌獎，喜劇排名最精華地段，坐擁夏夕夏景第一排。\n抖內、商業合作、DC社群點擊下方連結。\nhttps://linktr.ee/jimgeebite3\n小額贊助杰哥迎娶越南新娘：\nhttps://p.ecpay.com.tw/1243295 \n特別感謝 \n-濁水溪公社柯董提供-農村出事情作為頻道歌曲 \n-場地及設備提供: @firebugstudio.tw 噴火蟲錄音室\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP266- 2026交換禮物指南Ft.紅犀牛JC",
-    "date": "2026-12-18",
-    "enclosure": "https://rss.soundon.fm/rssf/a0c1f649-2524-4ff2-bdbe-4bba24a02942/feedurl/dbe2b13c-b099-4062-ac1a-bc57a918f143/rssFileVip.mp3?timestamp=1797578933967",
-    "durationSec": 4489,
-    "guid": "dbe2b13c-b099-4062-ac1a-bc57a918f143"
+    "title": "EP267-精神科護理師Ft.阿侑",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/a0c1f649-2524-4ff2-bdbe-4bba24a02942/feedurl/157af4e0-3b2f-4705-b8b7-d8f6f0e8752f/rssFileVip.mp3?timestamp=1798126034743",
+    "durationSec": 5167,
+    "guid": "157af4e0-3b2f-4705-b8b7-d8f6f0e8752f"
    }
   },
   "itunes_1590806478": {
@@ -2621,11 +2680,11 @@
    "itunesId": 1590806478,
    "description": "《兆華與股惑仔》\n\n勤跑產業、多空實戰，最了解散戶心聲的主持人李兆華，創立只講真心話的財經頻道！\n\n獨家好交情的理財達人們，一起為股票市場中迷惑的股惑仔，解決各種疑難雜症。\n\nPODCAST上「唯一」想到就更新的節目，佛心幽默，陪伴你們一起走過股市起伏的喜怒哀樂。\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP1251｜年底好難受，晶片法利空擴散，強勢股ASIC和機器人、弱勢股PCB都慘跌，難道沒價值嗎？獲利打7折還是不夠？ft.存股教父 股魚",
-    "date": "2026-12-23",
-    "enclosure": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/8152c7c9-160e-452f-ab20-b7064298b3ef/rssFileVip.mp3?timestamp=1798017924213",
-    "durationSec": 2873,
-    "guid": "8152c7c9-160e-452f-ab20-b7064298b3ef"
+    "title": "EP1252｜平安夜都平安！外資今年賣3.5兆，還繼續調降載板、CCL目標價，明年會展開回補嗎？先買舊AI還是新主流？ft.外資捕手 不魯",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/8b8c7f80-8757-4e36-b41a-4d93f8042eaf/rssFileVip.mp3?timestamp=1798101905028",
+    "durationSec": 2453,
+    "guid": "8b8c7f80-8757-4e36-b41a-4d93f8042eaf"
    }
   },
   "itunes_1595723029": {
@@ -2699,7 +2758,7 @@
    "latestEpisode": {
     "title": "EP256 | 金錢與快樂的實際關聯 ft. 黃士豪、蘇予昕",
     "date": "2026-12-21",
-    "enclosure": "https://m.cdn.firstory.me/track/ckyjmnkp0166d0830od1kznfj/cmxqxfjej014b01tn4oo6ckk4/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckyjmnkp0166d0830od1kznfj%2Fcmxqxfjej014c01tn67ei77ms.mp3?v=1797473791828",
+    "enclosure": "https://m.cdn.firstory.me/track/ckyjmnkp0166d0830od1kznfj/cmxqxfjej014b01tn4oo6ckk4/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckyjmnkp0166d0830od1kznfj%2Fcmxqxfjej014c01tn67ei77ms.mp3?v=1798100164930",
     "durationSec": 4824,
     "guid": "cmxqxfjej014b01tn4oo6ckk4"
    }
@@ -2716,11 +2775,11 @@
    "itunesId": 1607447086,
    "description": "🏆2026年連續三度入圍第25屆卓越新聞獎 🏆2026年蟬聯臺灣醫療報導獎佳作 🏆2025年入圍第24屆卓越新聞獎 🏆2025年臺灣醫療報導獎佳作 🏆2025年榮獲消費者報導獎優勝 🏆2024年榮獲第50屆曾虛白先生新聞獎 🏆2024年雙料入圍第23屆卓越新聞獎 🏆2022年入圍第48屆曾虛白先生新聞獎  您收到過假訊息嗎？ 資訊爆炸的年代，各種真真假假的訊息， 我們怎麼樣才能夠聰明不受騙？ 【新聞真假掰｜假訊息ByeBye！】 是由台灣事實查核教育基金會與國立教育電台合作的Podcast節目， 在這裡我們將邀請各行各業的朋友暢談媒體議題， 陪伴聽眾提升媒體素養、增強對假訊息的抵抗力， 達成「群體免疫」，和假訊息說掰掰！    ❤️  邀請您訂閱、分享、給五星好評，也歡迎留言告訴我們您的想法和建議。 如果要聯絡我們，歡迎寫信到這裡：tfc@tfc-taiwan.org  💌 臉書專頁 ww",
    "latestEpisode": {
-    "title": "EP275｜直擊空襲警報下如常生活的韌性！從烏克蘭「AI假總統喊投降」、「新聞馬拉松」，看台灣如何抵抗認知作戰與深偽選舉操弄。專訪賴秀如（中央廣播電臺董事長）",
-    "date": "2026-12-22",
-    "enclosure": "https://m.cdn.firstory.me/track/ckyvtabkc0cn7081913m3x01j/cmxy45yvh01x201wbgmjhh5gg/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckyvtabkc0cn7081913m3x01j%2Fcmxy45yvh01x301wb521022yg.mp3?v=1797928538014",
-    "durationSec": 3677,
-    "guid": "cmxy45yvh01x201wbgmjhh5gg"
+    "title": "「人洗冬澡，命比紙薄」？13款洗沐用品驗出致癌物？冬季三大健康謠言一次破解｜事實查核報告書",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/ckyvtabkc0cn7081913m3x01j/cmy0vrve507dv01zbcnm4hwlh/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fckyvtabkc0cn7081913m3x01j%2Fcmy0vrve507dw01zb6bo6dsv4.mp3?v=1798075638384",
+    "durationSec": 2436,
+    "guid": "cmy0vrve507dv01zbcnm4hwlh"
    }
   },
   "itunes_1609558436": {
@@ -2925,11 +2984,11 @@
    "itunesId": 1633600039,
    "description": "Calling all cool little detectives! Dive into our thrilling detective audio drama and become a case-solving hero while learning important safety tips!\n\nJoin Sheriff Labrador on a rollercoaster of adventures, cracking open mysterious cases! Each story is a whirlwind of surprises, challenges, and valuable safety lessons. You'll find clues, uncover truths, and learn how to stay safe in various situat",
    "latestEpisode": {
-    "title": "【Safety Tips】Don't Exercise Right After Eating!",
-    "date": "2026-12-22",
-    "enclosure": "https://api-audiodata.babybus.com/audio/url/0/en/74547/2289347.mp3?v=BEE1C26608DD71C49C207CEF7CBFB318",
-    "durationSec": 60,
-    "guid": "34290D386A8D8B32A8EC9110B7405924"
+    "title": "The Santa Claus Thief P2丨Safety Sheriff Labrador👮",
+    "date": "2026-12-24",
+    "enclosure": "https://api-audiodata.babybus.com/audio/url/0/en/74547/2282354.mp3?v=B2075FFDD421EF4F792724B160582B0C",
+    "durationSec": 311,
+    "guid": "756D323B3402958C9844507949E2C19F"
    }
   },
   "itunes_1635318254": {
@@ -2982,11 +3041,11 @@
    "itunesId": 1636817588,
    "description": "合作聯絡信箱：withgalovetaiwan@gmail.com\n蔡阿嘎Podcast正式開台！最造謠最不負責任、政治最不正確的言論，就在《蔡阿嘎543》！\n也別忘記訂閱《蔡阿嘎543》專屬YouTube頻道&amp;追蹤IG喔！\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "【不代表本台立場ep.196】誤入Splash叢林的暴牙B！日本妹子叫你摸還拒絕！",
-    "date": "2026-12-17",
-    "enclosure": "https://rss.soundon.fm/rssf/60f9a882-edee-4e5c-8fd1-91814ad90fcd/feedurl/8138f08c-6924-4bca-ae1d-38dba546e5d9/rssFileVip.mp3?timestamp=1797959487443",
-    "durationSec": 4368,
-    "guid": "8138f08c-6924-4bca-ae1d-38dba546e5d9"
+    "title": "【不代表本台立場ep.197】我們環島中！徒步環島到一半也要錄一集！",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/60f9a882-edee-4e5c-8fd1-91814ad90fcd/feedurl/74863300-2892-4e2d-8eb2-051059ff0d8a/rssFileVip.mp3?timestamp=1798084169927",
+    "durationSec": 5898,
+    "guid": "74863300-2892-4e2d-8eb2-051059ff0d8a"
    }
   },
   "itunes_1647139037": {
@@ -3174,7 +3233,7 @@
    "latestEpisode": {
     "title": "EP178｜是誰還沒走出K21",
     "date": "2026-12-23",
-    "enclosure": "https://rss.soundon.fm/rssf/3da2c44e-888c-4bcd-90f1-bd142ec6179b/feedurl/9e23437d-24bb-4bb0-910d-615d157f395b/rssFileVip.mp3?timestamp=1797998988308",
+    "enclosure": "https://rss.soundon.fm/rssf/3da2c44e-888c-4bcd-90f1-bd142ec6179b/feedurl/9e23437d-24bb-4bb0-910d-615d157f395b/rssFileVip.mp3?timestamp=1798085070830",
     "durationSec": 3449,
     "guid": "9e23437d-24bb-4bb0-910d-615d157f395b"
    }
@@ -3191,11 +3250,11 @@
    "itunesId": 1687414617,
    "description": "在這裡，你會知道，在台灣，哪些事情 正 在 發 生！  讓你知道、陪你思索，關於台灣的時事與議題——無論是「熱門但與你我無關」的新聞關鍵字，或者是「冷門卻與你我相關」的重大法案，各種台灣有趣的人事物，都會在這裡迅速知悉，深入探討。  在繁忙與快速的時代裡，你將得知台灣現在正在發生什麼事，除了了解來龍去脈後，我們還會與你一同你細索背後的意義。  掌握最新資訊，培養觀點見解，跟得上時事，找得到話題。",
    "latestEpisode": {
-    "title": "#172 那些聞所未聞的，在前線的女人們・揭開特約茶室的神秘面紗（謝宜安・劉文）",
-    "date": "2026-12-05",
-    "enclosure": "https://m.cdn.firstory.me/track/clh8osfir0j6t01w28xl78r5w/cmxad62vt01ch01zm4ekp595o/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclh8osfir0j6t01w28xl78r5w%2Fcmxad62vt01ci01zm751peo2q.mp3?v=1796554144834",
-    "durationSec": 2881,
-    "guid": "cmxad62vt01ch01zm4ekp595o"
+    "title": "#173 別再把社工當政治鬥爭工具！蔣萬安與沈伯洋客廳會差在哪？第一線社工的血淚告白（沈曜逸・石明謹）",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/clh8osfir0j6t01w28xl78r5w/cmy1lugzl01g801vb9wbr3q95/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclh8osfir0j6t01w28xl78r5w%2Fcmy1lugzl01g901vb0os1f172.mp3?v=1798119428327",
+    "durationSec": 2682,
+    "guid": "cmy1lugzl01g801vb9wbr3q95"
    }
   },
   "itunes_1695725745": {
@@ -3234,6 +3293,25 @@
     "enclosure": "https://www.buzzsprout.com/2231784/episodes/20232693-157.mp3",
     "durationSec": 2193,
     "guid": "Buzzsprout-20232693"
+   }
+  },
+  "itunes_1707366669": {
+   "title": "三交製作(一同去交遊)",
+   "author": "Andy Wu、ED Wang",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/d4/1e/e1/d41ee1e8-b1c9-00c1-f3b9-d66486f73406/mza_7898264552813289949.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/7a1705f2-d2d7-4b54-8fcc-d6d11a610671.xml",
+   "lang": "zh",
+   "explicit": true,
+   "category": "喜劇",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1707366669,
+   "description": "ED &amp; Andy 兩位台灣情慾影像專家下海陪聊，讓台灣聊色第一品牌，成為陪伴你們通勤的好夥伴。\n警告所有正義魔人止步，這裡只有滿滿的三觀不正，各種笑話沒有底線。  \n每週更新最辣的話題，沒有不能說，怕你不敢說，週一、週四更新 Podcast\n週二、週五更新 YouTube 聊你想聽的，挖不能被知道的事情！  \n情慾寫真/影片／金手指噴水雞肉飯教學/約砲課程教學 請至社群大平台連結裡的 Furuke / Fans66 平台購買，每份支持都是我們創作的原動力！素人 / KOL 歡迎合作洽詢  \n三交社群大平台 https://linkgoods.com/3jstudio  \n迎器材大廠各式乾爹乾媽贊助，支持我們創造更好的節目內容歡，感謝有您。  \n工作來信📨：3jstudiotpc2@gmail.com  \n\n--\nHosting provided by SoundOn",
+   "latestEpisode": {
+    "title": "EP241 - 三交搭訕教學攻略 feat. 小歪｜三交診療室",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/7a1705f2-d2d7-4b54-8fcc-d6d11a610671/feedurl/a05ef973-a529-4a4a-bd54-3070f1b440f4/rssFileVip.mp3?timestamp=1798090534093",
+    "durationSec": 4962,
+    "guid": "a05ef973-a529-4a4a-bd54-3070f1b440f4"
    }
   },
   "itunes_1707526529": {
@@ -3286,11 +3364,11 @@
    "itunesId": 1712064916,
    "description": "與其睇街訪 不如聽下我哋講！(香港 Podcast）\n逢星期一同四有我哋三個後生仔女爲你減減壓 ^.^\n\n鍾意嘅話記得去睇埋我哋嘅 YouTube 同埋 IG ❤️\n\n投稿 Link: https://forms.gle/av8KZ6WFUNGwjgp37\n\nYouTube: https://youtube.com/@OKLAHK?si=Zi0ChiYmphVN4x-6\n\nInstagram: https://instagram.com/ok.la.hk?igshid=MzRlODBiNWFlZA==\n\nhttps://www.instagram.com/okla_podcast/",
    "latestEpisode": {
-    "title": "【OK 聽人講！EP 166】今天我不想做嘢只想懶 ！",
-    "date": "2026-12-21",
-    "enclosure": "https://anchor.fm/s/e81a3eb4/podcast/play/131879889/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440064997-44100-2-bdab97468353c8.mp3",
-    "durationSec": 4317,
-    "guid": "b4bc914b-bda5-4e40-8186-55acc5052e4c"
+    "title": "【OK 大秘密 EP 147】你哋又有冇了解過第三者嘅角度？｜做啲唔鍾意嘅嘢真係好辛苦 TT 實驗",
+    "date": "2026-12-24",
+    "enclosure": "https://anchor.fm/s/e81a3eb4/podcast/play/132127486/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440406544-44100-2-26c9accbd239d8.mp3",
+    "durationSec": 3124,
+    "guid": "48c57ff3-8368-469f-b601-7bafee56f76c"
    }
   },
   "itunes_1725751842": {
@@ -3305,11 +3383,11 @@
    "itunesId": 1725751842,
    "description": "《周日映画室》—可能是全网最好听的粤语影评节目！欢迎大家加入节目组听众群，一起聊电影~详情请添加节目助理（微信：sundayfilms）了解。",
    "latestEpisode": {
-    "title": "【粤语】《复仇者联盟5》：新角色塑造失败，老角色浪费情怀",
-    "date": "2026-12-16",
-    "enclosure": "https://jt.ximalaya.com//GKwRIJIO-ABKAcbWTgUOOSrH.m4a?channel=rss&album_id=12435719&track_id=1041604273&uid=102038374&jt=https://podcast.xmcdn.com/storages/1223-audiofreehighqps/FD/28/GKwRIJIO-ABKAcbWTgUOOSrH.m4a",
-    "durationSec": 3682,
-    "guid": "xmly_track_1041604273"
+    "title": "【粤语】《复联5》《沙丘3》：以为年底雪中送炭，实则雪上加霜",
+    "date": "2026-12-24",
+    "enclosure": "https://jt.ximalaya.com//GKwRIaIPAp2dAOO0sQUSZzMH.m4a?channel=rss&album_id=12435719&track_id=1043897732&uid=102038374&jt=https://podcast.xmcdn.com/storages/36fa-audiofreehighqps/F8/CC/GKwRIaIPAp2dAOO0sQUSZzMH.m4a",
+    "durationSec": 1843,
+    "guid": "xmly_track_1043897732"
    }
   },
   "itunes_1727484527": {
@@ -3331,6 +3409,25 @@
     "guid": "cmy01689s05lw01x9hnb82u2a"
    }
   },
+  "itunes_1729749924": {
+   "title": "Peggy Fo Show",
+   "author": "Peggy Chen",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/2f/9c/52/2f9c52d0-b19f-dc56-f768-e9e696063d90/mza_16300444153546913523.jpg/600x600bb.jpg",
+   "feedUrl": "https://feed.firstory.me/rss/user/clsbl44tc09l601utgv00hqo7",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "Comedy Interviews",
+   "enclosureHost": "m.cdn.firstory.me",
+   "itunesId": 1729749924,
+   "description": "隨性分享生活中觀察到的事物 聊聊對各種議題的想法、意見  Podcast商業合作信箱：peggypeichichen@gmail.com  Powered by Firstory Hosting",
+   "latestEpisode": {
+    "title": "EP152｜女生一定要有自己的經濟能力？漂亮是為了自己！在感情裡的任何選擇，都要先知道自己想要的是什麼 - 徐若瑄Vivian",
+    "date": "2026-12-23",
+    "enclosure": "https://m.cdn.firstory.me/track/clsbl44tc09l601utgv00hqo7/cmy009x8802t401yegndv1n4a/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclsbl44tc09l601utgv00hqo7%2Fcmy009x8802t501yecrqc0kfj.mp3?v=1798022759557",
+    "durationSec": 4035,
+    "guid": "cmy009x8802t401yegndv1n4a"
+   }
+  },
   "itunes_1732161501": {
    "title": "灵命日粮华语广播",
    "author": "灵命日粮事工",
@@ -3343,11 +3440,11 @@
    "itunesId": 1732161501,
    "description": "灵命日粮广播包含灵命日粮事工所制作的各种专题的有声书籍。提供读者以广播方式，随时随地灵修。不论出门在外、居家休憩，借着灵命日粮事工的有声书籍，让自己随时浸泡在上帝的话语之中。",
    "latestEpisode": {
-    "title": "迎接耶稣",
-    "date": "2026-12-24",
-    "enclosure": "https://media.transistor.fm/e9bd9a1d/59b3310c.mp3",
-    "durationSec": 308,
-    "guid": "a8955653-3add-4657-87f2-b1706b638546"
+    "title": "以马内利",
+    "date": "2026-12-25",
+    "enclosure": "https://media.transistor.fm/503ede1f/2158a1aa.mp3",
+    "durationSec": 362,
+    "guid": "fbddf20f-fb7e-4896-a3c1-bb17be33eee6"
    }
   },
   "itunes_1734175342": {
@@ -3360,7 +3457,7 @@
    "category": "Entrepreneurship",
    "enclosureHost": "media.transistor.fm",
    "itunesId": 1734175342,
-   "description": "向东南亚最优秀的科技领袖学习。开创未来，从过去中学习，并在两者之间保持人性。成功无捷径。东南亚排名第一的创业和风险投资播客，拥有 60,000 多名听众。\n\n由 Jeremy Au 主持。风险投资和连续创始人。哈佛 MBA 和加州大学伯克利分校。科幻书呆子和两个女儿的父亲。成长和个人成长能解决所有问题。最棒的感觉是指导优秀的人成为伟大的领导者。\n\n每周一和周四上午 6 点（新加坡时间）出版。星期一 每周科技新闻，与 Hustle Fund 管理合伙人 Shiyan Koh 辩论（40 分钟）。星期四 变革者访谈和听众问答（30 分钟）。\n\n新加坡、印度尼西亚、越南、泰国、马来西亚和菲律宾的听众和嘉宾社区。全球排名前 10%的播客。为创始人提供公益资源和培训。\n\n\"从旅程中学到了很多。任何寻求成为领导者建议的人都必须收听\"。@lindatangxy\n\n\"听杰出的创始人讲述他们的经验教训，包括",
+   "description": "本节目使用 AI 语音朗读，内容根据 BRAVE 英文节目改编。Narrated with an AI voice, adapted from BRAVE's English episodes.\n\n向东南亚最优秀的科技领袖学习。开创未来，从过去中学习，并在两者之间保持人性。成功无捷径。BRAVE Southeast Asia Podcast 是东南亚排名第一的创业和风险投资播客，拥有 80,000 多名月听众。\n\n每周 BRAVE Briefing（BRAVE 简报），精选 Jeremy Au 主持的 BRAVE Southeast Asia Podcast 内容。Jeremy Au 是风险投资人和连续创始人。哈佛 MBA 和加州大学伯克利分校。科幻书呆子和两个女儿的父亲。成长和个人成长能解决所有问题。最棒的感觉是指导优秀的人成为伟大的领导者。\n\n每周更新。\n\nBRAVE 社区汇聚新加坡、",
    "latestEpisode": {
     "title": "AI 攻击、人机协同与金融科技的信任：东南亚 AI 安全考验｜BRAVE 简报 2026年12月22日",
     "date": "2026-12-23",
@@ -3400,10 +3497,10 @@
    "itunesId": 1735462952,
    "description": "香港與台灣，雖然同樣使用繁體中文，卻有著不同的文化、生活習慣與價值觀。當香港人的思維遇上台灣的生活文化，又會擦出什麼樣的火花？\n《香港仔ON AIR—講男講女講乜鬼》，由一位香港男生及兩位在台灣生活超過十年的香港女生共同主持。三位主持人從不同的性別觀點、生活經驗及文化背景出發，暢談社會焦點、熱門話題，以及生活中的各種大小事。\n從男女觀點、感情關係到台港文化差異，透過三位主持人的交流與觀點碰撞，帶來輕鬆、有趣又充滿共鳴的對話。講男講女，更要講出生活中各種有趣的「乜鬼」事！\n【節目互動方式如下】\n電子郵件信箱：17rti@rti.org.tw\n前往＞＞https://www.facebook.com/rti.cantonese/ 央廣粵語粉絲團\n聽友來函： 17rti@rti.org.tw",
    "latestEpisode": {
-    "title": "國際移民日談移民！三位主持分享移居台灣的心路歷程",
-    "date": "2026-12-18",
-    "enclosure": "https://sw.soundon.fm/p/MVP962/d1qd3zoyy91a2c.cloudfront.net/audio/program/20261218_0810_1729_tw.mp3",
-    "guid": "https://www.rti.org.tw/programnews?uid=4&amp;pid=118205"
+    "title": "台港聖誕大不同！張啟樂、盈盈、狄達分享兩地聖誕文化與難忘回憶",
+    "date": "2026-12-25",
+    "enclosure": "https://sw.soundon.fm/p/MVP962/d1qd3zoyy91a2c.cloudfront.net/audio/program/20261225_0810_1729_tw.mp3",
+    "guid": "https://www.rti.org.tw/programnews?uid=4&amp;pid=118206"
    }
   },
   "itunes_1739507482": {
@@ -3494,11 +3591,11 @@
    "itunesId": 1748443149,
    "description": "呢個節目適合所有離開香港、想離開香港、或者只係好奇異地生活的你！\n由 PY 同 Catherine 兩位90後港女主持 👯 有時訪問住喺外地嘅香港人，有時傾下語言文化差異、職場挑戰、人生轉變，亦會講講成長、情緒同30+之後開始出現嘅身心反應\n異鄉生活好唔易，但唔代表要苦中作樂！就等我哋用聲音陪你，一齊笑住面對世界 😂\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP111 | 越來越怕搭飛機 全因遇到呢啲人？| 廣東話podcast",
-    "date": "2026-12-09",
-    "enclosure": "https://rss.soundon.fm/rssf/f338c822-a25f-49db-83c5-3f394925fd71/feedurl/79e22a04-d546-4827-a2fa-718dbadd5fa9/rssFileVip.mp3?timestamp=1796898444340",
-    "durationSec": 1528,
-    "guid": "79e22a04-d546-4827-a2fa-718dbadd5fa9"
+    "title": "EP112 | 英國聖誕有幾誇張？由萬聖節已經開始準備！| 廣東話podcast",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/f338c822-a25f-49db-83c5-3f394925fd71/feedurl/83251b34-203a-4bc0-a0dd-63a2fbe39819/rssFileVip.mp3?timestamp=1798105556153",
+    "durationSec": 1641,
+    "guid": "83251b34-203a-4bc0-a0dd-63a2fbe39819"
    }
   },
   "itunes_1749781362": {
@@ -3520,6 +3617,25 @@
     "guid": "5b4c667b-e9d3-492b-90c9-cc233be6f793"
    }
   },
+  "itunes_1751211014": {
+   "title": "犯後Check Chat",
+   "author": "Crime Check Chat",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a1/e7/54/a1e75481-09ce-af24-3249-8c99d0fe3a3c/mza_6227128948256213880.jpg/600x600bb.jpg",
+   "feedUrl": "https://anchor.fm/s/f768e938/podcast/rss",
+   "lang": "zh-tw",
+   "explicit": false,
+   "category": "真實犯罪",
+   "enclosureHost": "anchor.fm",
+   "itunesId": 1751211014,
+   "description": "兩個超級奇案迷🕵🏻‍♀️🕵🏻‍♀️ 表面正正常常女仔\n但實際沉迷古今中外古靈精怪奇案奇事🤫 \n希望同大家一齊探討故事主角「犯」後一面\n了解人性黑暗面💀 \nLet’s CHECK &amp; CHAT 🧠💬 \nInstagram: crimecheckchat\n\n如果希望支持我哋嘅，可以喺下面呢條link請我哋飲杯咖啡，等我哋有更多動力同大家繼續check &amp; chat！\nhttps://buymeacoffee.com/crimecheckchat",
+   "latestEpisode": {
+    "title": "EP58｜台南井口真理子命案｜日本女大學生獨遊台灣 入世未深誤信壞人慘遭殺害｜知人口面不知心 交友必須謹慎｜Lily 阿Nat分享差天共地旅行習慣",
+    "date": "2026-12-24",
+    "enclosure": "https://anchor.fm/s/f768e938/podcast/play/132115290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440389576-44100-2-7367b5a240bac8.m4a",
+    "durationSec": 2889,
+    "guid": "6c2b5490-35b6-41f3-a45a-2055dea5c649"
+   }
+  },
   "itunes_1753662430": {
    "title": "乜東東．豎起耳仔窿 Cantonese Podcast for Kids - 廣東話-粵語-兒童聲音節目",
    "author": "StorySwallow故事燕子",
@@ -3537,6 +3653,25 @@
     "enclosure": "https://anchor.fm/s/f767b374/podcast/play/130427499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438061752-44100-2-04edc2d574e9b.m4a",
     "durationSec": 1421,
     "guid": "39a8cfdd-6f11-4e45-b97e-d5a36ad90509"
+   }
+  },
+  "itunes_1758761679": {
+   "title": "周慕姿放心說",
+   "author": "周慕姿",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/4b/ec/3b4becb7-8672-6b2b-b296-9238015e5ccc/mza_2087169391890868886.jpg/600x600bb.jpg",
+   "feedUrl": "https://feed.firstory.me/rss/user/clysov3kl04yv01yi23cwbp3g",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "Relationships",
+   "enclosureHost": "m.cdn.firstory.me",
+   "itunesId": 1758761679,
+   "description": "《周慕姿放心說》由諮商心理師周慕姿主持，從日常陪伴的「十分鐘心理學」、聽眾投稿「放心來信」、與各種職業的好友對談，到影視文本的人物心理分析，一起探索你想要理解的內在，或渴望改變的關係。  歡迎喜歡心理學、想要認識更多自我的你，訂閱我的頻道！聊聊那些，你放在「心」上的事。  歡迎贊助抖內＋留言分享！支持我們有持續創作的能量：https://pse.is/6andn6  ♦︎ 追蹤「周慕姿放心說」臉書：https://pse.is/69ganu ♦︎ 追蹤「周慕姿放心說」IG：https://pse.is/69eh7t ♦︎ 廣告、合作邀約請來信：muerstalk@sat.cool  本節目由【知識衛星】團隊製作播出",
+   "latestEpisode": {
+    "title": "聖誕節為什麼特別容易感到孤單？從《BJ單身日記》了解家庭與社會期待，理解情感需求與自我價值｜心理學解析",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/clysov3kl04yv01yi23cwbp3g/cmxydpgc603ga01weban645tx/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclysov3kl04yv01yi23cwbp3g%2Fcmxydpgc603gb01we1wnafso0.mp3?v=1797924372683",
+    "durationSec": 1293,
+    "guid": "cmxydpgc603ga01weban645tx"
    }
   },
   "itunes_1759121093": {
@@ -3665,11 +3800,11 @@
    "itunesId": 1794422481,
    "description": "资讯早7点，一起来了解过去24小时有哪些值得关注的消息！#工作日 #早七点 #十分钟 #日更 #资讯",
    "latestEpisode": {
-    "title": "1224 王虹再获奖、全球网安厂商爆单、“懂你意思”、马拉多纳死亡案宣判",
-    "date": "2026-12-24",
-    "enclosure": "https://jt.ximalaya.com//GKwRIJIPAadJAHXDMwUSIdhD.m4a?channel=rss&album_id=109369793&track_id=1043683697&uid=130911639&jt=https://podcast.xmcdn.com/storages/eb36-audiofreehighqps/85/78/GKwRIJIPAadJAHXDMwUSIdhD.m4a",
-    "durationSec": 953,
-    "guid": "xmly_track_1043683697"
+    "title": "1225 抓娃娃列入博彩规管、“抗癌针”可报销、马尔代夫重启死刑",
+    "date": "2026-12-25",
+    "enclosure": "https://jt.ximalaya.com//GKwRIDoPAwJXAIqebwUSnBH9.m4a?channel=rss&album_id=109369793&track_id=1044017752&uid=130911639&jt=https://podcast.xmcdn.com/storages/b6b2-audiofreehighqps/63/DD/GKwRIDoPAwJXAIqebwUSnBH9.m4a",
+    "durationSec": 1122,
+    "guid": "xmly_track_1044017752"
    }
   },
   "itunes_1794816747": {
@@ -3722,11 +3857,11 @@
    "itunesId": 1800180117,
    "description": "有些事情不方便跟其他人聊，\n但又很想有人懂你跟你有共鳴？\n歡迎加入《禎甄要chat內》 聊天室！\n每週四晚上21:00，\n一起來chat（確）你的內在世界☄️\n#女性成長 #兩性 #交友 #感情 #親子 #家庭 \n-\n記得 訂閱 / 分享 / 按讚 / 開啟小鈴鐺🔔，才不會錯過我們各平台的內容喔！\n-\n💟 YouTube 、FB、IG、TikTok 、Spotify 、Apple Podcast 聊天室同步開群中…\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "EP94 劉大強老師 | 香奈兒新設計師根本鬼才？！禎甄現場告白喊話可以嫁？！經典包v.s.新款到底差在哪？！| 禎甄要chat內 | Podcast | 小禎 佩甄 時尚 包包 精品 閨蜜 香奈兒",
-    "date": "2026-12-17",
-    "enclosure": "https://rss.soundon.fm/rssf/dfd7b9c7-4810-4be8-b6b4-c153cd56f9ee/feedurl/b2890f19-903c-4104-afcd-e10b745c88a5/rssFileVip.mp3?timestamp=1797671766724",
-    "durationSec": 3008,
-    "guid": "b2890f19-903c-4104-afcd-e10b745c88a5"
+    "title": "EP95 陳奕成醫師 | 因身高被同學嘲笑？！想長高要做甚麼才有效？！把握孩子黃金成長期！！| 禎甄要chat內 | Podcast | 小禎 佩甄 家庭 教育 身高 成長 小孩 父母",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/dfd7b9c7-4810-4be8-b6b4-c153cd56f9ee/feedurl/05f78f13-6746-4cf3-bb1e-f8b4f03d790a/rssFileVip.mp3?timestamp=1798121754420",
+    "durationSec": 2531,
+    "guid": "05f78f13-6746-4cf3-bb1e-f8b4f03d790a"
    }
   },
   "itunes_1805017532": {
@@ -3779,9 +3914,9 @@
    "itunesId": 1809749032,
    "description": "薔栗膠什麼都聊🌰\n禁忌、爆料、八卦、人生──通通攤在這裡！\n\n📅 固定上線：每週一 中午 12:00\n記得來陪我們一起笑、一起罵，也別忘了留下 五星好評 ✨\n\n有想聊的問題？直接寫信來吧：\n✉️ chialing7788@gmail.com\n\n🔔 追蹤我們，不錯過任何精采瞬間\n▫️ YouTube｜薔栗膠專屬頻道\nhttps://www.youtube.com/@superglue0517\n▫️ Instagram｜薔栗膠 IG\nhttps://www.instagram.com/linchialing_maze?igsh=MWp3MGhqNWVsZGc5Yg%3D%3D\n\n💼 工作合作聯繫\nInternational ✉️ fuilsuperstar7788@gmail.com\n執行經紀 Alice｜+886981198783\n\n--\nHosting provided by SoundO",
    "latestEpisode": {
-    "title": "EP92｜狼人殺女神卻看不穿枕邊人！男友與好友雙重背叛...唯獨自己被蒙在鼓裡？回顧4年多感情中的種種蛛絲馬跡...feat.荳荳 何紫妍",
+    "title": "EP92｜看新聞才知被劈腿！突襲健身房男友卻人間蒸發…「一天三練」地點竟在好朋友床上？feat.荳荳 何紫妍",
     "date": "2026-12-21",
-    "enclosure": "https://rss.soundon.fm/rssf/798847dd-5527-4117-ae3e-2586ed7ad634/feedurl/4a4af8d6-19dd-4c6a-a4ea-5b058d1d7f05/rssFileVip.mp3?timestamp=1797833255552",
+    "enclosure": "https://rss.soundon.fm/rssf/798847dd-5527-4117-ae3e-2586ed7ad634/feedurl/4a4af8d6-19dd-4c6a-a4ea-5b058d1d7f05/rssFileVip.mp3?timestamp=1798105441011",
     "durationSec": 2775,
     "guid": "4a4af8d6-19dd-4c6a-a4ea-5b058d1d7f05"
    }
@@ -3817,11 +3952,11 @@
    "itunesId": 1819523416,
    "description": "語言，是理解文化最好的方式；\n\n文化，則讓你的中文更自然。\n\n歡迎來到《妙喵華語｜Miaomeow Mandarin Chinese》！\n\n我是來自台灣的華語老師妙喵♪\n\n這裡沒有死背單字，\n\n也不只是文法教學。\n\n每一集，\n\n我們都會從一個有趣的主題開始，\n\n可能是台灣文化、韓劇、日本生活、歐美文化、熱門新聞、都市傳說，\n\n或是真實生活中的文化差異。\n\n透過故事、文化和跨文化觀察，\n\n一起學習台灣人真正會說的自然華語。\n\n如果你已經有中文基礎，\n\n想說得更像母語人士，\n\n也想更了解台灣與世界文化，\n\n歡迎加入這段旅程♪\n\n--\nHosting provided by SoundOn",
    "latestEpisode": {
-    "title": "🎙️Ep.10｜外國人眼中的台灣美食：好吃還是難以接受？Taiwanese Food: Delicious or Difficult to Accept?",
-    "date": "2026-12-04",
-    "enclosure": "https://rss.soundon.fm/rssf/1372c8b9-e985-4194-931e-3711a4cf0b2f/feedurl/d23b219e-c969-4038-b782-1a30eaab8765/rssFileVip.mp3?timestamp=1797834114753",
-    "durationSec": 1334,
-    "guid": "d23b219e-c969-4038-b782-1a30eaab8765"
+    "title": "🎙️ Ep.11｜便利商店有多神？外國人在台灣最離不開的地方  Why Taiwan’s Convenience Stores Blow Foreigners’ Minds",
+    "date": "2026-12-24",
+    "enclosure": "https://rss.soundon.fm/rssf/1372c8b9-e985-4194-931e-3711a4cf0b2f/feedurl/12bfd28e-19fe-4a8f-addc-9c2ebfb4ce75/rssFileVip.mp3?timestamp=1798107223414",
+    "durationSec": 853,
+    "guid": "12bfd28e-19fe-4a8f-addc-9c2ebfb4ce75"
    }
   },
   "itunes_1823974818": {
@@ -3838,8 +3973,8 @@
    "latestEpisode": {
     "title": "EP78｜直男研究社3：有備而來｜",
     "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/cmb7wpdm90svt01vz8ix91d9m/cmxieqtv202pe01w16dzf8772/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmb7wpdm90svt01vz8ix91d9m%2Fcmxieqtv202pf01w1dumn9wt2.mp3?v=1798042997700",
-    "durationSec": 3658,
+    "enclosure": "https://m.cdn.firstory.me/track/cmb7wpdm90svt01vz8ix91d9m/cmxieqtv202pe01w16dzf8772/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmb7wpdm90svt01vz8ix91d9m%2Fcmxieqtv202pf01w1dumn9wt2.mp3?v=1798107264967",
+    "durationSec": 3688,
     "guid": "cmxieqtv202pe01w16dzf8772"
    }
   },
@@ -3855,11 +3990,11 @@
    "itunesId": 1824332021,
    "description": "追踪世界热点，评论天下大事。新闻有热度，分析有深度，评论有锐度。",
    "latestEpisode": {
-    "title": "乌再袭克里米亚大桥 北约欲在俄飞地开辟“第二战线”？",
-    "date": "2026-12-22",
-    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6865002768380e5779c056af/2026/12/22/53fba30da15749b5b8b95c614f330176.mp3",
-    "durationSec": 1245,
-    "guid": "6b2a3cab05290a121545d00d"
+    "title": "防卫预算再创新高 布局太平洋纵深岛屿 日本有何图谋？",
+    "date": "2026-12-24",
+    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6865002768380e5779c056af/2026/12/24/124088422ae643879d9ddf07c2bc99ff.mp3",
+    "durationSec": 1429,
+    "guid": "6b2d18a105290a121545d8b5"
    }
   },
   "itunes_1824332246": {
@@ -3874,11 +4009,11 @@
    "itunesId": 1824332246,
    "description": "一台中央广播电视总台CCTV4的涉台新闻评论节目",
    "latestEpisode": {
-    "title": "郑丽文撂重话  严惩“吃里扒外”",
-    "date": "2026-12-23",
-    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6864ff2c68380e5779c056a8/2026/12/23/d3d4cfea0b954e28a8cbaf176a3c1f72.mp3",
-    "durationSec": 1262,
-    "guid": "6b2b8ccb05290a121545d4b3"
+    "title": "辽宁舰再破纪录 台军鸦雀无声",
+    "date": "2026-12-24",
+    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6864ff2c68380e5779c056a8/2026/12/24/5ec83a1273e24ba684a309feae19f7ae.mp3",
+    "durationSec": 1502,
+    "guid": "6b2d189805290a121545d8b1"
    }
   },
   "itunes_1826909797": {
@@ -3893,11 +4028,11 @@
    "itunesId": 1826909797,
    "description": "《鲁健访谈》是一档高端人物访谈节目，人物选题方向为全球影响力人物(包括政治、经济、文化等领域)、海外杰出华人、国内领军人物等。",
    "latestEpisode": {
-    "title": "专访石广生：回顾中国“入世”二十五年",
-    "date": "2026-12-16",
-    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6874bcfa68380e5779c0ba54/2026/12/16/9dfded5e80f44c6491b2b7d9f4b8f7d0.mp3",
-    "durationSec": 1469,
-    "guid": "6b223645253e2d39dd7f7338"
+    "title": "专访陈海波：鸿蒙亿级关口后的新征程",
+    "date": "2026-12-24",
+    "enclosure": "https://f3.kroraina.com.cn/loulan/podcast/6874bcfa68380e5779c0ba54/2026/12/24/9d888d8d0ca4422cb2d1b35669e2b2ff.mp3",
+    "durationSec": 1499,
+    "guid": "6b2d18b305290a121545d8b9"
    }
   },
   "itunes_1841061376": {
@@ -3917,6 +4052,25 @@
     "enclosure": "https://anchor.fm/s/108981a94/podcast/play/131795209/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439952487-44100-2-10f7a3d4b4bdd8.mp3",
     "durationSec": 3658,
     "guid": "a5f34b42-dd6a-48a5-9fc4-1c500048ac23"
+   }
+  },
+  "itunes_1841187542": {
+   "title": "台灣好正典",
+   "author": "晴川天韻",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/19/f3/1119f32b-3b71-7a7a-5c94-d2bc7701efa9/mza_7810783965300525692.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/31bd8d00-aceb-4abf-9e2a-8f07fb03a0a4.xml",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "歷史",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1841187542,
+   "description": "這裡所採用的台灣史觀，是以台灣島上「人民的歷史」作為觀點來研究講述的。我們要去掉華國政治、去掉漢人觀點，還原真正屬於台灣人的歷史。\n《台灣好正典》也有社群囉，歡迎加入，一起討論台灣史。\n請點選以下連結加入社群！\nhttps://line.me/ti/g2/FaoV7SEHAsisqahtCWHxJk1bIYKdXQz7gjvmfQ?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default\n\n\n\n--\nHosting provided by SoundOn",
+   "latestEpisode": {
+    "title": "歐洲內戰打到台灣，先被打爆的卻是台灣村社｜台灣的荷蘭時代｜台灣好正典｜ep52",
+    "date": "2026-09-13",
+    "enclosure": "https://rss.soundon.fm/rssf/31bd8d00-aceb-4abf-9e2a-8f07fb03a0a4/feedurl/407a593e-5d3e-4998-b630-23c3a8d5dc52/rssFileVip.mp3?timestamp=1789275633684",
+    "durationSec": 2119,
+    "guid": "407a593e-5d3e-4998-b630-23c3a8d5dc52"
    }
   },
   "itunes_1845795396": {
@@ -3950,11 +4104,11 @@
    "itunesId": 1854584999,
    "description": "深夜裡，有人戴著耳機聽歌，也有人把生活裡那些說不出口的事，慢慢說成故事。《聽歌說故事》是 TOSHI TYLER 製作的華語音樂節目。從感情、朋友、人際關係，到生活裡那些看起來很小、卻總讓人記很久的瞬間，TOSHI 用自己的經歷與觀察聊一聊，再讓一首原創華語歌曲，自然走進故事裡。  \n這裡不解析歌詞，也不急著告訴你答案。從第一句話到最後一個音符，像一本持續更新中的聲音日記，記錄生活，也記錄音樂是怎麼來的。\nLate-night Mandopop stories, personal reflections, and original songs — all from the world of TOSHI TYLER.",
    "latestEpisode": {
-    "title": "EP58 • 管不住我自己 (Can't Control Myself)｜再成熟的人，談起戀愛也會變可愛",
-    "date": "2026-12-17",
-    "enclosure": "https://traffic.libsyn.com/secure/f7af88a6-c3d3-4194-b1cd-a2adea5742cf/-EP58--Cant-Control-Myself---TOSHI-TYLER-.mp3?dest-id=5116675",
-    "durationSec": 221,
-    "guid": "466a3c81-4648-44bf-abb5-e6432c3776e4"
+    "title": "EP59 • How Deep Is Your Love｜愛上你以後，我怎麼開始懷疑自己？",
+    "date": "2026-12-24",
+    "enclosure": "https://traffic.libsyn.com/secure/f7af88a6-c3d3-4194-b1cd-a2adea5742cf/-EP59-How-Deep-Is-Your-Love---TOSHI-TYLER-.mp3?dest-id=5116675",
+    "durationSec": 313,
+    "guid": "2c2e4dbc-e17e-4eeb-ae1e-94999f2bbf3d"
    }
   },
   "itunes_1859351806": {
@@ -3974,6 +4128,25 @@
     "enclosure": "https://anchor.fm/s/10c8338a0/podcast/play/131731939/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F439865837-44100-2-9f1252bea5eb28.mp3",
     "durationSec": 847,
     "guid": "54ff8901-1214-44ed-9d2e-06d144e9605b"
+   }
+  },
+  "itunes_1863982135": {
+   "title": "劭中日記",
+   "author": "劭中",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fe/3d/9e/fe3d9e3f-f98a-8cd7-e6f3-386164636d9e/mza_17044152325533069003.jpeg/600x600bb.jpg",
+   "feedUrl": "https://feeds.soundon.fm/podcasts/5447e1ac-c835-4b29-8b9d-f34737d4516a.xml",
+   "lang": "zh-Hant",
+   "explicit": false,
+   "category": "Comedy",
+   "enclosureHost": "rss.soundon.fm",
+   "itunesId": 1863982135,
+   "description": "謝謝你來收聽這個囉哩八唆的節目\n個人IG：peta0311 歡迎來追蹤\n工作信件：peta0311@gmail.com\n\n--\nHosting provided by SoundOn",
+   "latestEpisode": {
+    "title": "Day34-2｜住戶天崩開群Oprah衰遇瘋鄰播佛經震撼社區🪷 feat. Oprah",
+    "date": "2026-12-25",
+    "enclosure": "https://rss.soundon.fm/rssf/5447e1ac-c835-4b29-8b9d-f34737d4516a/feedurl/9a38517c-39b4-403f-a92b-d1f0e6aa63c6/rssFileVip.mp3?timestamp=1798129231955",
+    "durationSec": 3035,
+    "guid": "9a38517c-39b4-403f-a92b-d1f0e6aa63c6"
    }
   },
   "itunes_1875232662": {
@@ -4026,11 +4199,11 @@
    "itunesId": 1877889954,
    "description": "《未完的案件》\n「未完」嘅定義可以好廣泛，可以係多年未被偵破嘅懸案；可以係進入咗司法程序，仍在審理嘅案件；甚至係已經發生咗，只係我哋亦都錯過咗嘅一啲真實故事。\n\n-不定時更新。\n-內容涉及敏感題材，未成年者需由家長陪同收聽。",
    "latestEpisode": {
-    "title": "#76 巴西戈亞尼亞輻射事故 The 1987 Goiânia Radiation Accident [RAW版]",
-    "date": "2026-12-22",
-    "enclosure": "https://anchor.fm/s/10f1139a0/podcast/play/131993577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F85fa9bfb-34cd-8f8d-ca1f-c70af993fdb1.m4a",
-    "durationSec": 1738,
-    "guid": "93aa8a91-97a9-4832-ba8b-c0b81aedd03d"
+    "title": "#77 森林裡的陌生人北塘隱士案 The North Pond Hermit [節日版]",
+    "date": "2026-12-25",
+    "enclosure": "https://anchor.fm/s/10f1139a0/podcast/play/132147412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F4a8a9aee-756a-2b8c-e576-27a44fac703f.m4a",
+    "durationSec": 1653,
+    "guid": "919d1103-92ae-4914-baa7-d09f1dfe920e"
    }
   },
   "itunes_1879020271": {
@@ -4045,11 +4218,11 @@
    "itunesId": 1879020271,
    "description": "公視台語台新聞專題節目  在地起行、文化翻身 追求公義、關懷弱勢  【播出資訊】 📺公視台語台14頻道 週日 19：30 首播 📻Podcast週日、週一 18：00 首映 🖥️YouTube 週日、週一 20：00 首映  更多資訊都在🔽🔽🔽 台灣記事簿 YT： www.youtube.com/@taiwan.notebook 台灣記事簿 FB： facebook.com/Taiwannotebook 台灣記事簿 IG： instagram.com/taiwan.notebook    Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "穿越時空的白色恐怖旅行【重讀不義遺址】2021.05.14",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/cmkovezdv0dt401wu6ggg4r9y/cmxzxkyjx02k301ye1uss8y8v/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmkovezdv0dt401wu6ggg4r9y%2Fcmxzxkyjx02k401ye42z8cedv.mp3?v=1798018197434",
-    "durationSec": 931,
-    "guid": "cmxzxkyjx02k301ye1uss8y8v"
+    "title": "政治暴力造成的心理創傷不易發現！【走揣政治隱傷者】2021.05.14",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/cmkovezdv0dt401wu6ggg4r9y/cmy0b27ba06fh01xb4rw318bi/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmkovezdv0dt401wu6ggg4r9y%2Fcmy0b27ba06fi01xb22mn4nhr.mp3?v=1798040805942",
+    "durationSec": 926,
+    "guid": "cmy0b27ba06fh01xb4rw318bi"
    }
   },
   "itunes_1883624602": {
@@ -4102,11 +4275,11 @@
    "itunesId": 1886078040,
    "description": "这是一档“不用眼睛阅读”的图书共读播客。我们相信，深度思考不必正襟危坐。当视觉暂歇，耳朵便成为通往内心最直接的路径。每期节目，我们会选取一本好书，用声音为你拆解书中的核心脉络、思想精华与隐秘角落——不是浅尝辄止的速读，而是有观点、有分析、有延伸的深度解读。在这里，阅读从“逐字看过”变成“侧耳听进去”。通勤路上、家务间隙、入睡之前，让知识以更高的速率，悄然流入你的脑海。适合谁听？想读书但没时间静坐翻阅的你不满足于金句摘抄，渴望深度分析的你相信“听书不是替代阅读，而是另一种深读”的你一起把书读薄，把思想听厚。",
    "latestEpisode": {
-    "title": "273 潮淤滩涂成沃野——钱塘江潮汐能利用与围垦造地的千年历程",
-    "date": "2026-12-23",
-    "enclosure": "https://jt.ximalaya.com//GKwRIRwO_7TBAKcwIgURZl19.m4a?channel=rss&album_id=118680594&track_id=1043157967&uid=103624402&jt=https://podcast.xmcdn.com/storages/ed87-audiofreehighqps/14/72/GKwRIRwO_7TBAKcwIgURZl19.m4a",
-    "durationSec": 1353,
-    "guid": "xmly_track_1043157967"
+    "title": "274 塘锁狂澜护万家——钱塘江水患治理与千年海塘的演进之路",
+    "date": "2026-12-24",
+    "enclosure": "https://jt.ximalaya.com//GKwRIRwO_7TKAKACOwURZmBW.m4a?channel=rss&album_id=118680594&track_id=1043157974&uid=103624402&jt=https://podcast.xmcdn.com/storages/beaa-audiofreehighqps/B1/0E/GKwRIRwO_7TKAKACOwURZmBW.m4a",
+    "durationSec": 1295,
+    "guid": "xmly_track_1043157974"
    }
   },
   "itunes_1889124980": {
@@ -4223,44 +4396,6 @@
     "guid": "03c4f22d-c57e-4b8e-94f5-5dbc5d12c481"
    }
   },
-  "itunes_520986449": {
-   "title": "潘吉Jenny告诉你|学英语聊美国",
-   "author": "Jenny",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ea/b1/6e/eab16e05-bf61-45bc-aaac-9f28bb409f75/mza_4277471578573431327.jpg/600x600bb.jpg",
-   "feedUrl": "https://media.pjjenny.com/rss.xml",
-   "lang": "zh-cn",
-   "explicit": false,
-   "category": "語言學習",
-   "enclosureHost": "media.pjjenny.com",
-   "itunesId": 520986449,
-   "description": "学地道英语、聊美国文化！公众号: PanjiJenny告诉你  有节目文本和更多内容！",
-   "latestEpisode": {
-    "title": "2026年TikTok、Ins最火英语热梗，实在太好用了！",
-    "date": "2026-12-18",
-    "enclosure": "https://media.pjjenny.com/audio/episodes/78820e53bcfff6b1eccac94147b061a40431322627e6b6f43d39de5266c57ea7.mp3",
-    "durationSec": 1166,
-    "guid": "d3507ec5-83b7-5040-9576-9a9de96b76a0"
-   }
-  },
-  "itunes_522845993": {
-   "title": "亂gad | randgad podcast",
-   "author": "亂gad",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/86/50/36/86503663-9ce5-e405-1b32-55384957f2e3/mza_1718375919647131795.jpg/600x600bb.jpg",
-   "feedUrl": "https://download.randgad.com/feed.xml",
-   "lang": "zh-tw",
-   "explicit": false,
-   "category": "科技",
-   "enclosureHost": "download.randgad.com",
-   "itunesId": 522845993,
-   "description": "搜羅最新科技資訊、數碼產品，由四位主持，從不同立場出發，以專業角度分析，每星期一集既網上電台節目 - 亂gad！",
-   "latestEpisode": {
-    "title": "亂‌‌‌gad‌‌‌ ‌‌‌‌‌第‌‌‌846集 ~ GPT-6.3 Astra 一週體驗 / Skydive 控制電腦快過自己 / AI 年代仲有冇私隱？ / CarPlay 第三方 AI 助手 / Gemini Helium / Starship Flight 16",
-    "date": "2026-12-19",
-    "enclosure": "https://download.randgad.com/shows/2026.12.19_RandGad_ep846.mp3",
-    "durationSec": 3554,
-    "guid": "tag:blogger.com,1999:blog-8728990339586991861.post-6483282936672400565"
-   }
-  },
   "itunes_6783040262": {
    "title": "《漫聊马来西亚》",
    "author": "Bryan",
@@ -4292,11 +4427,11 @@
    "itunesId": 6788305586,
    "description": "公視台語台新聞專題節目  在地起行、文化翻身 追求公義、關懷弱勢  【播出資訊】 📺公視台語台14頻道 週日 19：30 首播 📻Podcast週日、週一 18：00 首映 🖥️YouTube 週日、週一 20：00 首映  更多資訊都在🔽🔽🔽 台灣記事簿 YT： www.youtube.com/@taiwan.notebook 台灣記事簿 FB： facebook.com/Taiwannotebook 台灣記事簿 IG： instagram.com/taiwan.notebook    Powered by Firstory Hosting",
    "latestEpisode": {
-    "title": "穿越時空的白色恐怖旅行【重讀不義遺址】2021.05.14",
-    "date": "2026-12-23",
-    "enclosure": "https://m.cdn.firstory.me/track/cmkovezdv0dt401wu6ggg4r9y/cmxzxkyjx02k301ye1uss8y8v/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmkovezdv0dt401wu6ggg4r9y%2Fcmxzxkyjx02k401ye42z8cedv.mp3?v=1798018197434",
-    "durationSec": 931,
-    "guid": "cmxzxkyjx02k301ye1uss8y8v"
+    "title": "政治暴力造成的心理創傷不易發現！【走揣政治隱傷者】2021.05.14",
+    "date": "2026-12-24",
+    "enclosure": "https://m.cdn.firstory.me/track/cmkovezdv0dt401wu6ggg4r9y/cmy0b27ba06fh01xb4rw318bi/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmkovezdv0dt401wu6ggg4r9y%2Fcmy0b27ba06fi01xb22mn4nhr.mp3?v=1798040805942",
+    "durationSec": 926,
+    "guid": "cmy0b27ba06fh01xb4rw318bi"
    }
   },
   "itunes_6796397486": {
@@ -4311,11 +4446,11 @@
    "itunesId": 6796397486,
    "description": "Cantonese True Crime Podcast !!!\n夜貓謎蹤係一個 廣東話 真實案件 channel !!!\n\n我會同大家分享全球真實案件（True Crime）、離奇懸案命案的廣東話頻道。你哋嘅支持就係我最大嘅動力。😎\n\n若果想支持我，You may support the channel with a coffee ☕🥰\n☕buymeacoffee.com/NightCatMystery\n🌳linktr.ee/nightcatmystery",
    "latestEpisode": {
-    "title": "人間蒸發10年 | 原來暗藏超市陰暗處 | 夜貓謎蹤 Ep028",
-    "date": "2026-12-18",
-    "enclosure": "https://anchor.fm/s/1156b0074/podcast/play/131662040/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439769883-44100-2-9e0f70f3c3a9f8.m4a",
-    "durationSec": 781,
-    "guid": "1349364d-96e6-45b7-a141-3a06425356cf"
+    "title": "兇手話自己斷片 | 法庭再老作蒙面人 | 夜貓謎蹤 Ep029",
+    "date": "2026-12-24",
+    "enclosure": "https://anchor.fm/s/1156b0074/podcast/play/132126909/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440405075-44100-2-0c161498a68f9.m4a",
+    "durationSec": 632,
+    "guid": "902fac32-8446-40e4-b60b-53c8769537df"
    }
   },
   "itunes_6798489880": {
@@ -4413,25 +4548,6 @@
     "guid": "cmxxfy7fa00l501thatvx3prz"
    }
   },
-  "itunes_6810987700": {
-   "title": "海外及跨区域粉丝资产的高效布局：微博買讚在跨文化传播与海外华语矩阵中的实战解析",
-   "author": "海外及跨区域粉丝资产的高效布局：微博買讚在跨文化传播与海外华语矩阵中的实战解析",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/59/11/28/591128dd-2012-0003-d3c8-5fc631f87253/mza_3797289361542446665.jpg/600x600bb.jpg",
-   "feedUrl": "https://feed.firstory.me/rss/user/cmtwnvysi0g8z01tpaer17hyu",
-   "lang": "yi",
-   "explicit": false,
-   "category": "Design",
-   "enclosureHost": "m.cdn.firstory.me",
-   "itunesId": 6810987700,
-   "description": "对于面向全球华人及海外市场的微博创作者而言，如何快速建立跨区域的粉丝互动信任背书是账号起号的关键。通过对微博買讚这一跨境与多元化运维方向的系统化布局，团队可以精准汇聚具备真实账号画像的华语受众。这种高质量的点赞获取策略，不仅能显著消除新访客的围观戒备心，更能向算法持续释放正向互动信号，助力账号在全球化竞争中稳步突围。  Strategic overseas and cross-regional appreciation acquisition builds robust channel authority and accelerates global reach in Weibo.  官方网址：https://fenba.top 备用网址：https://ga66.top  Powered by Firstory Hosting",
-   "latestEpisode": {
-    "title": "全方位社交媒体矩阵的破圈引擎：微博业务平台在构筑跨平台影响力和公域曝光中的实战解析",
-    "date": "2026-09-11",
-    "enclosure": "https://m.cdn.firstory.me/track/cmtwnvysi0g8z01tpaer17hyu/cmtwnx32m0lmw01tq4jtgfxfl/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmtwnvysi0g8z01tpaer17hyu%2Fcmtwnx32m0lmx01tq1t1s69xo.mp3?v=1789113393410",
-    "durationSec": 84,
-    "guid": "cmtwnx32m0lmw01tq4jtgfxfl"
-   }
-  },
   "itunes_6812317248": {
    "title": "一个海南人的新加坡故事",
    "author": "Trina",
@@ -4470,25 +4586,6 @@
     "guid": "http://cdn.lizhi.fm/audio/2026/12/16/3251656537842320390_hd.mp3"
    }
   },
-  "itunes_6822594310": {
-   "title": "發球之前 Side Out",
-   "author": "TPVL 台灣職業排球聯盟",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/81/72/4f8172e9-7a67-b98f-1a7a-03b29cdff946/mza_4744736973236959369.jpeg/600x600bb.jpg",
-   "feedUrl": "https://feeds.soundon.fm/podcasts/40179fa1-58cf-4574-8bf2-ea6ff4a8193a.xml",
-   "lang": "zh-Hant",
-   "explicit": false,
-   "category": "排球",
-   "enclosureHost": "rss.soundon.fm",
-   "itunesId": 6822594310,
-   "description": "#SIDEOUT\n\nTPVL全新企劃《發球之前》正式上線！\n\n「排球賽，是在發球後正式開始，發球之前，先來聽我們講故事。」\n\n無數次的練習，是每一位球員走上球場的理由。\n在《發球之前》，聽聽那些沒有寫在數據裡，卻同樣重要的時刻。\n因為在每一場比賽開始之前，他們早已走過一段很長的路。\n\n我們暫時放下比分與勝負，走進球員、教練，以及每一位排球人的故事。\n那些比賽開始前的心情、球場之外的生活，\n還有不曾被看見的另一面，都值得好好聽一次。\n\n現在就點進收聽，場外限定的排球故事。\n\n\n主持人：王孜妤\nInstagram：https://www.instagram.com/tpvl.official/\nYoutube：https://www.youtube.com/@tpvl.official\n\n--\nHosting provided by SoundOn",
-   "latestEpisode": {
-    "title": "EP9｜兄弟檔的職排之旅！—桃園獵光雲豹 選手 張博凱、張翰浥—【發球之前 SIDE OUT】#TPVL",
-    "date": "2026-12-17",
-    "enclosure": "https://rss.soundon.fm/rssf/40179fa1-58cf-4574-8bf2-ea6ff4a8193a/feedurl/c7d00fa0-af36-4136-81ac-b6770194e80a/rssFileVip.mp3?timestamp=1797628833791",
-    "durationSec": 2789,
-    "guid": "c7d00fa0-af36-4136-81ac-b6770194e80a"
-   }
-  },
   "itunes_6826113522": {
    "title": "我們說的華語",
    "author": "yun",
@@ -4508,23 +4605,42 @@
     "guid": "cmvkqwywg00jc01sz45ssec97"
    }
   },
-  "itunes_6849804446": {
-   "title": "台灣思考筆記",
-   "author": "台灣思考筆記",
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/6e/2e/546e2ee2-f759-df5f-e2f5-2803e0107658/mza_3347793181967048297.jpg/600x600bb.jpg",
-   "feedUrl": "https://api.substack.com/feed/podcast/12890686.rss",
-   "lang": "zh",
+  "itunes_6850740542": {
+   "title": "10分鐘台灣歷史與在地故事",
+   "author": "彩虹與阿欣",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/36/af/9336af17-1e1d-d7f6-01a8-3338362c5949/mza_6305712874729048099.jpg/600x600bb.jpg",
+   "feedUrl": "https://rainbow-1001.github.io/taiwan-history-10min/feed.xml",
+   "lang": "zh-tw",
    "explicit": false,
-   "category": "新聞評論",
-   "enclosureHost": "api.substack.com",
-   "itunesId": 6849804446,
-   "description": "我是 Yugo 雨狗，一位關注台灣公共政策與社會文化的觀察者。我希望透過研究報告與數據整理，陪你拆解台灣政治、社會與文化的深層脈絡。 yugotaiwan.substack.com",
+   "category": "歷史",
+   "enclosureHost": "rainbow-1001.github.io",
+   "itunesId": 6850740542,
+   "description": "每集約 10 分鐘，講台灣歷史與在地故事。主持人彩虹與阿欣。本節目由彩虹製作，主持聲音為 AI 合成語音，內容經人工查核。",
    "latestEpisode": {
-    "title": "台灣有中間選民嗎？台北市長選舉結果的反思",
-    "date": "2026-12-20",
-    "enclosure": "https://api.substack.com/feed/podcast/230132073/1badb761f6ec4c41fd067798b7df1045.mp3",
-    "durationSec": 1337,
-    "guid": "substack:post:230132073"
+    "title": "鹿港：一府二鹿的港邊歲月",
+    "date": "2026-12-23",
+    "enclosure": "https://rainbow-1001.github.io/taiwan-history-10min/ep08.mp3",
+    "durationSec": 582,
+    "guid": "taiwan-history-10min-ep08"
+   }
+  },
+  "itunes_80063725": {
+   "title": "HKPUG Podcast 派樂派對",
+   "author": "HKPUG",
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts/v4/9e/da/a6/9edaa6b5-49ba-21bc-0493-7defb574bdf5/mza_5704512714490021660.png/600x600bb.jpg",
+   "feedUrl": "http://feeds.feedburner.com/hkpug_podcast",
+   "lang": "en-US",
+   "explicit": false,
+   "category": "科技",
+   "enclosureHost": "www.hkpug.org",
+   "itunesId": 80063725,
+   "description": "自2005年起, 香港派樂用家協會每星期以粵語製作HKPUG Podcast, 報導科技新聞、PDA、智能手機、軟件應用以及流動電子產品的最新消息等資訊。",
+   "latestEpisode": {
+    "title": "第 1085 集：2026 敗家回顧",
+    "date": "2026-12-24",
+    "enclosure": "https://www.hkpug.org/podcast/./hkpug20261085_LSXFKuw192bC7nwopH42.mp3",
+    "durationSec": 9543,
+    "guid": "https://www.hkpug.org/podcast/?p=3003"
    }
   },
   "itunes_808060679": {
@@ -4589,10 +4705,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/cibs_we_broadcast/programme_photo.jpeg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/cibs_we_broadcast.json",
-   "episodeCount": 256,
+   "episodeCount": 257,
    "latestEpisode": {
-    "title": "《社創咖啡經》第13集 /《齊齊老爺車》第13集",
-    "date": "2026-12-24"
+    "title": "《光影同行》第13集 / 《師傅有請之靚屋教室》第13集",
+    "date": "2026-12-25"
    }
   },
   "rthk_radio1_whatsupbro": {
@@ -4664,10 +4780,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/Moneyprogram/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/Moneyprogram.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "彭偉新：成交較低容易推高指數　留意假期前市況波幅或較大/李浩然：年底恒指粉飾櫥窗　Nvidia短期被下調評級對借貸成本影響有限/梁理中回顧今年與展望明年賣地市道",
-    "date": "2026-12-23"
+    "title": "黃偉豪：恒指或上試23000點　破位需更多催化因素/熊麗萍料明年資金未必集中單一市場　留意美國晶片相關政策變動/上市公司專訪：信星鞋業集團(1170)：開拓新品牌尋找藍海/郭啟倫分析美國PCE",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_chinese_revival_new_trends": {
@@ -4709,10 +4825,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/6oclocknews/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/6oclocknews.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_sport4life": {
@@ -4724,10 +4840,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/sport4life/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/sport4life.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "馬毅談國家體育總局發佈《奧運爭光計劃綱要》",
-    "date": "2026-12-23"
+    "title": "黎海婷分享在「WDSF世界錦標賽成人拉丁表演舞」奪得銅牌",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_18heartfeltvibes": {
@@ -4739,10 +4855,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/18heartfeltvibes/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/18heartfeltvibes.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "十八好時光（區凱聲、李漫芬、伍文生）",
-    "date": "2026-12-23"
+    "title": "十八好時光（林詠雯、李漫芬、伍文生）",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_World_in_a_Nutshell": {
@@ -4769,10 +4885,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/HK2000/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/HK2000.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "12月23日 3歲女童染甲型流感併發急性壞死性腦病變　情況危殆",
-    "date": "2026-12-23"
+    "title": "12月24日 當局建議修例夾公仔機須領牌 下月交立法會首讀",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_12oclocknews": {
@@ -4784,10 +4900,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/12oclocknews/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/12oclocknews.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_People": {
@@ -4904,10 +5020,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/sound_of_nature/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/sound_of_nature.json",
-   "episodeCount": 307,
+   "episodeCount": 308,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio1_underthesun": {
@@ -4934,10 +5050,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/seesaw/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/seesaw.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "",
-    "date": "2026-12-23"
+    "title": "守下留情星期四: 劉偉恒 x 阿一 x 德國人",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_YesWeCan": {
@@ -5009,10 +5125,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/itsahappyday/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/itsahappyday.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "是日快樂：是日標題黨 / 辦公時間：同事放緊假，可唔可以搵佢？ 嘉賓：嶺南大學心理學系研究助理教授、組織心理學家林浩華教授",
-    "date": "2026-12-23"
+    "title": "是日快樂：是日標題黨 / 快樂計劃：聖誕故事",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_eveningnews": {
@@ -5024,10 +5140,10 @@
    "artwork": "",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/eveningnews.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_hktoday": {
@@ -5039,10 +5155,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/hktoday/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/hktoday.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_reading_by_moonlight": {
@@ -5084,10 +5200,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/fresh_morning/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/fresh_morning.json",
-   "episodeCount": 307,
+   "episodeCount": 308,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio1_news_about_rthk": {
@@ -5114,10 +5230,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/yolo/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/yolo.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "港識講識：40周年劉美君  大戰  抵打打邊爐 / 減碳生活住屋篇：葉雅雯 王家敏",
-    "date": "2026-12-23"
+    "title": "家居防中伏手冊：窗戶保養 嘉賓：曾子麟Andy（裝修顧問）",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_investment_era": {
@@ -5159,10 +5275,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/healthpedia.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "(主持：鄭萃雯、虞逸峯) 脫敏治療 / 男士小便慢",
-    "date": "2026-12-23"
+    "title": "(主持：葉韻怡、虞逸峯) 「齒」刻共融 / 分娩方式的選擇",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_talent_exchange": {
@@ -5189,10 +5305,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/openline_openview/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/openline_openview.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "規管「彈珠機」等有獎遊戲修例下月6日提交立法會首讀",
-    "date": "2026-12-23"
+    "title": "",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_hkfootpath": {
@@ -5264,10 +5380,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/Free_as_the_wind/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/Free_as_the_wind.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "西楚豪傑",
-    "date": "2026-12-23"
+    "title": "東西甜點薈萃",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio1_free_as_the_wind_sunday": {
@@ -5294,10 +5410,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/those_were_the_days/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/those_were_the_days.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio1_CareForDisabled": {
@@ -5339,10 +5455,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/Hongkongstory/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio1/Hongkongstory.json",
-   "episodeCount": 256,
+   "episodeCount": 257,
    "latestEpisode": {
-    "title": "塵網(第三集)",
-    "date": "2026-12-24"
+    "title": "塵網(第四集)",
+    "date": "2026-12-25"
    }
   },
   "rthk_radio1_nitechat_withdrhau": {
@@ -5489,10 +5605,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/albertau/5229_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/albertau.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_beautifulsunday": {
@@ -5534,10 +5650,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/madeinhk/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/madeinhk.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_musicangel": {
@@ -5594,10 +5710,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/threesacrowd/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/threesacrowd.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "數榜之神:10件做咗先覺得過咗聖誕節嘅事 + 家家有本難唸的經",
-    "date": "2026-12-23"
+    "title": "",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_chinesepopchart": {
@@ -5684,10 +5800,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/ladiesnight/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/ladiesnight.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_agent_alex": {
@@ -5744,10 +5860,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/subtle_sensuality/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/subtle_sensuality.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_morningsuite": {
@@ -5759,10 +5875,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/morningsuite/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/morningsuite.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_tailwithlove": {
@@ -5849,10 +5965,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/crazyandhappy/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/crazyandhappy.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_KnowledgeCo": {
@@ -5939,10 +6055,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/keepuco/407_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/keepuco.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio2_inside_the_cosmos": {
@@ -5999,10 +6115,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/musiclife/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/musiclife.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_musiclover": {
@@ -6014,10 +6130,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/musiclover/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/musiclover.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_musicunbound": {
@@ -6044,10 +6160,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/letthemusicspeak/9122_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/letthemusicspeak.json",
-   "episodeCount": 256,
+   "episodeCount": 257,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio2_music_companion": {
@@ -6074,10 +6190,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio2/musicinaction/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio2/musicinaction.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "",
-    "date": "2026-12-23"
+    "title": "Zpecial訪問 ︳「世上無難Zpecial」︳Zpecial久違推出實體專輯 《The Zpecial》~",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio2_Teenschoice": {
@@ -6164,10 +6280,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/after_hours/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/after_hours.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_backchat": {
@@ -6179,10 +6295,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/backchat/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/backchat.json",
-   "episodeCount": 233,
+   "episodeCount": 234,
    "latestEpisode": {
-    "title": "Primary Healthcare Commission to launch new elderly wellness services / Labour union salary trend and expectations survey / Youth loneliness survey / Hong Kong Society of Authorized Persons launch",
-    "date": "2026-12-23"
+    "title": "DSE anti-cheating measures / Christmas holiday health tips / Universities created soft meal platform / Christmas spending trends among couples",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_brunch": {
@@ -6194,10 +6310,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/brunch/12454_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/brunch.json",
-   "episodeCount": 191,
+   "episodeCount": 192,
    "latestEpisode": {
-    "title": "Anson Bailey - Christmas shopping with AI",
-    "date": "2026-12-23"
+    "title": "Operation Santa Beneficiaries - Phenomenally Group / Les Bailey -  Foody trends this Christmas",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_caravantracks": {
@@ -6260,6 +6376,36 @@
     "date": "2026-12-20"
    }
   },
+  "rthk_radio3_holiday_early_show": {
+   "source": "rthk",
+   "channel": "radio3",
+   "slug": "holiday_early_show",
+   "title_zh": "Holiday Early",
+   "title_en": "Holiday Early",
+   "artwork": "",
+   "active": true,
+   "episodesUrl": "{replayBase}/prog/radio3/holiday_early_show.json",
+   "episodeCount": 14,
+   "latestEpisode": {
+    "title": "",
+    "date": "2026-10-19"
+   }
+  },
+  "rthk_radio3_holiday_sunset_show": {
+   "source": "rthk",
+   "channel": "radio3",
+   "slug": "holiday_sunset_show",
+   "title_zh": "Holiday Sunset Show",
+   "title_en": "Holiday Sunset Show",
+   "artwork": "",
+   "active": true,
+   "episodesUrl": "{replayBase}/prog/radio3/holiday_sunset_show.json",
+   "episodeCount": 13,
+   "latestEpisode": {
+    "title": "",
+    "date": "2026-10-19"
+   }
+  },
   "rthk_radio3_hongkongheritage": {
    "source": "rthk",
    "channel": "radio3",
@@ -6299,10 +6445,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/hongkongtoday/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/hongkongtoday.json",
-   "episodeCount": 242,
+   "episodeCount": 243,
    "latestEpisode": {
-    "title": "Wednesday",
-    "date": "2026-12-23"
+    "title": "Thursday",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_common_room": {
@@ -6314,10 +6460,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/common_room/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/common_room.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "Power Up Your English 4.0 - \"Don't judge a book by its cover\"",
-    "date": "2026-12-23"
+    "title": "Open Space - Po Leung Kuk Tin Ka Ping Millennium Primary School",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_money_talk": {
@@ -6329,10 +6475,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/money_talk/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/money_talk.json",
-   "episodeCount": 253,
+   "episodeCount": 254,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_nsa": {
@@ -6359,10 +6505,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/newsateleven/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/newsateleven.json",
-   "episodeCount": 335,
+   "episodeCount": 336,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_newsatone": {
@@ -6374,10 +6520,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/newsatone/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/newsatone.json",
-   "episodeCount": 355,
+   "episodeCount": 356,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_newswrap": {
@@ -6389,10 +6535,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/newswrap/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/newswrap.json",
-   "episodeCount": 242,
+   "episodeCount": 243,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_nightmusic": {
@@ -6404,10 +6550,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/nightmusic/512_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/nightmusic.json",
-   "episodeCount": 358,
+   "episodeCount": 359,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio3_philkongers": {
@@ -6539,10 +6685,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/stevejames/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/stevejames.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_sunearlyshow": {
@@ -6584,10 +6730,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/sunsetsounds_simonwillson/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/sunsetsounds_simonwillson.json",
-   "episodeCount": 242,
+   "episodeCount": 243,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_thebrew": {
@@ -6599,10 +6745,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/thebrew/10133_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/thebrew.json",
-   "episodeCount": 253,
+   "episodeCount": 254,
    "latestEpisode": {
-    "title": "",
-    "date": "2026-12-23"
+    "title": "James Marsh - Movie Time / Danny Hicks - Sports and All",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_theclassical": {
@@ -6629,10 +6775,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio3/the_close/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio3/the_close.json",
-   "episodeCount": 242,
+   "episodeCount": 243,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio3_latestandgreatest": {
@@ -6815,36 +6961,6 @@
     "date": "2026-08-01"
    }
   },
-  "rthk_radio3_holiday_early_show": {
-   "source": "rthk",
-   "channel": "radio3",
-   "slug": "holiday_early_show",
-   "title_zh": "Holiday Early",
-   "title_en": "Holiday Early",
-   "artwork": "",
-   "active": false,
-   "episodesUrl": "{replayBase}/prog/radio3/holiday_early_show.json",
-   "episodeCount": 14,
-   "latestEpisode": {
-    "title": "",
-    "date": "2026-10-19"
-   }
-  },
-  "rthk_radio3_holiday_sunset_show": {
-   "source": "rthk",
-   "channel": "radio3",
-   "slug": "holiday_sunset_show",
-   "title_zh": "Holiday Sunset Show",
-   "title_en": "Holiday Sunset Show",
-   "artwork": "",
-   "active": false,
-   "episodesUrl": "{replayBase}/prog/radio3/holiday_sunset_show.json",
-   "episodeCount": 13,
-   "latestEpisode": {
-    "title": "",
-    "date": "2026-10-19"
-   }
-  },
   "rthk_radio3_policy2026": {
    "source": "rthk",
    "channel": "radio3",
@@ -6959,10 +7075,10 @@
    "artwork": "https://webstatic.rthk.hk/assets/images/programme/radio4/anewchristmas2026_r/12769_programme_slider_580356.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/anewchristmas2026_r.json",
-   "episodeCount": 2,
+   "episodeCount": 3,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-17"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_anewchristmas2026": {
@@ -6989,10 +7105,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/ArtsNews/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/ArtsNews.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "Voce Continuo《Faire is the Heaven》音樂會",
-    "date": "2026-12-23"
+    "title": "無限亮共融藝術節2027",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_Aubade": {
@@ -7004,10 +7120,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/Aubade/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/Aubade.json",
-   "episodeCount": 356,
+   "episodeCount": 357,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_Cantilena": {
@@ -7049,10 +7165,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/concerton4rpt/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/concerton4rpt.json",
-   "episodeCount": 204,
+   "episodeCount": 205,
    "latestEpisode": {
-    "title": "Lausanne Chamber Orchestra: Michele Spotti and Nelson Goerner",
-    "date": "2026-12-23"
+    "title": "HK Phil: Symphony Under The Stars",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_concerton4": {
@@ -7064,10 +7180,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/concerton4/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/concerton4.json",
-   "episodeCount": 306,
+   "episodeCount": 307,
    "latestEpisode": {
-    "title": "Pablo Casals 150th Anniversary: Christmas Oratorio",
-    "date": "2026-12-23"
+    "title": "Handel’s Messiah",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_delightinabite": {
@@ -7079,10 +7195,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/delightinabite/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/delightinabite.json",
-   "episodeCount": 358,
+   "episodeCount": 359,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_earthandheaveninsong_r": {
@@ -7124,10 +7240,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/firstnotes/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/firstnotes.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "First Notes 由聆開始 / Today's Playlist: Yultide",
-    "date": "2026-12-23"
+    "title": "First Notes (Special edition): Christmas Eve Unwrapped 由聆開始（特別版）：平安夜環球盲盒 / Today's Playlist: Global Joy",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_jazzingup_r": {
@@ -7158,6 +7274,21 @@
    "latestEpisode": {
     "title": "",
     "date": "2026-12-20"
+   }
+  },
+  "rthk_radio4_midnightmass2025": {
+   "source": "rthk",
+   "channel": "radio4",
+   "slug": "midnightmass2025",
+   "title_zh": "Midnight Mass 子夜彌撒",
+   "title_en": "Midnight Mass 子夜彌撒",
+   "artwork": "",
+   "active": true,
+   "episodesUrl": "{replayBase}/prog/radio4/midnightmass2025.json",
+   "episodeCount": 1,
+   "latestEpisode": {
+    "title": "",
+    "date": "2026-12-25"
    }
   },
   "rthk_radio4_momentmusical_r": {
@@ -7274,10 +7405,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/nightmusic/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/nightmusic.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio4_nocturne": {
@@ -7289,10 +7420,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/nocturne/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/nocturne.json",
-   "episodeCount": 253,
+   "episodeCount": 254,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-21"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_NonstopClassics": {
@@ -7304,10 +7435,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/NonstopClassics/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/NonstopClassics.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_r4musicacademy": {
@@ -7334,10 +7465,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/Reflection/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/Reflection.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_saturdaymorningon4": {
@@ -7364,10 +7495,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/simplyclassical/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/simplyclassical.json",
-   "episodeCount": 258,
+   "episodeCount": 259,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_sundaydivertimento": {
@@ -7409,10 +7540,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio4/sunsetmusicdiary/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio4/sunsetmusicdiary.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio4_theclassicalandthecurious": {
@@ -7730,6 +7861,21 @@
     "date": "2026-12-20"
    }
   },
+  "rthk_radio5_midnight_mass": {
+   "source": "rthk",
+   "channel": "radio5",
+   "slug": "midnight_mass",
+   "title_zh": "Midnight Mass 聖誕子夜彌撒",
+   "title_en": "Midnight Mass 聖誕子夜彌撒",
+   "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/midnight_mass/programme_photo_s.jpg",
+   "active": true,
+   "episodesUrl": "{replayBase}/prog/radio5/midnight_mass.json",
+   "episodeCount": 1,
+   "latestEpisode": {
+    "title": "",
+    "date": "2026-12-25"
+   }
+  },
   "rthk_radio5_r5highlight": {
    "source": "rthk",
    "channel": "radio5",
@@ -7769,10 +7915,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/6oclocknews/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/6oclocknews.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_what_a_cozy_evening": {
@@ -7784,10 +7930,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/what_a_cozy_evening/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/what_a_cozy_evening.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "優閒安多Fun - 星期三 : 大自然奇趣錄",
-    "date": "2026-12-23"
+    "title": "優閒安多Fun - 星期四 : 食得有營",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_chinese_music": {
@@ -7934,10 +8080,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/waves_of_thought/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/waves_of_thought.json",
-   "episodeCount": 14,
+   "episodeCount": 15,
    "latestEpisode": {
-    "title": "#14 拆解哲學「混淆虛實」的思考盲點",
-    "date": "2026-12-17"
+    "title": "#15 傳統與現代哲學的思考方式",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_encyclopedia_for_all": {
@@ -8009,10 +8155,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/tconight/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/tconight.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_tco": {
@@ -8024,10 +8170,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/tco/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/tco.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_heart_to_class": {
@@ -8069,10 +8215,10 @@
    "artwork": "",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/eveningnews.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_standbyme_2011": {
@@ -8084,10 +8230,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/standbyme_2011/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/standbyme_2011.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_music_of_my_life": {
@@ -8129,10 +8275,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/hellosunrise/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/hellosunrise.json",
-   "episodeCount": 309,
+   "episodeCount": 310,
    "latestEpisode": {
-    "title": "「健健康康在清晨」主題: 壞習慣與癌症  主講:臨床腫瘤科專科（林嘉安醫生）",
-    "date": "2026-12-24"
+    "title": "「健健康康在清晨」主題: 隱閉長者(下) 嘉賓主持: 沈君豪醫生（精神科專科）",
+    "date": "2026-12-25"
    }
   },
   "rthk_radio5_greater_bay_area_tco": {
@@ -8204,10 +8350,10 @@
    "artwork": "",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/green_fighting.json",
-   "episodeCount": 51,
+   "episodeCount": 52,
    "latestEpisode": {
-    "title": "動物之夜",
-    "date": "2026-12-17"
+    "title": "",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_colorfuljourney": {
@@ -8279,10 +8425,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/relax_morning/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/relax_morning.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_lifeabu": {
@@ -8309,10 +8455,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/tcoexcitingnight/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/tcoexcitingnight.json",
-   "episodeCount": 307,
+   "episodeCount": 308,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_radio5_elderly_storyofarcha": {
@@ -8354,10 +8500,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/elderly/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/radio5/elderly.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "《守財奴與大花筒》通脹會點樣蠶食退休金？ /《情緒漫遊模式》",
-    "date": "2026-12-23"
+    "title": "《香江私房菜》燒雞／《開封府日誌》",
+    "date": "2026-12-24"
    }
   },
   "rthk_radio5_chinesefable": {
@@ -8474,10 +8620,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/2022morningnewsfinance/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/2022morningnewsfinance.json",
-   "episodeCount": 244,
+   "episodeCount": 245,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_2020beautifulsunday": {
@@ -8594,10 +8740,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/p2379_social_cinema/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/p2379_social_cinema.json",
-   "episodeCount": 12,
+   "episodeCount": 13,
    "latestEpisode": {
-    "title": "第十二集 《一念無明》—— 跟情緒共處，與家人同行",
-    "date": "2026-12-17"
+    "title": "第十三集 《得寵先生》—— 你就是浪浪的全世界",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_g1698_rip_on_my_way": {
@@ -8624,10 +8770,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/p2436_renovation_master/programme_photo.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/p2436_renovation_master.json",
-   "episodeCount": 12,
+   "episodeCount": 13,
    "latestEpisode": {
-    "title": "第十二集：室內設計 之 預算攻略",
-    "date": "2026-12-17"
+    "title": "第十三集：智能家居",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_p2390_carers_are_not_alone": {
@@ -8804,10 +8950,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/uxiubang/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/uxiubang.json",
-   "episodeCount": 253,
+   "episodeCount": 254,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_elitebunchsunday": {
@@ -8834,10 +8980,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/ezone2020/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/ezone2020.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "溫鋼城、王逸研: 港股來年風險逐一拆析！關注OPENAI VS anthropic、token年假效應",
-    "date": "2026-12-23"
+    "title": "陳秀文、李星宇：AI仍是風雨交加 不妨研究相關跑道！關注AI產業鏈",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_2024shhk": {
@@ -8864,10 +9010,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/noonnews/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/noonnews.json",
-   "episodeCount": 254,
+   "episodeCount": 255,
    "latestEpisode": {
-    "title": "龐寶林：看淡2027年 關注兩大憂慮！中國不想印銀紙 補倉資金又不足 資源價格再落 應何去何從",
-    "date": "2026-12-23"
+    "title": "",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_2022dreamalittledream": {
@@ -8879,10 +9025,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/2022dreamalittledream/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/2022dreamalittledream.json",
-   "episodeCount": 204,
+   "episodeCount": 205,
    "latestEpisode": {
-    "title": "夜媽媽心裡話：梓瑜媽媽故事時間-《聖誕老公公在忙什麽？》",
-    "date": "2026-12-23"
+    "title": "夜媽媽心裡話：梓瑜媽媽故事時間-《最棒的禮物》",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_2024youngmusic": {
@@ -8894,10 +9040,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/2024youngmusic/11184_115.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/2024youngmusic.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_2025youngmusicsun": {
@@ -8954,10 +9100,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/huantingshijie/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/huantingshijie.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "寰聽世界-寰宇百科/香港漁農小百科",
-    "date": "2026-12-23"
+    "title": "寰聽世界  寰聽風情畫/寰球全接觸-大灣區連線",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_newpeople": {
@@ -8984,10 +9130,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/xinzijingguangchang/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/xinzijingguangchang.json",
-   "episodeCount": 253,
+   "episodeCount": 254,
    "latestEpisode": {
-    "title": "楊子矜 麥尚中 錢龍玉 吳苡琪/拒絕毒品，我的人生我做主/傳統街市也有AI革新/社會熱點話題",
-    "date": "2026-12-23"
+    "title": "楊子矜 麥尚中 鄒潔瑜 鄒潔慧 余秀珠 邱榮光博士 嚴廷玲 符瑋博士/小學生也月光，別讓孩子染上“賭”癮/品嘗世界各地的聖誕食物/社會熱點話題",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_wanjianxinwencaijing": {
@@ -8999,10 +9145,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/wanjianxinwencaijing/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/wanjianxinwencaijing.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_morningsuite": {
@@ -9014,10 +9160,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/morningsuite/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/morningsuite.json",
-   "episodeCount": 256,
+   "episodeCount": 257,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_pth_schooltour": {
@@ -9029,10 +9175,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/schooltour/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/schooltour.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
-    "title": "AI未來研究所 - 你知道什麼是AI虛擬寵物嗎？你會想飼養一隻怎麼樣的AI虛擬寵物呢？/ AI知識小錦囊：AI虛擬寵物的利弊",
-    "date": "2026-12-23"
+    "title": "超玥實驗室 - 為什麽聖誕樹冬天不會變黃掉葉子 下",
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_MoonlightDejavu1": {
@@ -9044,10 +9190,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/MoonlightDejavu1/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/MoonlightDejavu1.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_musicuniverse": {
@@ -9104,10 +9250,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/keepuco/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/keepuco.json",
-   "episodeCount": 357,
+   "episodeCount": 358,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
    }
   },
   "rthk_pth_2017musiclight": {
@@ -9134,10 +9280,10 @@
    "artwork": "https://webstatic.rthk.hk/oldassets/images/rthk/pth/yinyuebaobao/programme_photo_l.jpg",
    "active": true,
    "episodesUrl": "{replayBase}/prog/pth/yinyuebaobao.json",
-   "episodeCount": 255,
+   "episodeCount": 256,
    "latestEpisode": {
     "title": "",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   "rthk_pth_greaterchina2018": {

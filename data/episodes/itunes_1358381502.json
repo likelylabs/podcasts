@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-24",
+   "durationSec": 185,
+   "enclosure": "https://api.spreaker.com/download/episode/77231747/wsb_shadow_2026_12_24_am_the_santa_claus_rally_window_opens.mp3",
+   "guid": "https://api.spreaker.com/episode/77231747",
+   "title": "The Santa Claus Rally Window Opens"
+  },
+  {
    "date": "2026-12-23",
    "durationSec": 174,
    "enclosure": "https://api.spreaker.com/download/episode/77210726/wsb_shadow_2026_12_23_am_moderna_leads_the_s_p_500.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76336217/utf_8_q_wsbf_5fcombined_5f111326_11_13_26_7_11_e2_80_afam_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76336217",
    "title": "Microsoft outage drags into second day"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 234,
-   "enclosure": "https://api.spreaker.com/download/episode/76321065/utf_8_q_wsl_5fcombined_5f111226_5fb_11_12_26_1_38_e2_80_afpm_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76321065",
-   "title": "Nvidia's Jensen Huang era ends in scandal"
   }
  ]
 }
