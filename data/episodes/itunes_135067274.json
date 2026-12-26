@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-26",
+   "durationSec": 1686,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3",
+   "guid": "urn:bbc:podcast:p0pw4rbc",
+   "title": "Explosions in Kyiv as ceasefire ends"
+  },
+  {
+   "date": "2026-12-26",
    "durationSec": 1816,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvlz7b.mp3",
    "guid": "urn:bbc:podcast:p0pvm25h",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrvm5.mp3",
    "guid": "urn:bbc:podcast:p0psrxh3",
    "title": "Passport hacker: 'I wanted to expose security risk'"
-  },
-  {
-   "date": "2026-12-11",
-   "durationSec": 1680,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3",
-   "guid": "urn:bbc:podcast:p0psnwbs",
-   "title": "Eisenkot ousts Netanyahu as Israeli PM"
   }
  ]
 }
