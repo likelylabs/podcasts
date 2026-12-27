@@ -2,6 +2,13 @@
  "episodes": [
   {
    "date": "2026-12-27",
+   "durationSec": 678,
+   "enclosure": "https://api.octopus.saooti.com/podcast/download/3265528.mp3?origin=rss",
+   "guid": "https://octopus.saooti.com/main/pub/podcast/3265528?productor=6889b58c-454d-4b39-be81-d14254401a23",
+   "title": "Déborah Haddad - Cyberattaques en série: que risquons-nous?"
+  },
+  {
+   "date": "2026-12-27",
    "durationSec": 332,
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3265522.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3265522?productor=6889b58c-454d-4b39-be81-d14254401a23",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.octopus.saooti.com/podcast/download/3237341.mp3?origin=rss",
    "guid": "https://octopus.saooti.com/main/pub/podcast/3237341?productor=6889b58c-454d-4b39-be81-d14254401a23",
    "title": "Hommage à Ginette Kolinka :  le RN, la polémique... et l'histoire - L'intégrale -"
-  },
-  {
-   "date": "2026-12-16",
-   "durationSec": 588,
-   "enclosure": "https://api.octopus.saooti.com/podcast/download/3234033.mp3?origin=rss",
-   "guid": "https://octopus.saooti.com/main/pub/podcast/3234033?productor=6889b58c-454d-4b39-be81-d14254401a23",
-   "title": "Louis ALIOT - Hommage à Ginette Koinka: le RN a-t-il sa place?"
   }
  ]
 }
