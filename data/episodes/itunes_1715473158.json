@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-28",
+   "durationSec": 1693,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwdbk3.mp3",
+   "guid": "urn:bbc:podcast:p0pwdctx",
+   "title": "Why the world wants American surrogates"
+  },
+  {
    "date": "2026-12-25",
    "durationSec": 1696,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvy7rv.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnkmsp.mp3",
    "guid": "urn:bbc:podcast:w3ct8mls",
    "title": "Rage against the machines: The Luddites v AI"
-  },
-  {
-   "date": "2026-11-17",
-   "durationSec": 1649,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pncpnw.mp3",
-   "guid": "urn:bbc:podcast:w3ct8mjj",
-   "title": "AI can imitate a human. But can it think like one?"
   }
  ]
 }

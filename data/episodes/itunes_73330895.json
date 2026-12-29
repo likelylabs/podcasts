@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-28",
+   "durationSec": 3207,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqlppm.mp3",
+   "guid": "urn:bbc:podcast:p0pqlp2s",
+   "title": "Archive: Silicon"
+  },
+  {
    "date": "2026-12-24",
    "durationSec": 3412,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ppttrr.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p1bp6f.mp3",
    "guid": "urn:bbc:podcast:p0nxnf0t",
    "title": "Archive: Empress Dowager Cixi"
-  },
-  {
-   "date": "2026-08-27",
-   "durationSec": 2667,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p09f1b.mp3",
-   "guid": "urn:bbc:podcast:p0nxf46w",
-   "title": "Archive: Plate Tectonics"
   }
  ]
 }

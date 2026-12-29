@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-28",
+   "durationSec": 192,
+   "enclosure": "https://api.spreaker.com/download/episode/77277186/wsb_shadow_2026_12_28_am_u_s_strikes_cuba_s_port_of_havana.mp3",
+   "guid": "https://api.spreaker.com/episode/77277186",
+   "title": "U.S. Strikes Cuba’s Port of Havana"
+  },
+  {
    "date": "2026-12-24",
    "durationSec": 185,
    "enclosure": "https://api.spreaker.com/download/episode/77231747/wsb_shadow_2026_12_24_am_the_santa_claus_rally_window_opens.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76389426/utf_8_q_wsb_5fcombined_5f111526_11_15_26_1_24_e2_80_afpm_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76389426",
    "title": "Nvidia earnings test life without Jensen"
-  },
-  {
-   "date": "2026-11-13",
-   "durationSec": 213,
-   "enclosure": "https://api.spreaker.com/download/episode/76336217/utf_8_q_wsbf_5fcombined_5f111326_11_13_26_7_11_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76336217",
-   "title": "Microsoft outage drags into second day"
   }
  ]
 }
