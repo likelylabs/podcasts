@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-29",
+   "durationSec": 208,
+   "enclosure": "https://api.spreaker.com/download/episode/77295748/wsb_shadow_2026_12_29_am_energy_leads_a_divided_stock_market_in_2026.mp3",
+   "guid": "https://api.spreaker.com/episode/77295748",
+   "title": "Energy Leads a Divided Stock Market in 2026"
+  },
+  {
    "date": "2026-12-28",
    "durationSec": 192,
    "enclosure": "https://api.spreaker.com/download/episode/77277186/wsb_shadow_2026_12_28_am_u_s_strikes_cuba_s_port_of_havana.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76400780/utf_8_q_wsbf_5fcombined_5f111626_11_16_26_7_29_e2_80_afam_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76400780",
    "title": "Amazon satellite launch ends in disaster"
-  },
-  {
-   "date": "2026-11-16",
-   "durationSec": 289,
-   "enclosure": "https://api.spreaker.com/download/episode/76389426/utf_8_q_wsb_5fcombined_5f111526_11_15_26_1_24_e2_80_afpm_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76389426",
-   "title": "Nvidia earnings test life without Jensen"
   }
  ]
 }

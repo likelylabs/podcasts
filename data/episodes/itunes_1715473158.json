@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-29",
+   "durationSec": 1652,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwddw9.mp3",
+   "guid": "urn:bbc:podcast:p0pwdh23",
+   "title": "How the ‘Godzilla’ El Niño could change the world"
+  },
+  {
    "date": "2026-12-28",
    "durationSec": 1693,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwdbk3.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnsjjw.mp3",
    "guid": "urn:bbc:podcast:w3ct8mg8",
    "title": "Will AI favour dictatorships?"
-  },
-  {
-   "date": "2026-11-18",
-   "durationSec": 1607,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnkmsp.mp3",
-   "guid": "urn:bbc:podcast:w3ct8mls",
-   "title": "Rage against the machines: The Luddites v AI"
   }
  ]
 }
