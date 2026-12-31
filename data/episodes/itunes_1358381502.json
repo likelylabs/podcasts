@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-30",
+   "durationSec": 162,
+   "enclosure": "https://api.spreaker.com/download/episode/77312260/wsb_shadow_2026_12_30_am_google_says_hacker_stole_gemini_code.mp3",
+   "guid": "https://api.spreaker.com/episode/77312260",
+   "title": "Google Says Hacker Stole Gemini Code"
+  },
+  {
    "date": "2026-12-29",
    "durationSec": 208,
    "enclosure": "https://api.spreaker.com/download/episode/77295748/wsb_shadow_2026_12_29_am_energy_leads_a_divided_stock_market_in_2026.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://api.spreaker.com/download/episode/76421038/utf_8_q_wsbf_5fcombined_5fb_5f111726_11_18_26_5_17_e2_80_afam_wav.mp3",
    "guid": "https://api.spreaker.com/episode/76421038",
    "title": "Starbucks rolls out the red cups"
-  },
-  {
-   "date": "2026-11-16",
-   "durationSec": 227,
-   "enclosure": "https://api.spreaker.com/download/episode/76400780/utf_8_q_wsbf_5fcombined_5f111626_11_16_26_7_29_e2_80_afam_wav.mp3",
-   "guid": "https://api.spreaker.com/episode/76400780",
-   "title": "Amazon satellite launch ends in disaster"
   }
  ]
 }
