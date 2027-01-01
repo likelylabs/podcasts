@@ -1,6 +1,20 @@
 {
  "episodes": [
   {
+   "date": "2027-01-01",
+   "durationSec": 1587,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pww55k.mp3",
+   "guid": "urn:bbc:podcast:w3ct8frd",
+   "title": "The year of innovation"
+  },
+  {
+   "date": "2027-01-01",
+   "durationSec": 536,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwtyjq.mp3",
+   "guid": "urn:bbc:podcast:p0pwv19q",
+   "title": "How will China react as Trump bans Chinese car sales in the US?"
+  },
+  {
    "date": "2026-12-31",
    "durationSec": 1588,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwqj7k.mp3",
@@ -19,7 +33,7 @@
    "durationSec": 1587,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwl567.mp3",
    "guid": "urn:bbc:podcast:w3ct8ftn",
-   "title": "What does the US Strike means for tourism business in Cuba?"
+   "title": "How will the US strike affect Cuba's vital tourism industry?"
   },
   {
    "date": "2026-12-30",
@@ -195,20 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psmrpv.mp3",
    "guid": "urn:bbc:podcast:w3ct8fr9",
    "title": "Jensen Huang says 'Sorry' for security failings ahead of latest grilling"
-  },
-  {
-   "date": "2026-12-11",
-   "durationSec": 711,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psqr2x.mp3",
-   "guid": "urn:bbc:podcast:p0psqrng",
-   "title": "China job crisis: Graduates targeted by scam network"
-  },
-  {
-   "date": "2026-12-10",
-   "durationSec": 1586,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psdsfx.mp3",
-   "guid": "urn:bbc:podcast:w3ct8fwt",
-   "title": "US Fed snubs Trump and hikes interest rate"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "durationSec": 2934,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr20s6.mp3",
+   "guid": "urn:bbc:podcast:m0034z6m",
+   "title": "Dracula"
+  },
+  {
    "date": "2026-12-28",
    "durationSec": 3207,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqlppm.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p8cggx.mp3",
    "guid": "urn:bbc:podcast:p0p8cg68",
    "title": "In Our Time Returns for a New Series"
-  },
-  {
-   "date": "2026-09-03",
-   "durationSec": 3063,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0p1bp6f.mp3",
-   "guid": "urn:bbc:podcast:p0nxnf0t",
-   "title": "Archive: Empress Dowager Cixi"
   }
  ]
 }

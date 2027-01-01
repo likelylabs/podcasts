@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "durationSec": 2743,
+   "enclosure": "https://sphinx.acast.com/p/acast/s/ftnewsbriefing/e/6b2d41e0b5c6cfcf8e8aa280/media.mp3",
+   "guid": "6b2d41e0b5c6cfcf8e8aa280",
+   "title": "An FT podcast pick: Try The Story of Money"
+  },
+  {
    "date": "2026-12-30",
    "durationSec": 1613,
    "enclosure": "https://sphinx.acast.com/p/acast/s/ftnewsbriefing/e/6b2d387f2daa8316e647a663/media.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "https://sphinx.acast.com/p/acast/s/ftnewsbriefing/e/6b008d14d0e980d0cfd6dcc8/media.mp3",
    "guid": "6b008d14d0e980d0cfd6dcc8",
    "title": "Martin Wolf on the US midterms: Could history help predict the next two years of US politics?"
-  },
-  {
-   "date": "2026-11-20",
-   "durationSec": 829,
-   "enclosure": "https://sphinx.acast.com/p/acast/s/ftnewsbriefing/e/6aff7d20dd60ec849f267082/media.mp3",
-   "guid": "6aff7d20dd60ec849f267082",
-   "title": "Anthropic’s splashy public market debut"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "durationSec": 389,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfsg8.mp3",
+   "guid": "urn:bbc:podcast:p0pvfv2d",
+   "title": "Why can alcohol make you anxious?"
+  },
+  {
    "date": "2026-12-24",
    "durationSec": 400,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfnw7.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nrcdc1.mp3",
    "guid": "urn:bbc:podcast:p0nrcjdn",
    "title": "How advertisers make us spend money"
-  },
-  {
-   "date": "2026-06-04",
-   "durationSec": 395,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0nq04vv.mp3",
-   "guid": "urn:bbc:podcast:p0nq06hm",
-   "title": "The power of poetry"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "durationSec": 4137,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwmy8b.mp3",
+   "guid": "urn:bbc:podcast:p0pwqh8r",
+   "title": "Nations Pod: Review of the Year"
+  },
+  {
    "date": "2026-12-28",
    "durationSec": 3635,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwbz91.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pcnyjh.mp3",
    "guid": "urn:bbc:podcast:p0pcnzk7",
    "title": "Harrison's last-gasp try seals dramatic England win"
-  },
-  {
-   "date": "2026-09-25",
-   "durationSec": 3545,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pcdg9f.mp3",
-   "guid": "urn:bbc:podcast:p0pcdlgq",
-   "title": "Red Roses Special: The Edwards Effect & Black Ferns Rivalry"
   }
  ]
 }
