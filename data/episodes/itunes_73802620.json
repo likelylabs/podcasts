@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2027-01-01",
+   "durationSec": 1603,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvd7nj.mp3",
+   "guid": "urn:bbc:podcast:p0pvdbmg",
+   "title": "God's smugglers"
+  },
+  {
    "date": "2026-12-31",
    "durationSec": 2146,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pttf4d.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prkfpr.mp3",
    "guid": "urn:bbc:podcast:p0prkkf3",
    "title": "The cult of the tech founder"
-  },
-  {
-   "date": "2026-12-06",
-   "durationSec": 1917,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgz06.mp3",
-   "guid": "urn:bbc:podcast:p0prhyd4",
-   "title": "Why an imaginary friend is good for you"
   }
  ]
 }

@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2027-01-01",
+   "durationSec": 589,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvl2mz.mp3",
+   "guid": "urn:bbc:podcast:p0pvl6cd",
+   "title": "Real Easy English: Talking about our year's successes and failures"
+  },
+  {
    "date": "2026-12-25",
    "durationSec": 523,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvkyl1.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nrly28.mp3",
    "guid": "urn:bbc:podcast:p0nrltz6",
    "title": "Real Easy English: Talking about hot weather"
-  },
-  {
-   "date": "2026-06-05",
-   "durationSec": 383,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0nq8npf.mp3",
-   "guid": "urn:bbc:podcast:p0nq8qx8",
-   "title": "Real Easy English: Talking about old friends"
   }
  ]
 }

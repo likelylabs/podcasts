@@ -1,6 +1,13 @@
 {
  "episodes": [
   {
+   "date": "2027-01-01",
+   "durationSec": 1669,
+   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwpgmn.mp3",
+   "guid": "urn:bbc:podcast:p0pwph46",
+   "title": "'Spermageddon’: what’s going on with male fertility?"
+  },
+  {
    "date": "2026-12-30",
    "durationSec": 1638,
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pwdhk2.mp3",
@@ -202,13 +209,6 @@
    "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pp4pgc.mp3",
    "guid": "urn:bbc:podcast:p0pp4qt3",
    "title": "BONUS: Robert Pattinson, Jeff Bezos and the future of James Bond"
-  },
-  {
-   "date": "2026-11-20",
-   "durationSec": 1627,
-   "enclosure": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnzbh4.mp3",
-   "guid": "urn:bbc:podcast:w3ct8m9r",
-   "title": "The author who’s optimistic about our AI future"
   }
  ]
 }
